@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04060f"/><stop offset="0.55" stop-color="#141b36"/><stop offset="1" stop-color="#2c2a48"/></linearGradient><filter id="bb30" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="30"/></filter><filter id="bb60" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="60"/></filter><filter id="bb12" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="12"/></filter><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a22"/><stop offset="1" stop-color="#2a170c"/></linearGradient><linearGradient id="hallfloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151a22"/><stop offset="1" stop-color="#2c3340"/></linearGradient><radialGradient id="beam" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe3a8" stop-opacity="0.55"/><stop offset="1" stop-color="#ffe3a8" stop-opacity="0"/></radialGradient><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfc4a6"/><stop offset="1" stop-color="#8f846a"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#06070a"/>
+<ellipse cx="960" cy="560" rx="560" ry="420" fill="url(#beam)" opacity="0.6"/>
+<path d="M520 1080 C520 760 560 420 700 340 C800 290 1120 290 1220 340 C1360 420 1400 760 1400 1080Z" fill="#26324a"/>
+<path d="M700 340 C800 290 1120 290 1220 340 C1180 380 1100 400 960 400 C820 400 740 380 700 340Z" fill="#1a2234"/>
+<path d="M800 310 C860 220 1060 220 1120 310 C1080 330 840 330 800 310Z" fill="#1a1612"/>
+<line x1="960" y1="400" x2="960" y2="1080" stroke="#1a2234" stroke-width="6"/>
+<g transform="rotate(-6 960 620)">
+<polygon points="860,520 1080,520 1100,560 1100,740 860,740" fill="url(#paper)"/>
+<circle cx="1080" cy="560" r="10" fill="#26324a"/>
+<path d="M1080 560 C1120 540 1140 500 1110 470" stroke="#d8ccaa" stroke-width="3" fill="none"/>
+<line x1="880" y1="600" x2="1060" y2="600" stroke="#7a6e54" stroke-width="2"/>
+<text x="968" y="650" text-anchor="middle" font-family="Comic Relief, DejaVu Sans, sans-serif" font-size="52" fill="#c22a2a" font-weight="bold">FOUND</text>
+<path d="M890 690 q20 -14 40 0 t40 0 t40 0 t40 0" stroke="#2a2418" stroke-width="5" fill="none"/>
+<rect x="940" y="510" width="40" height="26" rx="4" fill="#bfc4cc"/>
+</g>
+<circle cx="980" cy="630" r="160" fill="#ffd9a0" opacity="0.14" filter="url(#bb30)"/>
+<path d="M300 1080 C320 900 380 820 420 800" stroke="#000" stroke-width="60" fill="none" opacity="0.6" filter="url(#bb12)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

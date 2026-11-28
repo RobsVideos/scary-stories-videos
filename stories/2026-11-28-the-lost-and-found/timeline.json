@@ -1,0 +1,174 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.601,
+   "text": "The old night custodian at my elementary school gave me one rule before he retired."
+  },
+  {
+   "i": 1,
+   "start": 10.201,
+   "end": 15.471,
+   "text": "If you ever find something in the lost and found with your name on it... leave it there."
+  },
+  {
+   "i": 2,
+   "start": 16.371,
+   "end": 20.211,
+   "text": "I laughed. I hadn't been a student there in twenty years."
+  },
+  {
+   "i": 3,
+   "start": 20.911,
+   "end": 26.415,
+   "text": "For weeks, the bin held nothing but mittens and lunchboxes nobody ever claimed."
+  },
+  {
+   "i": 4,
+   "start": 27.015,
+   "end": 32.839,
+   "text": "Then one night, I found a red scarf. My mother had stitched my initials into the corner."
+  },
+  {
+   "i": 5,
+   "start": 33.539,
+   "end": 36.568,
+   "text": "I lost that scarf in second grade."
+  },
+  {
+   "i": 6,
+   "start": 37.868,
+   "end": 43.287,
+   "text": "I left it. The next night, it was my old library card. Then my class photo."
+  },
+  {
+   "i": 7,
+   "start": 44.087,
+   "end": 49.505,
+   "text": "In the photo, I'm in the back row... two kids away from a pale boy I don't remember."
+  },
+  {
+   "i": 8,
+   "start": 50.505,
+   "end": 54.409,
+   "text": "Every night after that, he was standing a little closer to me."
+  },
+  {
+   "i": 9,
+   "start": 55.809,
+   "end": 58.924,
+   "text": "Tonight, the photo was back in the bin."
+  },
+  {
+   "i": 10,
+   "start": 59.924,
+   "end": 63.337,
+   "text": "The back row was empty. Both of us were gone."
+  },
+  {
+   "i": 11,
+   "start": 65.337,
+   "end": 70.991,
+   "text": "Down the dark hallway, something small giggled... and the lights clicked off, one by one."
+  },
+  {
+   "i": 12,
+   "start": 73.191,
+   "end": 78.332,
+   "text": "Then I felt it. A little paper tag, pinned to my back... with my name on it."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 16.121
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 16.121,
+   "end": 26.765
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 980,
+   "bed": "room",
+   "start": 26.765,
+   "end": 37.618
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 37.618,
+   "end": 43.837
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone",
+   "start": 43.837,
+   "end": 51.705000000000005,
+   "fade_out": false
+  },
+  {
+   "id": "s5b",
+   "at": {
+    "line": 8,
+    "edge": "start",
+    "offset": 1.2
+   },
+   "cx": 960,
+   "bed": "drone_rise",
+   "cut": true,
+   "start": 51.705000000000005,
+   "end": 55.559,
+   "fade_in": false
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 55.559,
+   "end": 65.087
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 65.087,
+   "end": 72.941
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 72.941,
+   "end": 78.732
+  },
+  {
+   "id": "_end",
+   "start": 78.732,
+   "end": 82.532
+  }
+ ],
+ "total": 82.532
+}
