@@ -1,0 +1,179 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.111,
+   "text": "I run the last ferry across Black Pine Lake. Eleven forty-five, every night."
+  },
+  {
+   "i": 1,
+   "start": 9.711,
+   "end": 14.34,
+   "text": "When the old captain retired, he handed me the wheel... and one rule."
+  },
+  {
+   "i": 2,
+   "start": 14.94,
+   "end": 20.913,
+   "text": "Count them on. Count them off. And if the numbers ever don't match... don't go looking for the extra one."
+  },
+  {
+   "i": 3,
+   "start": 21.813,
+   "end": 27.723,
+   "text": "All summer, the numbers matched. Fishermen. Night nurses. Tired kids with backpacks."
+  },
+  {
+   "i": 4,
+   "start": 28.323,
+   "end": 32.184,
+   "text": "Then, last Thursday, the fog rolled in, thick as wool."
+  },
+  {
+   "i": 5,
+   "start": 32.784,
+   "end": 37.115,
+   "text": "Six people walked up the ramp. I counted them twice. Six."
+  },
+  {
+   "i": 6,
+   "start": 38.115,
+   "end": 41.741,
+   "text": "Halfway across, the engine coughed... and died."
+  },
+  {
+   "i": 7,
+   "start": 43.141,
+   "end": 49.136,
+   "text": "We drifted in the dark. Nobody said a word. The only sound was water... tapping on the hull."
+  },
+  {
+   "i": 8,
+   "start": 51.736,
+   "end": 55.533,
+   "text": "Then the engine caught, and we bumped against the far dock."
+  },
+  {
+   "i": 9,
+   "start": 56.133,
+   "end": 61.36,
+   "text": "I stood at the ramp and counted them off. One. Two. Three. Four. Five. Six..."
+  },
+  {
+   "i": 10,
+   "start": 62.76,
+   "end": 63.589,
+   "text": "Seven."
+  },
+  {
+   "i": 11,
+   "start": 65.389,
+   "end": 71.917,
+   "text": "The seventh didn't look back. None of them did. They all just walked into the fog... and I didn't go looking."
+  },
+  {
+   "i": 12,
+   "start": 73.117,
+   "end": 80.755,
+   "text": "But when I turned to tie off the boat... all six of my passengers were still in the cabin. Sitting perfectly still. Dripping wet."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 9.461
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 9.461,
+   "end": 21.563
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 21.563,
+   "end": 28.073
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "wind",
+   "start": 28.073,
+   "end": 36.515
+  },
+  {
+   "id": "s2b",
+   "at": {
+    "line": 5,
+    "edge": "end",
+    "offset": -0.6
+   },
+   "cx": 960,
+   "bed": "room",
+   "start": 36.515,
+   "end": 37.865
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 37.865,
+   "end": 51.486
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 51.486,
+   "end": 62.51
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 62.51,
+   "end": 65.139
+  },
+  {
+   "id": "s6",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone",
+   "start": 65.139,
+   "end": 72.867
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 72.867,
+   "end": 81.155
+  },
+  {
+   "id": "_end",
+   "start": 81.155,
+   "end": 84.955
+  }
+ ],
+ "total": 84.955
+}

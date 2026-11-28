@@ -1,0 +1,45 @@
+{
+ "title": "The Last Ferry",
+ "slug": "2026-11-28-the-last-ferry",
+ "hook": "The old captain had one rule for the last ferry: count them on, count them off... and if the numbers don't match, don't go looking.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I run the last ferry across Black Pine Lake. Eleven forty-five, every night.",
+  "When the old captain retired, he handed me the wheel... and one rule.",
+  "Count them on. Count them off. And if the numbers ever don't match... don't go looking for the extra one.",
+  "All summer, the numbers matched. Fishermen. Night nurses. Tired kids with backpacks.",
+  "Then, last Thursday, the fog rolled in, thick as wool.",
+  "Six people walked up the ramp. I counted them twice. Six.",
+  "Halfway across, the engine coughed... and died.",
+  "We drifted in the dark. Nobody said a word. The only sound was water... tapping on the hull.",
+  "Then the engine caught, and we bumped against the far dock.",
+  "I stood at the ramp and counted them off. One. Two. Three. Four. Five. Six...",
+  "Seven.",
+  "The seventh didn't look back. None of them did. They all just walked into the fog... and I didn't go looking.",
+  "But when I turned to tie off the boat... all six of my passengers were still in the cabin. Sitting perfectly still. Dripping wet."
+ ],
+ "pauses": {"2": 0.9, "5": 1.0, "6": 1.4, "7": 2.6, "9": 1.4, "10": 1.8, "11": 1.2},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 1000, "bed": "wind"},
+  {"id": "s2", "from_line": 1, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 1000, "bed": "wind"},
+  {"id": "s4", "from_line": 4, "cx": 960, "bed": "wind"},
+  {"id": "s2b", "at": {"line": 5, "edge": "end", "offset": -0.6}, "cx": 960, "bed": "room"},
+  {"id": "s5", "from_line": 6, "cx": 960, "bed": "drone"},
+  {"id": "s6", "from_line": 8, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 10, "cx": 960, "bed": "drone_rise"},
+  {"id": "s6", "from_line": 11, "cx": 960, "bed": "drone"},
+  {"id": "s8", "from_line": 12, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "footsteps", "at": {"line": 5, "edge": "start", "offset": 0.2}, "dur": 3.0, "every": 0.5, "pan": -0.2},
+  {"sfx": "creak", "at": {"line": 7, "edge": "start", "offset": 0.3}, "dur": 3.5, "pan": 0.4},
+  {"sfx": "knock", "at": {"line": 7, "edge": "end", "offset": 0.3}, "gain": -6, "pan": -0.4},
+  {"sfx": "heartbeat", "at": {"line": 9, "edge": "start", "offset": 0.5}, "dur": 6.5, "every": 0.9},
+  {"sfx": "hit", "at": {"line": 10, "edge": "start", "offset": 0.0}},
+  {"sfx": "riser", "at": {"line": 12, "edge": "start", "offset": 0.0}, "dur": 5.0}
+ ],
+ "end_card": ["Count them off.", "If there's one extra...", "don't go looking."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}
