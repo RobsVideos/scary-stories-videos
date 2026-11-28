@@ -1,0 +1,170 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.833,
+   "text": "When I was twelve, I delivered newspapers on my bike... before the sun came up."
+  },
+  {
+   "i": 1,
+   "start": 9.533,
+   "end": 13.288,
+   "text": "The kid who had the route before me gave me one rule."
+  },
+  {
+   "i": 2,
+   "start": 13.888,
+   "end": 17.707,
+   "text": "Forty-one houses get a paper. Never forty-two."
+  },
+  {
+   "i": 3,
+   "start": 18.607,
+   "end": 25.796,
+   "text": "And the blue house at the end of Birch Lane has been empty for years. If its porch light is ever on... ride past."
+  },
+  {
+   "i": 4,
+   "start": 26.596,
+   "end": 31.183,
+   "text": "All summer, I counted forty-one papers. Every single morning."
+  },
+  {
+   "i": 5,
+   "start": 31.983,
+   "end": 38.169,
+   "text": "Then, one foggy morning in November, I finished my route... and there was one paper left in my bag."
+  },
+  {
+   "i": 6,
+   "start": 39.369,
+   "end": 42.889,
+   "text": "At the end of Birch Lane, the porch light was on."
+  },
+  {
+   "i": 7,
+   "start": 44.489,
+   "end": 49.183,
+   "text": "Someone was sitting in the rocking chair. Very still. One hand held out."
+  },
+  {
+   "i": 8,
+   "start": 49.783,
+   "end": 50.737,
+   "text": "Waiting."
+  },
+  {
+   "i": 9,
+   "start": 53.137,
+   "end": 57.958,
+   "text": "I didn't stop. I pedaled until my legs burned, and I never looked back."
+  },
+  {
+   "i": 10,
+   "start": 58.958,
+   "end": 64.377,
+   "text": "When I got home, my mom was on our front porch in her robe... reading a newspaper."
+  },
+  {
+   "i": 11,
+   "start": 65.077,
+   "end": 69.002,
+   "text": "She smiled and said the paper boy came early today."
+  },
+  {
+   "i": 12,
+   "start": 70.402,
+   "end": 73.24,
+   "text": "Then she said... he looked just like you."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 13.638
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 13.638,
+   "end": 18.357
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 18.357,
+   "end": 31.733
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "start": 31.733,
+   "end": 39.119
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 39.119,
+   "end": 44.239
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 44.239,
+   "end": 52.887
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 900,
+   "bed": "wind",
+   "start": 52.887,
+   "end": 58.708
+  },
+  {
+   "id": "s8",
+   "from_line": 10,
+   "cx": 1000,
+   "bed": "room",
+   "start": 58.708,
+   "end": 70.152,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "from_line": 12,
+   "cx": 1000,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 70.152,
+   "end": 73.64,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 73.64,
+   "end": 77.44
+  }
+ ],
+ "total": 77.44
+}
