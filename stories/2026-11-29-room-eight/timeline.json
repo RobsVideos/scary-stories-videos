@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.321,
+   "text": "Every October, I play a monster in a haunted house at the edge of town."
+  },
+  {
+   "i": 1,
+   "start": 8.921,
+   "end": 14.553,
+   "text": "Seven rooms. Fog machines, strobe lights, actors in rubber masks. Nothing real."
+  },
+  {
+   "i": 2,
+   "start": 15.153,
+   "end": 20.295,
+   "text": "The manager has one rule, and she says it every night before the doors open."
+  },
+  {
+   "i": 3,
+   "start": 20.995,
+   "end": 26.029,
+   "text": "There is no room eight. If a guest ever mentions room eight... shut it all down."
+  },
+  {
+   "i": 4,
+   "start": 27.229,
+   "end": 30.173,
+   "text": "For three years, nobody ever did."
+  },
+  {
+   "i": 5,
+   "start": 30.973,
+   "end": 35.027,
+   "text": "Then, on Halloween night, a little girl stopped me by the exit."
+  },
+  {
+   "i": 6,
+   "start": 35.627,
+   "end": 41.579,
+   "text": "She tugged my sleeve and whispered, Room eight was the scariest. The man in there never moved."
+  },
+  {
+   "i": 7,
+   "start": 42.479,
+   "end": 46.212,
+   "text": "I knelt down and told her there are only seven rooms."
+  },
+  {
+   "i": 8,
+   "start": 47.012,
+   "end": 51.769,
+   "text": "She shook her head. He knew your name. He said to tell you... he's ready for you."
+  },
+  {
+   "i": 9,
+   "start": 54.169,
+   "end": 58.159,
+   "text": "I pulled the alarm. The lights came up. The music died."
+  },
+  {
+   "i": 10,
+   "start": 59.159,
+   "end": 62.167,
+   "text": "We searched every room with flashlights."
+  },
+  {
+   "i": 11,
+   "start": 63.967,
+   "end": 67.337,
+   "text": "There was no eighth door. No hallway. Nothing."
+  },
+  {
+   "i": 12,
+   "start": 68.837,
+   "end": 72.869,
+   "text": "This morning, the manager posted next year's cast list."
+  },
+  {
+   "i": 13,
+   "start": 73.869,
+   "end": 76.771,
+   "text": "My name is on it... under room eight."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 14.903
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 14.903,
+   "end": 26.979
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 26.979,
+   "end": 35.377
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 980,
+   "bed": "drone",
+   "start": 35.377,
+   "end": 46.762
+  },
+  {
+   "id": "s5",
+   "from_line": 8,
+   "cx": 900,
+   "bed": "drone_rise",
+   "start": 46.762,
+   "end": 53.919
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "room",
+   "start": 53.919,
+   "end": 58.909
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 58.909,
+   "end": 68.587
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 68.587,
+   "end": 75.069,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 1.2
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 75.069,
+   "end": 77.171,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 77.171,
+   "end": 80.971
+  }
+ ],
+ "total": 80.971
+}

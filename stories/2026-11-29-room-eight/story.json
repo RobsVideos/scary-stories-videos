@@ -1,0 +1,43 @@
+{
+ "title": "Room Eight",
+ "slug": "2026-11-29-room-eight",
+ "hook": "I play a monster in a haunted house. The manager has one rule: there is no room eight... and if a guest ever mentions it, shut everything down.",
+ "voice": "am_onyx", "speed": 0.88,
+ "lines": [
+  "Every October, I play a monster in a haunted house at the edge of town.",
+  "Seven rooms. Fog machines, strobe lights, actors in rubber masks. Nothing real.",
+  "The manager has one rule, and she says it every night before the doors open.",
+  "There is no room eight. If a guest ever mentions room eight... shut it all down.",
+  "For three years, nobody ever did.",
+  "Then, on Halloween night, a little girl stopped me by the exit.",
+  "She tugged my sleeve and whispered, Room eight was the scariest. The man in there never moved.",
+  "I knelt down and told her there are only seven rooms.",
+  "She shook her head. He knew your name. He said to tell you... he's ready for you.",
+  "I pulled the alarm. The lights came up. The music died.",
+  "We searched every room with flashlights.",
+  "There was no eighth door. No hallway. Nothing.",
+  "This morning, the manager posted next year's cast list.",
+  "My name is on it... under room eight."
+ ],
+ "pauses": {"2": 0.7, "3": 1.2, "4": 0.8, "6": 0.9, "7": 0.8, "8": 2.4, "9": 1.0, "10": 1.8, "11": 1.5, "12": 1.0},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 4, "cx": 1000, "bed": "wind"},
+  {"id": "s4", "from_line": 6, "cx": 980, "bed": "drone"},
+  {"id": "s5", "from_line": 8, "cx": 900, "bed": "drone_rise"},
+  {"id": "s6", "from_line": 9, "cx": 960, "bed": "room"},
+  {"id": "s7", "from_line": 10, "cx": 960, "bed": "drone_deep"},
+  {"id": "s8", "from_line": 12, "cx": 960, "bed": "drone_deep"},
+  {"id": "s8b", "at": {"line": 13, "edge": "start", "offset": 1.2}, "cx": 960, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "whisper", "at": {"line": 6, "edge": "start", "offset": 1.2}, "dur": 3.0, "pan": -0.3},
+  {"sfx": "heartbeat", "at": {"line": 8, "edge": "start", "offset": 0.5}, "dur": 7.0, "every": 0.9},
+  {"sfx": "hit", "at": {"line": 9, "edge": "start", "offset": 0.0}},
+  {"sfx": "footsteps", "at": {"line": 10, "edge": "start", "offset": 0.2}, "dur": 5.0, "every": 0.6, "pan": 0.3},
+  {"sfx": "riser", "at": {"line": 12, "edge": "start", "offset": 0.5}, "dur": 5.0}
+ ],
+ "end_card": ["There is", "no room", "eight."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#hauntedhouse", "#fyp"]
+}
