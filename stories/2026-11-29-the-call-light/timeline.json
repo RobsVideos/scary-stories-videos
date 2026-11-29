@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.831,
+   "text": "I work nights at a nursing home on the edge of a small town."
+  },
+  {
+   "i": 1,
+   "start": 8.431,
+   "end": 14.617,
+   "text": "Twenty-two rooms. Twenty-one residents. Room nine has been empty since before I was hired."
+  },
+  {
+   "i": 2,
+   "start": 15.317,
+   "end": 19.925,
+   "text": "On my first night, the old nurse showed me the call board above the desk."
+  },
+  {
+   "i": 3,
+   "start": 20.525,
+   "end": 26.733,
+   "text": "She tapped the light for room nine and said... if this ever turns on, you don't go. You don't even answer."
+  },
+  {
+   "i": 4,
+   "start": 27.933,
+   "end": 30.621,
+   "text": "For two winters, it never did."
+  },
+  {
+   "i": 5,
+   "start": 31.421,
+   "end": 35.133,
+   "text": "Then last night, at three in the morning, it turned red."
+  },
+  {
+   "i": 6,
+   "start": 37.733,
+   "end": 41.275,
+   "text": "I sat very still. The whole hallway was quiet."
+  },
+  {
+   "i": 7,
+   "start": 42.675,
+   "end": 47.859,
+   "text": "Then the speaker crackled, and a thin voice said, Nurse? I can't find my glasses."
+  },
+  {
+   "i": 8,
+   "start": 49.059,
+   "end": 53.283,
+   "text": "I didn't answer. I just watched the red light... until it went out."
+  },
+  {
+   "i": 9,
+   "start": 55.083,
+   "end": 61.184,
+   "text": "At six, I did my rounds. Every resident was asleep. Room nine was dark and empty."
+  },
+  {
+   "i": 10,
+   "start": 62.184,
+   "end": 66.792,
+   "text": "But the bed was made... and a pair of glasses sat folded on the pillow."
+  },
+  {
+   "i": 11,
+   "start": 67.992,
+   "end": 72.472,
+   "text": "I picked them up. They were mine. The pair I lost my very first week."
+  },
+  {
+   "i": 12,
+   "start": 73.872,
+   "end": 77.392,
+   "text": "Tonight, the light for room nine came on again."
+  },
+  {
+   "i": 13,
+   "start": 79.592,
+   "end": 83.368,
+   "text": "And the voice said... Thank you, Nurse. Now I can see you."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 15.067
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 15.067,
+   "end": 27.683
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 1000,
+   "bed": "drone",
+   "start": 27.683,
+   "end": 37.483
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 1000,
+   "bed": "drone",
+   "start": 37.483,
+   "end": 48.809
+  },
+  {
+   "id": "s5",
+   "from_line": 8,
+   "cx": 940,
+   "bed": "drone_rise",
+   "start": 48.809,
+   "end": 54.833
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 900,
+   "bed": "room",
+   "start": 54.833,
+   "end": 61.934
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 900,
+   "bed": "drone_deep",
+   "start": 61.934,
+   "end": 73.622
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 73.622,
+   "end": 80.992,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 1.4
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 80.992,
+   "end": 83.768,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 83.768,
+   "end": 87.568
+  }
+ ],
+ "total": 87.568
+}

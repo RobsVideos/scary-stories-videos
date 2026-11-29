@@ -1,0 +1,44 @@
+{
+ "title": "The Call Light",
+ "slug": "2026-11-29-the-call-light",
+ "hook": "I work nights at a nursing home. One rule: if the call light for room nine ever turns on... don't go. Don't even answer.",
+ "voice": "am_onyx", "speed": 0.88,
+ "lines": [
+  "I work nights at a nursing home on the edge of a small town.",
+  "Twenty-two rooms. Twenty-one residents. Room nine has been empty since before I was hired.",
+  "On my first night, the old nurse showed me the call board above the desk.",
+  "She tapped the light for room nine and said... if this ever turns on, you don't go. You don't even answer.",
+  "For two winters, it never did.",
+  "Then last night, at three in the morning, it turned red.",
+  "I sat very still. The whole hallway was quiet.",
+  "Then the speaker crackled, and a thin voice said, Nurse? I can't find my glasses.",
+  "I didn't answer. I just watched the red light... until it went out.",
+  "At six, I did my rounds. Every resident was asleep. Room nine was dark and empty.",
+  "But the bed was made... and a pair of glasses sat folded on the pillow.",
+  "I picked them up. They were mine. The pair I lost my very first week.",
+  "Tonight, the light for room nine came on again.",
+  "And the voice said... Thank you, Nurse. Now I can see you."
+ ],
+ "pauses": {"1": 0.7, "3": 1.2, "4": 0.8, "5": 2.6, "6": 1.4, "7": 1.2, "8": 1.8, "9": 1.0, "10": 1.2, "11": 1.4, "12": 2.2},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 4, "cx": 1000, "bed": "drone"},
+  {"id": "s4", "from_line": 6, "cx": 1000, "bed": "drone"},
+  {"id": "s5", "from_line": 8, "cx": 940, "bed": "drone_rise"},
+  {"id": "s6", "from_line": 9, "cx": 900, "bed": "room"},
+  {"id": "s7", "from_line": 10, "cx": 900, "bed": "drone_deep"},
+  {"id": "s8", "from_line": 12, "cx": 960, "bed": "drone_deep"},
+  {"id": "s8b", "at": {"line": 13, "edge": "start", "offset": 1.4}, "cx": 960, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "clock", "at": {"line": 4, "edge": "start", "offset": 0.2}, "dur": 5.0, "pan": 0.4},
+  {"sfx": "hit", "at": {"line": 5, "edge": "end", "offset": 0.2}},
+  {"sfx": "static", "at": {"line": 7, "edge": "start", "offset": 1.0}, "dur": 2.0, "pan": 0.5},
+  {"sfx": "heartbeat", "at": {"line": 8, "edge": "start", "offset": 0.3}, "dur": 6.0, "every": 0.9},
+  {"sfx": "footsteps", "at": {"line": 9, "edge": "start", "offset": 0.3}, "dur": 4.5, "every": 0.6, "pan": -0.3},
+  {"sfx": "riser", "at": {"line": 12, "edge": "start", "offset": 0.5}, "dur": 5.0}
+ ],
+ "end_card": ["Never answer", "room nine.", "It can see you now."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#nightshift", "#fyp"]
+}
