@@ -1,0 +1,172 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.94,
+   "text": "At Jenna's sleepovers, there was one rule, and her mom said it every single time."
+  },
+  {
+   "i": 1,
+   "start": 9.44,
+   "end": 14.197,
+   "text": "I only say goodnight once. If you ever hear it twice... don't say it back."
+  },
+  {
+   "i": 2,
+   "start": 14.997,
+   "end": 18.965,
+   "text": "We laughed about it. We were twelve. It sounded like a joke."
+  },
+  {
+   "i": 3,
+   "start": 19.565,
+   "end": 25.603,
+   "text": "That night, we lay in sleeping bags on her bedroom floor, the hallway light glowing under the door."
+  },
+  {
+   "i": 4,
+   "start": 26.103,
+   "end": 31.393,
+   "text": "Her mom leaned in, smiled, and said... goodnight, girls. Then the door clicked shut."
+  },
+  {
+   "i": 5,
+   "start": 32.593,
+   "end": 36.647,
+   "text": "Hours later, I woke up to the floorboards creaking in the hall."
+  },
+  {
+   "i": 6,
+   "start": 37.247,
+   "end": 41.663,
+   "text": "The light under the door went dark... in two places. Like feet."
+  },
+  {
+   "i": 7,
+   "start": 43.263,
+   "end": 47.103,
+   "text": "Then, very softly, through the crack... goodnight, girls."
+  },
+  {
+   "i": 8,
+   "start": 48.703,
+   "end": 52.329,
+   "text": "I squeezed my eyes shut. I didn't make a sound."
+  },
+  {
+   "i": 9,
+   "start": 53.329,
+   "end": 57.041,
+   "text": "Beside me, Jenna whispered, half asleep... goodnight."
+  },
+  {
+   "i": 10,
+   "start": 59.241,
+   "end": 65.791,
+   "text": "At breakfast, Jenna smiled at me too long. Her mom watched her the whole time, and never said a word."
+  },
+  {
+   "i": 11,
+   "start": 66.791,
+   "end": 70.951,
+   "text": "That was twenty years ago. Jenna and I are still best friends."
+  },
+  {
+   "i": 12,
+   "start": 71.751,
+   "end": 76.636,
+   "text": "This morning, my daughter came home from her first sleepover at Jenna's house..."
+  },
+  {
+   "i": 13,
+   "start": 77.036,
+   "end": 80.812,
+   "text": "and asked me why Jenna always says goodnight twice."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 14.747
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 14.747,
+   "end": 25.853
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 980,
+   "bed": "room",
+   "start": 25.853,
+   "end": 32.343
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "start": 32.343,
+   "end": 43.013
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 1000,
+   "bed": "drone_rise",
+   "start": 43.013,
+   "end": 58.991
+  },
+  {
+   "id": "s6",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "room",
+   "start": 58.991,
+   "end": 66.541
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 66.541,
+   "end": 76.836,
+   "fade_out": false
+  },
+  {
+   "id": "s7b",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 76.836,
+   "end": 81.212,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 81.212,
+   "end": 85.012
+  }
+ ],
+ "total": 85.012
+}
