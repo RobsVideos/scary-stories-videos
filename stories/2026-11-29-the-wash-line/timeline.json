@@ -1,0 +1,177 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.041,
+   "text": "My aunt had one rule at her cottage by the marsh."
+  },
+  {
+   "i": 1,
+   "start": 7.641,
+   "end": 14.383,
+   "text": "Every sheet comes off the clothesline before dark. And if you ever count one more than you hung... leave it out there."
+  },
+  {
+   "i": 2,
+   "start": 15.183,
+   "end": 20.879,
+   "text": "That summer, I hung four white sheets every morning. And every evening, I brought in four."
+  },
+  {
+   "i": 3,
+   "start": 21.579,
+   "end": 27.083,
+   "text": "Then one night, a storm rolled in early, and I ran out in the dark to grab them."
+  },
+  {
+   "i": 4,
+   "start": 27.683,
+   "end": 30.115,
+   "text": "One. Two. Three. Four."
+  },
+  {
+   "i": 5,
+   "start": 31.315,
+   "end": 32.194,
+   "text": "Five."
+  },
+  {
+   "i": 6,
+   "start": 33.794,
+   "end": 41.709,
+   "text": "The wind was whipping every sheet on the line... except the fifth. It hung perfectly still. Like something was standing inside it."
+  },
+  {
+   "i": 7,
+   "start": 44.509,
+   "end": 48.242,
+   "text": "I yanked down the sheets closest to me, and I ran."
+  },
+  {
+   "i": 8,
+   "start": 49.042,
+   "end": 54.631,
+   "text": "My aunt was waiting at the back door. She locked it behind me, and turned off the porch light."
+  },
+  {
+   "i": 9,
+   "start": 55.431,
+   "end": 58.354,
+   "text": "You left it out there, right? she whispered."
+  },
+  {
+   "i": 10,
+   "start": 59.354,
+   "end": 61.893,
+   "text": "I nodded. I was sure I had."
+  },
+  {
+   "i": 11,
+   "start": 62.893,
+   "end": 67.714,
+   "text": "Then she looked down at the bundle in my arms... and slowly started counting."
+  },
+  {
+   "i": 12,
+   "start": 69.714,
+   "end": 73.17,
+   "text": "There were five. And the one on top was warm."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 900,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 14.933
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "wind",
+   "start": 14.933,
+   "end": 21.329
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "rain",
+   "start": 21.329,
+   "end": 31.065,
+   "fade_out": false
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 1150,
+   "bed": "rain",
+   "cut": true,
+   "start": 31.065,
+   "end": 33.544,
+   "fade_in": false
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 33.544,
+   "end": 44.259
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 1000,
+   "bed": "rain",
+   "start": 44.259,
+   "end": 48.792
+  },
+  {
+   "id": "s7",
+   "from_line": 8,
+   "cx": 1000,
+   "bed": "room",
+   "start": 48.792,
+   "end": 62.643
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone",
+   "start": 62.643,
+   "end": 70.914,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 12,
+    "edge": "start",
+    "offset": 1.2
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 70.914,
+   "end": 73.57000000000001,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 73.57000000000001,
+   "end": 77.37
+  }
+ ],
+ "total": 77.37
+}
