@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#0a0b13"/>
+<rect x="1080" y="170" width="380" height="440" fill="#141a33"/>
+<circle cx="1150" cy="230" r="2" fill="#dfe3f5" opacity="0.5"/><circle cx="1300" cy="260" r="2" fill="#dfe3f5" opacity="0.5"/><circle cx="1400" cy="210" r="2" fill="#dfe3f5" opacity="0.5"/><circle cx="1220" cy="330" r="2" fill="#dfe3f5" opacity="0.5"/><circle cx="1380" cy="380" r="2" fill="#dfe3f5" opacity="0.5"/>
+<rect x="1080" y="170" width="380" height="440" fill="none" stroke="#05060a" stroke-width="18"/>
+<line x1="1270" y1="170" x2="1270" y2="610" stroke="#05060a" stroke-width="10"/>
+<line x1="1080" y1="390" x2="1460" y2="390" stroke="#05060a" stroke-width="10"/>
+<polygon points="1080,610 1460,610 1560,1080 900,1080" fill="#7f8db8" opacity="0.06"/>
+<path d="M1040 150 C1060 400 1020 600 1050 760 L990 760 C980 560 1000 360 990 150Z" fill="#141420"/>
+<path d="M1500 150 C1480 400 1520 600 1490 760 L1550 760 C1560 560 1540 360 1550 150Z" fill="#141420"/>
+<rect x="0" y="760" width="1920" height="320" fill="#07070c"/>
+<path d="M300 700 L900 700 L920 900 L280 900Z" fill="#1b1c2a"/>
+<path d="M280 760 Q600 700 920 770 L920 900 L280 900Z" fill="#232438"/>
+<ellipse cx="420" cy="720" rx="110" ry="40" fill="#2c2d42"/>
+<rect x="560" y="600" width="230" height="150" rx="14" fill="#0c0c12"/>
+<rect x="580" y="625" width="190" height="90" rx="8" fill="#140405"/>
+<text x="675" y="696" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="64" fill="#ff3b2f">3:12</text>
+<circle cx="675" cy="670" r="110" fill="#ff3b2f" opacity="0.25" filter="url(#blur30)"/>
+<polygon points="1460,560 1560,520 1560,600 1460,590" fill="#ffd27a" opacity="0.0"/>
+<circle cx="1380" cy="560" r="60" fill="#ffd27a" opacity="0.35" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
