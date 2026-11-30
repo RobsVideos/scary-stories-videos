@@ -1,0 +1,159 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.94,
+   "text": "I bake bread at three in the morning, in a tiny bakery at the edge of a mountain town."
+  },
+  {
+   "i": 1,
+   "start": 9.64,
+   "end": 15.272,
+   "text": "The old baker who trained me left one rule, chalked inside the lid of the flour bin."
+  },
+  {
+   "i": 2,
+   "start": 15.872,
+   "end": 21.44,
+   "text": "Before four a.m., leave one warm loaf on the back step. Every night. Never skip."
+  },
+  {
+   "i": 3,
+   "start": 22.34,
+   "end": 28.633,
+   "text": "For a whole year, I never did. And every morning, the loaf was gone... and the step was swept clean."
+  },
+  {
+   "i": 4,
+   "start": 29.233,
+   "end": 32.071,
+   "text": "Never a footprint. Never a crumb."
+  },
+  {
+   "i": 5,
+   "start": 33.271,
+   "end": 35.148,
+   "text": "Then came the blizzard."
+  },
+  {
+   "i": 6,
+   "start": 36.548,
+   "end": 41.817,
+   "text": "At two a.m., the power died. The ovens went cold. There was no bread to leave."
+  },
+  {
+   "i": 7,
+   "start": 42.817,
+   "end": 47.041,
+   "text": "At four o'clock exactly... something knocked on the back door."
+  },
+  {
+   "i": 8,
+   "start": 49.841,
+   "end": 54.001,
+   "text": "I didn't answer. I just stood there in the dark, holding my breath."
+  },
+  {
+   "i": 9,
+   "start": 55.001,
+   "end": 60.079,
+   "text": "The knocking stopped. The wind died down. And for a long time... nothing."
+  },
+  {
+   "i": 10,
+   "start": 61.679,
+   "end": 66.564,
+   "text": "I crept to the window. Fresh snow covered the step. Not a single track."
+  },
+  {
+   "i": 11,
+   "start": 67.764,
+   "end": 73.055,
+   "text": "Then, behind me, in the pitch-black kitchen... the cold oven door creaked open."
+  },
+  {
+   "i": 12,
+   "start": 75.255,
+   "end": 80.823,
+   "text": "And something whispered, so close I felt its breath... That's alright. I'll help myself."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 9.39
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 9.39,
+   "end": 22.09
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 22.09,
+   "end": 33.021
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 33.021,
+   "end": 42.567
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 900,
+   "bed": "drone",
+   "start": 42.567,
+   "end": 54.751
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 54.751,
+   "end": 67.514
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone",
+   "start": 67.514,
+   "end": 75.005
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 940,
+   "bed": "drone_deep",
+   "start": 75.005,
+   "end": 81.223
+  },
+  {
+   "id": "_end",
+   "start": 81.223,
+   "end": 85.023
+  }
+ ],
+ "total": 85.023
+}

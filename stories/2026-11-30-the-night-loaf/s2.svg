@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="wall2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2618"/><stop offset="1" stop-color="#22160d"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#120c08"/>
+<rect x="0" y="0" width="1920" height="700" fill="url(#wall2)"/>
+<line x1="0" y1="60" x2="1920" y2="60" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="130" x2="1920" y2="130" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="200" x2="1920" y2="200" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="270" x2="1920" y2="270" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="340" x2="1920" y2="340" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="410" x2="1920" y2="410" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="480" x2="1920" y2="480" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="550" x2="1920" y2="550" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="620" x2="1920" y2="620" stroke="#1d130c" stroke-width="3" opacity="0.6"/><line x1="0" y1="690" x2="1920" y2="690" stroke="#1d130c" stroke-width="3" opacity="0.6"/>
+<rect x="0" y="700" width="1920" height="380" fill="#2b1b10"/>
+<rect x="0" y="700" width="1920" height="14" fill="#3d2717"/>
+<circle cx="960" cy="120" r="300" fill="#ffb54a" opacity="0.18" filter="url(#blur60)"/>
+<line x1="960" y1="0" x2="960" y2="90" stroke="#0a0705" stroke-width="5"/>
+<path d="M910 120 L1010 120 L985 90 L935 90Z" fill="#1a110b"/>
+<ellipse cx="960" cy="124" rx="22" ry="10" fill="#ffd58a"/>
+<!-- open lid -->
+<polygon points="640,250 1280,250 1300,560 620,560" fill="#4a3020"/>
+<polygon points="660,270 1260,270 1276,540 644,540" fill="#20140c"/>
+<line x1="740" y1="270" x2="729" y2="540" stroke="#2a1a10" stroke-width="4"/><line x1="830" y1="270" x2="824" y2="540" stroke="#2a1a10" stroke-width="4"/><line x1="920" y1="270" x2="918" y2="540" stroke="#2a1a10" stroke-width="4"/><line x1="1010" y1="270" x2="1012" y2="540" stroke="#2a1a10" stroke-width="4"/><line x1="1100" y1="270" x2="1107" y2="540" stroke="#2a1a10" stroke-width="4"/><line x1="1190" y1="270" x2="1202" y2="540" stroke="#2a1a10" stroke-width="4"/>
+<g font-family="DejaVu Serif, serif" fill="#e8e4da" opacity="0.88" text-anchor="middle" transform="rotate(-1.5 960 400)">
+<text x="960" y="350" font-size="54" letter-spacing="4">ONE LOAF</text>
+<text x="960" y="425" font-size="54" letter-spacing="4">ON THE STEP</text>
+<text x="960" y="500" font-size="40" letter-spacing="8">NEVER SKIP</text>
+</g>
+<line x1="800" y1="512" x2="1120" y2="508" stroke="#e8e4da" stroke-width="4" opacity="0.7"/>
+<!-- bin -->
+<rect x="620" y="560" width="680" height="360" fill="#5a3a24"/>
+<rect x="620" y="560" width="680" height="30" fill="#6e4a2e"/>
+<line x1="620" y1="660" x2="1300" y2="660" stroke="#3e2716" stroke-width="4"/><line x1="620" y1="760" x2="1300" y2="760" stroke="#3e2716" stroke-width="4"/><line x1="620" y1="860" x2="1300" y2="860" stroke="#3e2716" stroke-width="4"/>
+<ellipse cx="960" cy="575" rx="300" ry="18" fill="#efe9dc"/>
+<!-- flour sacks + rolling pin -->
+<path d="M250 940 C220 820 260 720 300 690 L420 690 C460 720 500 820 470 940Z" fill="#c9bea6"/>
+<path d="M300 690 L320 660 L400 660 L420 690Z" fill="#a89d85"/>
+<path d="M1500 950 C1470 830 1510 740 1550 710 L1670 710 C1710 740 1750 830 1720 950Z" fill="#b6ab93"/>
+<rect x="1360" y="880" width="300" height="34" rx="17" fill="#9a6b3e" transform="rotate(-8 1510 897)"/>
+<ellipse cx="960" cy="1010" rx="500" ry="40" fill="#efe9dc" opacity="0.15" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
