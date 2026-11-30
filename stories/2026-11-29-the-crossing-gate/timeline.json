@@ -1,0 +1,191 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.257,
+   "text": "Everybody in my town knows the rule about the Miller Road crossing."
+  },
+  {
+   "i": 1,
+   "start": 8.857,
+   "end": 14.852,
+   "text": "If the bells ring after midnight, and no train comes... you wait. You never drive around the gate."
+  },
+  {
+   "i": 2,
+   "start": 15.652,
+   "end": 20.921,
+   "text": "My dad told me that the night I got my license. He made me say it back to him."
+  },
+  {
+   "i": 3,
+   "start": 21.521,
+   "end": 25.959,
+   "text": "Last Friday, I was driving home from work at one in the morning."
+  },
+  {
+   "i": 4,
+   "start": 26.659,
+   "end": 31.971,
+   "text": "The red lights started flashing. The gate came down. The bells began to ring."
+  },
+  {
+   "i": 5,
+   "start": 34.171,
+   "end": 38.736,
+   "text": "I looked down the tracks both ways. No headlight. No horn. Nothing."
+  },
+  {
+   "i": 6,
+   "start": 39.536,
+   "end": 45.68,
+   "text": "Then I heard it... a train rushing past, so close my whole car shook. But there was nothing there."
+  },
+  {
+   "i": 7,
+   "start": 46.68,
+   "end": 50.989,
+   "text": "And then the sound slowed down... and stopped. Right in front of me."
+  },
+  {
+   "i": 8,
+   "start": 51.989,
+   "end": 54.933,
+   "text": "I heard a heavy door slide open."
+  },
+  {
+   "i": 9,
+   "start": 56.133,
+   "end": 60.4,
+   "text": "Footsteps, crunching on the gravel... walking toward my car."
+  },
+  {
+   "i": 10,
+   "start": 62.6,
+   "end": 65.117,
+   "text": "Then nothing. Just the bells."
+  },
+  {
+   "i": 11,
+   "start": 66.117,
+   "end": 72.859,
+   "text": "After a long minute, the gate lifted, and the road was empty. I drove home with both hands on the wheel."
+  },
+  {
+   "i": 12,
+   "start": 73.759,
+   "end": 77.769,
+   "text": "At the first stop sign, I heard a soft click behind me."
+  },
+  {
+   "i": 13,
+   "start": 78.969,
+   "end": 81.487,
+   "text": "The back seatbelt... buckling."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 15.402
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 1150,
+   "bed": "wind",
+   "start": 15.402,
+   "end": 26.409
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 26.409,
+   "end": 33.921,
+   "fade_out": false
+  },
+  {
+   "id": "s3b",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "cut": true,
+   "start": 33.921,
+   "end": 39.286,
+   "fade_in": false
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 39.286,
+   "end": 46.43
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 46.43,
+   "end": 55.883
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone",
+   "start": 55.883,
+   "end": 65.867
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "wind",
+   "start": 65.867,
+   "end": 73.509
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "room",
+   "start": 73.509,
+   "end": 79.869,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 0.9
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 79.869,
+   "end": 81.887,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 81.887,
+   "end": 85.687
+  }
+ ],
+ "total": 85.687
+}

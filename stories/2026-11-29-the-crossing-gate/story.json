@@ -1,0 +1,185 @@
+{
+ "title": "The Crossing Gate",
+ "slug": "2026-11-29-the-crossing-gate",
+ "hook": "Everybody in my town knows the rule: if the crossing bells ring after midnight and no train comes... you wait. You never drive around the gate.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "Everybody in my town knows the rule about the Miller Road crossing.",
+  "If the bells ring after midnight, and no train comes... you wait. You never drive around the gate.",
+  "My dad told me that the night I got my license. He made me say it back to him.",
+  "Last Friday, I was driving home from work at one in the morning.",
+  "The red lights started flashing. The gate came down. The bells began to ring.",
+  "I looked down the tracks both ways. No headlight. No horn. Nothing.",
+  "Then I heard it... a train rushing past, so close my whole car shook. But there was nothing there.",
+  "And then the sound slowed down... and stopped. Right in front of me.",
+  "I heard a heavy door slide open.",
+  "Footsteps, crunching on the gravel... walking toward my car.",
+  "Then nothing. Just the bells.",
+  "After a long minute, the gate lifted, and the road was empty. I drove home with both hands on the wheel.",
+  "At the first stop sign, I heard a soft click behind me.",
+  "The back seatbelt... buckling."
+ ],
+ "pauses": {
+  "1": 0.8,
+  "3": 0.7,
+  "4": 2.2,
+  "5": 0.8,
+  "6": 1.0,
+  "7": 1.0,
+  "8": 1.2,
+  "9": 2.2,
+  "10": 1.0,
+  "11": 0.9,
+  "12": 1.2
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind"
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 1150,
+   "bed": "wind"
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s3b",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "cut": true
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise"
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_deep"
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "wind"
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "room"
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 0.9
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true
+  }
+ ],
+ "events": [
+  {
+   "sfx": "monitor",
+   "at": {
+    "line": 4,
+    "edge": "start",
+    "offset": 2.2
+   },
+   "dur": 6.0,
+   "gain": -4
+  },
+  {
+   "sfx": "riser",
+   "at": {
+    "line": 6,
+    "edge": "start",
+    "offset": 0.8
+   },
+   "dur": 4.0
+  },
+  {
+   "sfx": "creak",
+   "at": {
+    "line": 8,
+    "edge": "end",
+    "offset": 0.1
+   },
+   "dur": 1.4
+  },
+  {
+   "sfx": "footsteps",
+   "at": {
+    "line": 9,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "dur": 2.4,
+   "every": 0.5,
+   "pan": 0.3
+  },
+  {
+   "sfx": "monitor",
+   "at": {
+    "line": 10,
+    "edge": "start",
+    "offset": 1.0
+   },
+   "dur": 3.0,
+   "gain": -6
+  },
+  {
+   "sfx": "lock",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "pan": -0.3
+  },
+  {
+   "sfx": "hit",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 0.9
+   }
+  }
+ ],
+ "end_card": [
+  "If the bells ring",
+  "and no train comes...",
+  "lock your doors."
+ ],
+ "hashtags": [
+  "#scarystories",
+  "#horrorstories",
+  "#creepy",
+  "#scary",
+  "#horrortok",
+  "#fyp"
+ ]
+}
