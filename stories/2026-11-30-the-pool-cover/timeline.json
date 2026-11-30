@@ -1,0 +1,165 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.617,
+   "text": "The hotel gave me one rule for closing the indoor pool."
+  },
+  {
+   "i": 1,
+   "start": 8.217,
+   "end": 14.276,
+   "text": "At ten, the cover goes on. And if you ever see a hand pressed up underneath it... don't lift it."
+  },
+  {
+   "i": 2,
+   "start": 15.076,
+   "end": 18.084,
+   "text": "I thought it was a joke. Nobody laughed."
+  },
+  {
+   "i": 3,
+   "start": 18.984,
+   "end": 25.128,
+   "text": "For two months, I rolled that heavy blue cover over empty water, turned off the lights, and went home."
+  },
+  {
+   "i": 4,
+   "start": 25.728,
+   "end": 30.592,
+   "text": "Then, last Tuesday, halfway across the deep end... something tapped on it."
+  },
+  {
+   "i": 5,
+   "start": 33.192,
+   "end": 34.387,
+   "text": "From below."
+  },
+  {
+   "i": 6,
+   "start": 35.587,
+   "end": 41.347,
+   "text": "A hand rose under the plastic. Pale. Fingers spread. Like someone pressing on a window."
+  },
+  {
+   "i": 7,
+   "start": 42.047,
+   "end": 46.441,
+   "text": "Then a voice, muffled and wet... Please. I can't find the stairs."
+  },
+  {
+   "i": 8,
+   "start": 48.041,
+   "end": 51.412,
+   "text": "Every part of me wanted to rip that cover back."
+  },
+  {
+   "i": 9,
+   "start": 52.112,
+   "end": 57.147,
+   "text": "I didn't. I sat on the cold tile until sunrise, listening to it knock."
+  },
+  {
+   "i": 10,
+   "start": 59.347,
+   "end": 63.891,
+   "text": "In the morning, I rolled the cover off. The water was clear. Empty."
+  },
+  {
+   "i": 11,
+   "start": 64.891,
+   "end": 69.925,
+   "text": "The manager walked in, saw my face, and nodded. Good. You didn't lift it."
+  },
+  {
+   "i": 12,
+   "start": 70.725,
+   "end": 74.373,
+   "text": "The guy before you did. That was his voice you heard."
+  },
+  {
+   "i": 13,
+   "start": 76.173,
+   "end": 81.443,
+   "text": "Tonight, I heard two voices under the cover... and the second one was the manager's."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1150,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 14.826
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 14.826,
+   "end": 25.478
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 25.478,
+   "end": 35.337
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 35.337,
+   "end": 47.791
+  },
+  {
+   "id": "s5",
+   "from_line": 8,
+   "cx": 800,
+   "bed": "drone",
+   "start": 47.791,
+   "end": 59.097
+  },
+  {
+   "id": "s6",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "room",
+   "start": 59.097,
+   "end": 64.641
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 1060,
+   "bed": "room",
+   "start": 64.641,
+   "end": 75.923
+  },
+  {
+   "id": "s8",
+   "from_line": 13,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 75.923,
+   "end": 81.843
+  },
+  {
+   "id": "_end",
+   "start": 81.843,
+   "end": 85.643
+  }
+ ],
+ "total": 85.643
+}

@@ -1,0 +1,44 @@
+{
+ "title": "The Pool Cover",
+ "slug": "2026-11-30-the-pool-cover",
+ "hook": "The hotel gave me one rule for closing the indoor pool: if you ever see a hand pressed up under the cover... don't lift it.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "The hotel gave me one rule for closing the indoor pool.",
+  "At ten, the cover goes on. And if you ever see a hand pressed up underneath it... don't lift it.",
+  "I thought it was a joke. Nobody laughed.",
+  "For two months, I rolled that heavy blue cover over empty water, turned off the lights, and went home.",
+  "Then, last Tuesday, halfway across the deep end... something tapped on it.",
+  "From below.",
+  "A hand rose under the plastic. Pale. Fingers spread. Like someone pressing on a window.",
+  "Then a voice, muffled and wet... Please. I can't find the stairs.",
+  "Every part of me wanted to rip that cover back.",
+  "I didn't. I sat on the cold tile until sunrise, listening to it knock.",
+  "In the morning, I rolled the cover off. The water was clear. Empty.",
+  "The manager walked in, saw my face, and nodded. Good. You didn't lift it.",
+  "The guy before you did. That was his voice you heard.",
+  "Tonight, I heard two voices under the cover... and the second one was the manager's."
+ ],
+ "pauses": {"0": 0.6, "1": 0.8, "2": 0.9, "3": 0.6, "4": 2.6, "5": 1.2, "6": 0.7, "7": 1.6, "8": 0.7, "9": 2.2, "10": 1.0, "11": 0.8, "12": 1.8},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 1150, "bed": "wind"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 4, "cx": 960, "bed": "drone"},
+  {"id": "s4", "from_line": 6, "cx": 960, "bed": "drone_rise"},
+  {"id": "s5", "from_line": 8, "cx": 800, "bed": "drone"},
+  {"id": "s6", "from_line": 10, "cx": 960, "bed": "room"},
+  {"id": "s7", "from_line": 11, "cx": 1060, "bed": "room"},
+  {"id": "s8", "from_line": 13, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "creak", "at": {"line": 3, "edge": "start", "offset": 0.4}, "dur": 3.0, "pan": 0.3, "gain": -4},
+  {"sfx": "knock", "at": {"line": 4, "edge": "end", "offset": 0.4}, "gain": -3},
+  {"sfx": "whisper", "at": {"line": 7, "edge": "start", "offset": 1.6}, "dur": 3.0, "pan": -0.2},
+  {"sfx": "heartbeat", "at": {"line": 8, "edge": "start", "offset": 0.0}, "dur": 4.0, "every": 0.85},
+  {"sfx": "knock3", "at": {"line": 9, "edge": "end", "offset": 0.3}, "gain": -6},
+  {"sfx": "hit", "at": {"line": 12, "edge": "start", "offset": 0.1}}
+ ],
+ "end_card": ["Never lift", "the pool cover.", "Not for anyone."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}
