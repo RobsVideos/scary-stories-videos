@@ -1,0 +1,195 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.364,
+   "text": "I reset escape rooms after closing. The owner gave me one rule."
+  },
+  {
+   "i": 1,
+   "start": 8.964,
+   "end": 14.66,
+   "text": "If the camera ever shows someone in Room Four after midnight... don't send a hint. Not one."
+  },
+  {
+   "i": 2,
+   "start": 15.46,
+   "end": 21.177,
+   "text": "For two months, Room Four stayed dark. Just a locked door, and a red timer on the wall."
+  },
+  {
+   "i": 3,
+   "start": 21.777,
+   "end": 27.132,
+   "text": "Then, last Friday, at one minute past midnight... the timer started on its own."
+  },
+  {
+   "i": 4,
+   "start": 29.532,
+   "end": 37.169,
+   "text": "On the monitor, a woman in a gray coat was already inside, solving the puzzles. Fast. Like she'd done them a hundred times."
+  },
+  {
+   "i": 5,
+   "start": 37.769,
+   "end": 40.841,
+   "text": "The bookshelf. The safe. The old trunk."
+  },
+  {
+   "i": 6,
+   "start": 41.841,
+   "end": 45.041,
+   "text": "Then she reached the last lock... and stopped."
+  },
+  {
+   "i": 7,
+   "start": 46.641,
+   "end": 50.844,
+   "text": "She turned to the camera, and slowly held up a sheet of paper."
+  },
+  {
+   "i": 8,
+   "start": 52.044,
+   "end": 54.369,
+   "text": "Please. Just one hint."
+  },
+  {
+   "i": 9,
+   "start": 56.169,
+   "end": 61.183,
+   "text": "I kept my hands in my lap, and watched the timer run down... to zero."
+  },
+  {
+   "i": 10,
+   "start": 63.583,
+   "end": 68.383,
+   "text": "The lights in Room Four went out. When they came back on... she was gone."
+  },
+  {
+   "i": 11,
+   "start": 69.783,
+   "end": 73.132,
+   "text": "This morning, I asked the owner who she was."
+  },
+  {
+   "i": 12,
+   "start": 73.932,
+   "end": 77.687,
+   "text": "He didn't even look up. She worked your shift last winter."
+  },
+  {
+   "i": 13,
+   "start": 79.087,
+   "end": 80.559,
+   "text": "She sent a hint."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 15.21
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 15.21,
+   "end": 27.332,
+   "fade_out": false
+  },
+  {
+   "id": "s2b",
+   "at": {
+    "line": 3,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "cx": 960,
+   "bed": "drone",
+   "cut": true,
+   "start": 27.332,
+   "end": 29.282,
+   "fade_in": false
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 900,
+   "bed": "drone",
+   "start": 29.282,
+   "end": 41.591
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 41.591,
+   "end": 46.391
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 46.391,
+   "end": 55.919
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "room",
+   "start": 55.919,
+   "end": 65.18299999999999,
+   "fade_out": false
+  },
+  {
+   "id": "s6b",
+   "at": {
+    "line": 10,
+    "edge": "start",
+    "offset": 1.6
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 65.18299999999999,
+   "end": 69.533,
+   "fade_in": false
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "room",
+   "start": 69.533,
+   "end": 78.837
+  },
+  {
+   "id": "s8",
+   "from_line": 13,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 78.837,
+   "end": 80.959
+  },
+  {
+   "id": "_end",
+   "start": 80.959,
+   "end": 84.759
+  }
+ ],
+ "total": 84.759
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Room Four",
+ "slug": "2026-12-01-room-four",
+ "hook": "I reset escape rooms after closing. One rule: if someone shows up on the Room Four camera after midnight... don't send a hint.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I reset escape rooms after closing. The owner gave me one rule.",
+  "If the camera ever shows someone in Room Four after midnight... don't send a hint. Not one.",
+  "For two months, Room Four stayed dark. Just a locked door, and a red timer on the wall.",
+  "Then, last Friday, at one minute past midnight... the timer started on its own.",
+  "On the monitor, a woman in a gray coat was already inside, solving the puzzles. Fast. Like she'd done them a hundred times.",
+  "The bookshelf. The safe. The old trunk.",
+  "Then she reached the last lock... and stopped.",
+  "She turned to the camera, and slowly held up a sheet of paper.",
+  "Please. Just one hint.",
+  "I kept my hands in my lap, and watched the timer run down... to zero.",
+  "The lights in Room Four went out. When they came back on... she was gone.",
+  "This morning, I asked the owner who she was.",
+  "He didn't even look up. She worked your shift last winter.",
+  "She sent a hint."
+ ],
+ "pauses": {"0": 0.6, "1": 0.8, "2": 0.6, "3": 2.4, "4": 0.6, "5": 1.0, "6": 1.6, "7": 1.2, "8": 1.8, "9": 2.4, "10": 1.4, "11": 0.8, "12": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "room"},
+  {"id": "s2b", "at": {"line": 3, "edge": "end", "offset": 0.2}, "cx": 960, "bed": "drone", "cut": true},
+  {"id": "s3", "from_line": 4, "cx": 900, "bed": "drone"},
+  {"id": "s4", "from_line": 6, "cx": 960, "bed": "drone_rise"},
+  {"id": "s5", "from_line": 7, "cx": 960, "bed": "drone_rise"},
+  {"id": "s6", "from_line": 9, "cx": 960, "bed": "room"},
+  {"id": "s6b", "at": {"line": 10, "edge": "start", "offset": 1.6}, "cx": 960, "bed": "drone_deep", "cut": true},
+  {"id": "s7", "from_line": 11, "cx": 960, "bed": "room"},
+  {"id": "s8", "from_line": 13, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "clock", "at": {"line": 3, "edge": "end", "offset": 0.2}, "dur": 2.2, "pan": 0.3},
+  {"sfx": "hit", "at": {"line": 3, "edge": "end", "offset": 0.2}},
+  {"sfx": "lock", "at": {"line": 6, "edge": "start", "offset": 1.4}, "pan": -0.2},
+  {"sfx": "static", "at": {"line": 8, "edge": "start", "offset": -0.3}, "dur": 2.0, "gain": -6},
+  {"sfx": "clock", "at": {"line": 9, "edge": "start", "offset": 0.5}, "dur": 5.5, "pan": 0.4},
+  {"sfx": "boom", "at": {"line": 10, "edge": "start", "offset": 1.4}}
+ ],
+ "end_card": ["Never send", "a hint", "to Room Four."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#escaperoom", "#fyp"]
+}
