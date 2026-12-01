@@ -1,0 +1,44 @@
+{
+ "title": "The Dark Minute",
+ "slug": "2026-11-30-the-dark-minute",
+ "hook": "Deep in the cave, we switch off every lamp for one minute of perfect dark. The rule: if a hand takes yours... let go.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I lead the last tour of the day, deep inside Hollow Rock Caverns.",
+  "At the bottom, in the Cathedral Room, we switch off every lamp... for one minute of perfect dark.",
+  "The old guide who trained me had one rule about that minute.",
+  "If a hand takes yours in the dark... let go. Don't squeeze it. Don't say a word.",
+  "All summer, nothing. Just nervous laughs, and dripping water.",
+  "Then came the last tour of the season. Eleven tourists. All grown-ups.",
+  "I counted down. Three... two... one. Lights out.",
+  "And a small, cold hand slid into mine.",
+  "I told myself it was someone's nervous wife. Someone's joke.",
+  "But it was so small. And the fingers were wet... like the cave walls.",
+  "So I let go. Just like the rule said.",
+  "When the lamps came back on, all eleven of them were staring at me.",
+  "Not at my face. At my hand.",
+  "Because something was still holding it."
+ ],
+ "pauses": {"0": 0.6, "1": 0.8, "2": 0.7, "3": 1.0, "4": 0.8, "5": 0.8, "6": 1.6, "7": 2.4, "8": 0.7, "9": 1.2, "10": 2.4, "11": 0.8, "12": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "drone_deep"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 4, "cx": 960, "bed": "room"},
+  {"id": "s4", "from_line": 6, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 7, "cx": 960, "bed": "drone_rise"},
+  {"id": "s6", "from_line": 10, "cx": 960, "bed": "drone"},
+  {"id": "s7", "from_line": 11, "cx": 960, "bed": "room"},
+  {"id": "s8", "from_line": 13, "cx": 900, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "footsteps", "at": {"line": 0, "edge": "start", "offset": 0.2}, "dur": 4.0, "every": 0.6, "gain": -8},
+  {"sfx": "lock", "at": {"line": 6, "edge": "end", "offset": 0.1}, "gain": -2},
+  {"sfx": "heartbeat", "at": {"line": 7, "edge": "end", "offset": 0.2}, "dur": 6.0, "every": 0.85},
+  {"sfx": "whisper", "at": {"line": 9, "edge": "end", "offset": 0.1}, "dur": 2.2, "pan": -0.3, "gain": -4},
+  {"sfx": "lock", "at": {"line": 10, "edge": "end", "offset": 0.9}, "gain": -2},
+  {"sfx": "hit", "at": {"line": 13, "edge": "start", "offset": 0.1}}
+ ],
+ "end_card": ["If a hand takes yours", "in the dark, let go...", "if it lets you."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}
