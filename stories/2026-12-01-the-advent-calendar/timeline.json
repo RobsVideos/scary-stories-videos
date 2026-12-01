@@ -1,0 +1,176 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.153,
+   "text": "My grandmother's advent calendar was older than she was, and it came with one rule."
+  },
+  {
+   "i": 1,
+   "start": 9.753,
+   "end": 14.98,
+   "text": "One little door each morning. Never open tomorrow's early. Not even a peek."
+  },
+  {
+   "i": 2,
+   "start": 15.68,
+   "end": 22.08,
+   "text": "This year, it came to me... with a note in her shaky handwriting. It isn't counting down to Christmas."
+  },
+  {
+   "i": 3,
+   "start": 22.98,
+   "end": 27.844,
+   "text": "Behind door one was a tiny painting of a snowy road. Empty."
+  },
+  {
+   "i": 4,
+   "start": 28.644,
+   "end": 33.38,
+   "text": "Door two showed the same road... with a dark shape, far off, walking."
+  },
+  {
+   "i": 5,
+   "start": 34.38,
+   "end": 41.271,
+   "text": "Every morning, it was closer. Past the mailbox. Up the path. Onto a porch that looked exactly like mine."
+  },
+  {
+   "i": 6,
+   "start": 41.971,
+   "end": 45.683,
+   "text": "Door eleven was my front door... standing open."
+  },
+  {
+   "i": 7,
+   "start": 47.083,
+   "end": 50.901,
+   "text": "Last night, I couldn't sleep. I had to know how it ends."
+  },
+  {
+   "i": 8,
+   "start": 51.601,
+   "end": 54.439,
+   "text": "So I opened door twenty-four."
+  },
+  {
+   "i": 9,
+   "start": 56.839,
+   "end": 62.001,
+   "text": "It was my bedroom. Me, asleep in bed... and something tall, bending over me."
+  },
+  {
+   "i": 10,
+   "start": 63.001,
+   "end": 68.335,
+   "text": "I slammed it shut and sat awake until sunrise, staring at my bedroom door."
+  },
+  {
+   "i": 11,
+   "start": 69.735,
+   "end": 73.255,
+   "text": "This morning, all twenty-four doors were open."
+  },
+  {
+   "i": 12,
+   "start": 74.255,
+   "end": 77.327,
+   "text": "And every single painting... was empty."
+  },
+  {
+   "i": 13,
+   "start": 78.927,
+   "end": 83.535,
+   "text": "Whatever was walking down that road... isn't in the calendar anymore."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "room",
+   "start": 3.5,
+   "end": 15.43
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 15.43,
+   "end": 22.73
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 22.73,
+   "end": 28.394,
+   "fade_out": false
+  },
+  {
+   "id": "s3b",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "wind",
+   "cut": true,
+   "start": 28.394,
+   "end": 34.13,
+   "fade_in": false
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "start": 34.13,
+   "end": 41.721
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "wind",
+   "start": 41.721,
+   "end": 46.833
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 46.833,
+   "end": 56.589
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 56.589,
+   "end": 69.485
+  },
+  {
+   "id": "s9",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 69.485,
+   "end": 83.935
+  },
+  {
+   "id": "_end",
+   "start": 83.935,
+   "end": 87.735
+  }
+ ],
+ "total": 87.735
+}

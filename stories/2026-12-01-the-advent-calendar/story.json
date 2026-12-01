@@ -1,0 +1,46 @@
+{
+ "title": "The Advent Calendar",
+ "slug": "2026-12-01-the-advent-calendar",
+ "hook": "My grandmother's advent calendar had one rule: one little door each morning... never open tomorrow's early.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "My grandmother's advent calendar was older than she was, and it came with one rule.",
+  "One little door each morning. Never open tomorrow's early. Not even a peek.",
+  "This year, it came to me... with a note in her shaky handwriting. It isn't counting down to Christmas.",
+  "Behind door one was a tiny painting of a snowy road. Empty.",
+  "Door two showed the same road... with a dark shape, far off, walking.",
+  "Every morning, it was closer. Past the mailbox. Up the path. Onto a porch that looked exactly like mine.",
+  "Door eleven was my front door... standing open.",
+  "Last night, I couldn't sleep. I had to know how it ends.",
+  "So I opened door twenty-four.",
+  "It was my bedroom. Me, asleep in bed... and something tall, bending over me.",
+  "I slammed it shut and sat awake until sunrise, staring at my bedroom door.",
+  "This morning, all twenty-four doors were open.",
+  "And every single painting... was empty.",
+  "Whatever was walking down that road... isn't in the calendar anymore."
+ ],
+ "pauses": {"0": 0.6, "1": 0.7, "2": 0.9, "3": 0.8, "4": 1.0, "5": 0.7, "6": 1.4, "7": 0.7, "8": 2.4, "9": 1.0, "10": 1.4, "11": 1.0, "12": 1.6},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "room"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "wind"},
+  {"id": "s3b", "from_line": 4, "cx": 960, "bed": "wind", "cut": true},
+  {"id": "s4", "from_line": 5, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 6, "cx": 960, "bed": "wind"},
+  {"id": "s6", "from_line": 7, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 9, "cx": 960, "bed": "drone_deep"},
+  {"id": "s9", "from_line": 11, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "clock", "at": {"line": 0, "edge": "start", "offset": 0.2}, "dur": 6.0, "pan": 0.5, "gain": -4},
+  {"sfx": "creak", "at": {"line": 3, "edge": "start", "offset": -0.3}, "dur": 1.4, "pan": -0.2},
+  {"sfx": "footsteps", "at": {"line": 5, "edge": "start", "offset": 0.3}, "dur": 6.0, "every": 0.9, "pan": 0.3},
+  {"sfx": "creak", "at": {"line": 8, "edge": "end", "offset": 0.2}, "dur": 1.6},
+  {"sfx": "hit", "at": {"line": 9, "edge": "start", "offset": -0.2}},
+  {"sfx": "heartbeat", "at": {"line": 10, "edge": "start", "offset": 0.0}, "dur": 5.0, "every": 0.85},
+  {"sfx": "whisper", "at": {"line": 13, "edge": "end", "offset": 0.1}, "dur": 2.2, "pan": -0.4}
+ ],
+ "end_card": ["One door", "each morning.", "Never open tomorrow's."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#adventcalendar", "#christmashorror", "#fyp"]
+}
