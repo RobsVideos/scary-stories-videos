@@ -1,0 +1,159 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 10.028,
+   "text": "Every Christmas Eve, carolers walk up Linden Street, house to house, lanterns swinging in the snow."
+  },
+  {
+   "i": 1,
+   "start": 10.628,
+   "end": 13.935,
+   "text": "My grandfather had one rule about them."
+  },
+  {
+   "i": 2,
+   "start": 14.535,
+   "end": 18.801,
+   "text": "Open the door for the first group. Smile. Give them cocoa."
+  },
+  {
+   "i": 3,
+   "start": 19.501,
+   "end": 24.856,
+   "text": "But if a second group comes after midnight... don't open the door. And never sing along."
+  },
+  {
+   "i": 4,
+   "start": 25.856,
+   "end": 30.912,
+   "text": "This year, Grandpa was gone... and I spent Christmas Eve alone in his old house."
+  },
+  {
+   "i": 5,
+   "start": 31.712,
+   "end": 36.768,
+   "text": "At eight, the real carolers came. Kids in scarves, off-key and laughing."
+  },
+  {
+   "i": 6,
+   "start": 37.768,
+   "end": 41.203,
+   "text": "Then, right at midnight... I heard singing again."
+  },
+  {
+   "i": 7,
+   "start": 43.803,
+   "end": 48.859,
+   "text": "Slow. Low. A song I didn't know... in voices far too deep for children."
+  },
+  {
+   "i": 8,
+   "start": 49.859,
+   "end": 56.557,
+   "text": "Through the frosted glass, I counted six lanterns. But the snow on the path was smooth. No footprints."
+  },
+  {
+   "i": 9,
+   "start": 57.557,
+   "end": 61.013,
+   "text": "They sang all the way up to the door... and stopped."
+  },
+  {
+   "i": 10,
+   "start": 63.613,
+   "end": 69.352,
+   "text": "Then, softly, one voice began alone. My grandfather's voice. His favorite carol."
+  },
+  {
+   "i": 11,
+   "start": 70.752,
+   "end": 74.571,
+   "text": "I knew every word. He sang it to me every Christmas."
+  },
+  {
+   "i": 12,
+   "start": 75.971,
+   "end": 82.499,
+   "text": "I didn't even notice I was singing along... until the cold hit my face, and I saw the door was open."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 14.285
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 1080,
+   "bed": "wind",
+   "start": 14.285,
+   "end": 25.606
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 1120,
+   "bed": "room",
+   "start": 25.606,
+   "end": 37.518
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "room",
+   "start": 37.518,
+   "end": 43.553
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone",
+   "start": 43.553,
+   "end": 57.307
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 57.307,
+   "end": 63.363
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 1040,
+   "bed": "drone_deep",
+   "start": 63.363,
+   "end": 75.721
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 900,
+   "bed": "wind",
+   "start": 75.721,
+   "end": 82.899
+  },
+  {
+   "id": "_end",
+   "start": 82.899,
+   "end": 86.699
+  }
+ ],
+ "total": 86.699
+}
