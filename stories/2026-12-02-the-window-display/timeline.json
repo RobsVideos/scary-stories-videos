@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.705,
+   "text": "I dress the Christmas windows at Halbrook's. Always at night, after closing."
+  },
+  {
+   "i": 1,
+   "start": 9.305,
+   "end": 13.721,
+   "text": "My trainer, June, left me one rule on the back of a price tag."
+  },
+  {
+   "i": 2,
+   "start": 14.321,
+   "end": 20.913,
+   "text": "The figures always face the street. If one turns toward the store... leave the lights on, and walk out the back."
+  },
+  {
+   "i": 3,
+   "start": 21.613,
+   "end": 26.179,
+   "text": "For three weeks, they faced the street. Smiling. Waving at nobody."
+  },
+  {
+   "i": 4,
+   "start": 26.979,
+   "end": 30.84,
+   "text": "Tonight, I was fixing the fake snow when the lights flickered."
+  },
+  {
+   "i": 5,
+   "start": 32.04,
+   "end": 36.648,
+   "text": "When they came back on... the little girl in the red coat was facing me."
+  },
+  {
+   "i": 6,
+   "start": 37.648,
+   "end": 40.293,
+   "text": "I hadn't touched her. Nobody had."
+  },
+  {
+   "i": 7,
+   "start": 41.293,
+   "end": 45.645,
+   "text": "I left the lights on, and walked toward the back door... slowly."
+  },
+  {
+   "i": 8,
+   "start": 46.445,
+   "end": 51.651,
+   "text": "Behind me, very softly... tiny plastic feet crunched across the fake snow."
+  },
+  {
+   "i": 9,
+   "start": 53.851,
+   "end": 58.032,
+   "text": "I didn't look back. I got outside, and ran to the front window."
+  },
+  {
+   "i": 10,
+   "start": 58.832,
+   "end": 63.077,
+   "text": "The little girl faced the street again. Smiling. Perfect."
+  },
+  {
+   "i": 11,
+   "start": 64.077,
+   "end": 68.643,
+   "text": "June never came back after training me. Nobody would say why."
+  },
+  {
+   "i": 12,
+   "start": 69.643,
+   "end": 74.891,
+   "text": "Then I noticed the figure at the very back, by the mirror... in a gray work apron."
+  },
+  {
+   "i": 13,
+   "start": 76.091,
+   "end": 83.301,
+   "text": "The only one facing the store. In the mirror, it had June's face... its painted mouth frozen open, mid-scream."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 9.055
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 980,
+   "bed": "room",
+   "start": 9.055,
+   "end": 21.363
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 21.363,
+   "end": 31.79
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 860,
+   "bed": "drone",
+   "start": 31.79,
+   "end": 41.043
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone",
+   "start": 41.043,
+   "end": 46.195
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 46.195,
+   "end": 53.601
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 1060,
+   "bed": "wind",
+   "start": 53.601,
+   "end": 63.827
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 1000,
+   "bed": "drone_deep",
+   "start": 63.827,
+   "end": 77.69099999999999,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 1.6
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 77.69099999999999,
+   "end": 83.70100000000001,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 83.70100000000001,
+   "end": 87.501
+  }
+ ],
+ "total": 87.501
+}

@@ -1,0 +1,173 @@
+{
+ "title": "The Window Display",
+ "slug": "2026-12-02-the-window-display",
+ "hook": "I dress the Christmas windows at a department store, at night. One rule: the figures always face the street. If one ever turns toward the store... walk out the back.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I dress the Christmas windows at Halbrook's. Always at night, after closing.",
+  "My trainer, June, left me one rule on the back of a price tag.",
+  "The figures always face the street. If one turns toward the store... leave the lights on, and walk out the back.",
+  "For three weeks, they faced the street. Smiling. Waving at nobody.",
+  "Tonight, I was fixing the fake snow when the lights flickered.",
+  "When they came back on... the little girl in the red coat was facing me.",
+  "I hadn't touched her. Nobody had.",
+  "I left the lights on, and walked toward the back door... slowly.",
+  "Behind me, very softly... tiny plastic feet crunched across the fake snow.",
+  "I didn't look back. I got outside, and ran to the front window.",
+  "The little girl faced the street again. Smiling. Perfect.",
+  "June never came back after training me. Nobody would say why.",
+  "Then I noticed the figure at the very back, by the mirror... in a gray work apron.",
+  "The only one facing the store. In the mirror, it had June's face... its painted mouth frozen open, mid-scream."
+ ],
+ "pauses": {
+  "0": 0.6,
+  "1": 0.6,
+  "2": 0.7,
+  "3": 0.8,
+  "4": 1.2,
+  "5": 1.0,
+  "6": 1.0,
+  "7": 0.8,
+  "8": 2.2,
+  "9": 0.8,
+  "10": 1.0,
+  "11": 1.0,
+  "12": 1.2
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind"
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 980,
+   "bed": "room"
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind"
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 860,
+   "bed": "drone"
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "drone_rise"
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 1060,
+   "bed": "wind"
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 1000,
+   "bed": "drone_deep"
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 1.6
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true
+  }
+ ],
+ "events": [
+  {
+   "sfx": "static",
+   "at": {
+    "line": 4,
+    "edge": "end",
+    "offset": 0.1
+   },
+   "dur": 1.2,
+   "gain": -4
+  },
+  {
+   "sfx": "hit",
+   "at": {
+    "line": 5,
+    "edge": "start",
+    "offset": 1.6
+   }
+  },
+  {
+   "sfx": "footsteps",
+   "at": {
+    "line": 8,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "dur": 2.2,
+   "every": 0.4,
+   "gain": -3,
+   "pan": -0.3
+  },
+  {
+   "sfx": "heartbeat",
+   "at": {
+    "line": 11,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 9.0,
+   "every": 0.9,
+   "gain": -4
+  },
+  {
+   "sfx": "riser",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": -1.5
+   },
+   "dur": 3.2
+  },
+  {
+   "sfx": "hit",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 1.6
+   }
+  }
+ ],
+ "end_card": [
+  "They always",
+  "face the street.",
+  "Until one doesn't."
+ ],
+ "hashtags": [
+  "#scarystories",
+  "#horrorstories",
+  "#creepy",
+  "#scary",
+  "#horrortok",
+  "#christmashorror",
+  "#fyp"
+ ]
+}
