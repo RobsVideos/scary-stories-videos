@@ -1,0 +1,159 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.129,
+   "text": "My new apartment came with a little smart speaker on the kitchen counter."
+  },
+  {
+   "i": 1,
+   "start": 8.729,
+   "end": 15.663,
+   "text": "Taped underneath it was one rule from the last tenant. If it ever talks on its own... don't ask it anything."
+  },
+  {
+   "i": 2,
+   "start": 16.463,
+   "end": 21.604,
+   "text": "For two weeks, it only played rain sounds and read me the weather every morning."
+  },
+  {
+   "i": 3,
+   "start": 22.304,
+   "end": 26.912,
+   "text": "Then one night, at three a.m., a blue glow filled my hallway."
+  },
+  {
+   "i": 4,
+   "start": 27.712,
+   "end": 31.616,
+   "text": "Okay, it said softly. Turning off the hallway light."
+  },
+  {
+   "i": 5,
+   "start": 32.816,
+   "end": 36.549,
+   "text": "I hadn't said a word. I'd been asleep. I live alone."
+  },
+  {
+   "i": 6,
+   "start": 37.549,
+   "end": 42.563,
+   "text": "The blue ring kept pulsing, slow and patient... like it was still listening."
+  },
+  {
+   "i": 7,
+   "start": 43.363,
+   "end": 46.115,
+   "text": "Okay. Locking the front door."
+  },
+  {
+   "i": 8,
+   "start": 46.715,
+   "end": 49.147,
+   "text": "Click. My deadbolt turned."
+  },
+  {
+   "i": 9,
+   "start": 51.547,
+   "end": 56.24,
+   "text": "I should have stayed quiet. Instead, I whispered... what did you just hear?"
+  },
+  {
+   "i": 10,
+   "start": 57.64,
+   "end": 60.861,
+   "text": "The ring spun. Here's what I heard, it said."
+  },
+  {
+   "i": 11,
+   "start": 62.461,
+   "end": 70.419,
+   "text": "And it played back a voice I had never heard in my life. A man's voice. Low. Close. Like he was standing right beside my bed."
+  },
+  {
+   "i": 12,
+   "start": 71.819,
+   "end": 74.592,
+   "text": "Lock the door... she's still asleep."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1100,
+   "bed": "room",
+   "start": 3.5,
+   "end": 8.479
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 1050,
+   "bed": "rain",
+   "start": 8.479,
+   "end": 22.054
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 1000,
+   "bed": "drone",
+   "start": 22.054,
+   "end": 37.299
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 37.299,
+   "end": 46.465
+  },
+  {
+   "id": "s5",
+   "from_line": 8,
+   "cx": 1000,
+   "bed": "drone_rise",
+   "start": 46.465,
+   "end": 51.297
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 1000,
+   "bed": "room",
+   "start": 51.297,
+   "end": 57.39
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 57.39,
+   "end": 71.569
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 1020,
+   "bed": "drone_deep",
+   "start": 71.569,
+   "end": 74.992
+  },
+  {
+   "id": "_end",
+   "start": 74.992,
+   "end": 78.792
+  }
+ ],
+ "total": 78.792
+}

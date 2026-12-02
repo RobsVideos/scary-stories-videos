@@ -1,0 +1,43 @@
+{
+ "title": "The Blue Ring",
+ "slug": "2026-12-01-the-blue-ring",
+ "hook": "My new apartment came with a smart speaker, and one rule taped under it: if it ever talks on its own... don't ask it anything.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "My new apartment came with a little smart speaker on the kitchen counter.",
+  "Taped underneath it was one rule from the last tenant. If it ever talks on its own... don't ask it anything.",
+  "For two weeks, it only played rain sounds and read me the weather every morning.",
+  "Then one night, at three a.m., a blue glow filled my hallway.",
+  "Okay, it said softly. Turning off the hallway light.",
+  "I hadn't said a word. I'd been asleep. I live alone.",
+  "The blue ring kept pulsing, slow and patient... like it was still listening.",
+  "Okay. Locking the front door.",
+  "Click. My deadbolt turned.",
+  "I should have stayed quiet. Instead, I whispered... what did you just hear?",
+  "The ring spun. Here's what I heard, it said.",
+  "And it played back a voice I had never heard in my life. A man's voice. Low. Close. Like he was standing right beside my bed.",
+  "Lock the door... she's still asleep."
+ ],
+ "pauses": {"0": 0.6, "1": 0.8, "2": 0.7, "3": 0.8, "4": 1.2, "5": 1.0, "6": 0.8, "7": 0.6, "8": 2.4, "9": 1.4, "10": 1.6, "11": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 1100, "bed": "room"},
+  {"id": "s2", "from_line": 1, "cx": 1050, "bed": "rain"},
+  {"id": "s3", "from_line": 3, "cx": 1000, "bed": "drone"},
+  {"id": "s4", "from_line": 6, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 8, "cx": 1000, "bed": "drone_rise"},
+  {"id": "s6", "from_line": 9, "cx": 1000, "bed": "room"},
+  {"id": "s7", "from_line": 10, "cx": 960, "bed": "drone_rise"},
+  {"id": "s8", "from_line": 12, "cx": 1020, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "static", "at": {"line": 4, "edge": "start", "offset": -0.4}, "dur": 0.8, "gain": -6},
+  {"sfx": "heartbeat", "at": {"line": 6, "edge": "start", "offset": 0.0}, "dur": 6.0, "every": 0.9},
+  {"sfx": "lock", "at": {"line": 8, "edge": "start", "offset": 0.1}, "pan": -0.4},
+  {"sfx": "static", "at": {"line": 10, "edge": "end", "offset": 0.2}, "dur": 1.2, "gain": -4},
+  {"sfx": "whisper", "at": {"line": 12, "edge": "start", "offset": -0.2}, "dur": 2.5, "pan": 0.3},
+  {"sfx": "hit", "at": {"line": 12, "edge": "end", "offset": 0.3}}
+ ],
+ "end_card": ["If it talks on its own,", "don't ask what", "it heard."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}
