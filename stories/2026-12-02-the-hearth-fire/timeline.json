@@ -1,0 +1,179 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.809,
+   "text": "My grandfather had one rule for Christmas Eve at his cabin."
+  },
+  {
+   "i": 1,
+   "start": 8.409,
+   "end": 14.319,
+   "text": "The fire in the hearth stays lit until sunrise. No matter what you hear in the chimney."
+  },
+  {
+   "i": 2,
+   "start": 15.119,
+   "end": 19.812,
+   "text": "This year, he was too sick to make the trip... so the fire was my job."
+  },
+  {
+   "i": 3,
+   "start": 20.512,
+   "end": 24.907,
+   "text": "Around two, the logs burned low, and I dozed off on the couch."
+  },
+  {
+   "i": 4,
+   "start": 25.807,
+   "end": 30.244,
+   "text": "I woke to a sound. Something shifting... high up in the chimney."
+  },
+  {
+   "i": 5,
+   "start": 31.244,
+   "end": 36.428,
+   "text": "Soot trickled onto the coals. Then a scrape. Slow. Like fingernails on brick."
+  },
+  {
+   "i": 6,
+   "start": 37.228,
+   "end": 38.423,
+   "text": "Coming down."
+  },
+  {
+   "i": 7,
+   "start": 40.023,
+   "end": 45.463,
+   "text": "I ran out to the woodpile in my socks, and threw every log I had onto the embers."
+  },
+  {
+   "i": 8,
+   "start": 46.063,
+   "end": 49.775,
+   "text": "The fire roared back up. And the scraping stopped."
+  },
+  {
+   "i": 9,
+   "start": 51.175,
+   "end": 55.868,
+   "text": "I sat there until dawn, feeding the flames, so proud of myself."
+  },
+  {
+   "i": 10,
+   "start": 56.668,
+   "end": 60.295,
+   "text": "I called Grandpa to tell him I'd kept it lit."
+  },
+  {
+   "i": 11,
+   "start": 60.895,
+   "end": 66.164,
+   "text": "He was quiet for a long time. Then he asked... did you check the ash for footprints?"
+  },
+  {
+   "i": 12,
+   "start": 67.764,
+   "end": 74.804,
+   "text": "I looked down. Small black prints led out of the fireplace... across the rug... to the couch where I'd fallen asleep."
+  },
+  {
+   "i": 13,
+   "start": 76.204,
+   "end": 78.06,
+   "text": "None of them led back."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 14.869
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 14.869,
+   "end": 25.557
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 25.557,
+   "end": 36.978,
+   "fade_out": false
+  },
+  {
+   "id": "s3b",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise",
+   "cut": true,
+   "start": 36.978,
+   "end": 39.773,
+   "fade_in": false
+  },
+  {
+   "id": "s4",
+   "from_line": 7,
+   "cx": 900,
+   "bed": "wind",
+   "start": 39.773,
+   "end": 45.813
+  },
+  {
+   "id": "s5",
+   "from_line": 8,
+   "cx": 1000,
+   "bed": "room",
+   "start": 45.813,
+   "end": 56.418
+  },
+  {
+   "id": "s6",
+   "from_line": 10,
+   "cx": 920,
+   "bed": "room",
+   "start": 56.418,
+   "end": 67.514
+  },
+  {
+   "id": "s7",
+   "from_line": 12,
+   "cx": 860,
+   "bed": "drone_rise",
+   "start": 67.514,
+   "end": 75.954,
+   "fade_out": false
+  },
+  {
+   "id": "s8",
+   "from_line": 13,
+   "cx": 1250,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 75.954,
+   "end": 78.46000000000001,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 78.46000000000001,
+   "end": 82.26
+  }
+ ],
+ "total": 82.26
+}

@@ -1,0 +1,46 @@
+{
+ "title": "The Hearth Fire",
+ "slug": "2026-12-02-the-hearth-fire",
+ "hook": "My grandfather had one rule for Christmas Eve at his cabin: the fire stays lit until sunrise, no matter what you hear in the chimney.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "My grandfather had one rule for Christmas Eve at his cabin.",
+  "The fire in the hearth stays lit until sunrise. No matter what you hear in the chimney.",
+  "This year, he was too sick to make the trip... so the fire was my job.",
+  "Around two, the logs burned low, and I dozed off on the couch.",
+  "I woke to a sound. Something shifting... high up in the chimney.",
+  "Soot trickled onto the coals. Then a scrape. Slow. Like fingernails on brick.",
+  "Coming down.",
+  "I ran out to the woodpile in my socks, and threw every log I had onto the embers.",
+  "The fire roared back up. And the scraping stopped.",
+  "I sat there until dawn, feeding the flames, so proud of myself.",
+  "I called Grandpa to tell him I'd kept it lit.",
+  "He was quiet for a long time. Then he asked... did you check the ash for footprints?",
+  "I looked down. Small black prints led out of the fireplace... across the rug... to the couch where I'd fallen asleep.",
+  "None of them led back."
+ ],
+ "pauses": {"0": 0.6, "1": 0.8, "2": 0.7, "3": 0.9, "4": 1.0, "5": 0.8, "6": 1.6, "7": 0.6, "8": 1.4, "9": 0.8, "10": 0.6, "11": 1.6, "12": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 4, "cx": 960, "bed": "drone"},
+  {"id": "s3b", "from_line": 6, "cx": 960, "bed": "drone_rise", "cut": true},
+  {"id": "s4", "from_line": 7, "cx": 900, "bed": "wind"},
+  {"id": "s5", "from_line": 8, "cx": 1000, "bed": "room"},
+  {"id": "s6", "from_line": 10, "cx": 920, "bed": "room"},
+  {"id": "s7", "from_line": 12, "cx": 860, "bed": "drone_rise"},
+  {"id": "s8", "from_line": 13, "cx": 1250, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "creak", "at": {"line": 4, "edge": "start", "offset": 0.8}, "dur": 2.5, "pan": -0.2},
+  {"sfx": "riser", "at": {"line": 5, "edge": "start", "offset": 0.5}, "dur": 4.5},
+  {"sfx": "hit", "at": {"line": 6, "edge": "start", "offset": 0.0}},
+  {"sfx": "footsteps", "at": {"line": 7, "edge": "start", "offset": 0.2}, "dur": 3.0, "every": 0.32, "pan": 0.3},
+  {"sfx": "phone", "at": {"line": 10, "edge": "end", "offset": 0.1}, "dur": 1.6, "pan": 0.4, "gain": -6},
+  {"sfx": "heartbeat", "at": {"line": 12, "edge": "start", "offset": 0.3}, "dur": 7.0, "every": 0.9},
+  {"sfx": "boom", "at": {"line": 13, "edge": "start", "offset": 0.0}}
+ ],
+ "end_card": ["Keep the fire lit.", "Check the ash.", "It's still inside."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#christmashorror", "#fyp"]
+}
