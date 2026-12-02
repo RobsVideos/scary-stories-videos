@@ -1,0 +1,184 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.3,
+   "text": "The old woman at the antique shop sold me the snow globe for one dollar."
+  },
+  {
+   "i": 1,
+   "start": 8.9,
+   "end": 12.292,
+   "text": "She had one rule. Never shake it after dark."
+  },
+  {
+   "i": 2,
+   "start": 13.392,
+   "end": 19.92,
+   "text": "Inside was a tiny house in the snow. Blue shutters. A crooked porch light. Exactly like mine."
+  },
+  {
+   "i": 3,
+   "start": 20.62,
+   "end": 25.953,
+   "text": "The first night, I forgot. I shook it before bed and watched the snow drift down."
+  },
+  {
+   "i": 4,
+   "start": 26.953,
+   "end": 32.009,
+   "text": "When it settled, a little dark figure was standing at the edge of the tiny yard."
+  },
+  {
+   "i": 5,
+   "start": 33.609,
+   "end": 36.681,
+   "text": "The next night, it was halfway up the path."
+  },
+  {
+   "i": 6,
+   "start": 37.881,
+   "end": 42.404,
+   "text": "The night after that, it stood on the porch... right under the crooked light."
+  },
+  {
+   "i": 7,
+   "start": 43.604,
+   "end": 47.743,
+   "text": "So I stopped. I put the globe in a drawer and left it there."
+  },
+  {
+   "i": 8,
+   "start": 48.543,
+   "end": 51.38,
+   "text": "Tonight, I took it out. Just to look."
+  },
+  {
+   "i": 9,
+   "start": 52.28,
+   "end": 56.163,
+   "text": "The porch was empty. The tiny front door was open."
+  },
+  {
+   "i": 10,
+   "start": 57.763,
+   "end": 64.461,
+   "text": "And in the upstairs window, the one that matches my bedroom, a small dark shape was standing beside the bed."
+  },
+  {
+   "i": 11,
+   "start": 66.261,
+   "end": 70.357,
+   "text": "I set it down very gently. I didn't shake it. I swear."
+  },
+  {
+   "i": 12,
+   "start": 71.757,
+   "end": 77.837,
+   "text": "But a minute ago, my whole house tilted... and outside my window, the snow began to swirl."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1000,
+   "bed": "room",
+   "start": 3.5,
+   "end": 13.142
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "room",
+   "start": 13.142,
+   "end": 20.37
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 20.37,
+   "end": 26.703,
+   "fade_out": false
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "cut": true,
+   "start": 26.703,
+   "end": 33.359,
+   "fade_in": false,
+   "fade_out": false
+  },
+  {
+   "id": "s4b",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "cut": true,
+   "start": 33.359,
+   "end": 37.631,
+   "fade_in": false,
+   "fade_out": false
+  },
+  {
+   "id": "s4c",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise",
+   "cut": true,
+   "start": 37.631,
+   "end": 48.293,
+   "fade_in": false
+  },
+  {
+   "id": "s5",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "drone",
+   "start": 48.293,
+   "end": 57.513
+  },
+  {
+   "id": "s6",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 57.513,
+   "end": 66.011
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 1000,
+   "bed": "room",
+   "start": 66.011,
+   "end": 71.507
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "wind",
+   "start": 71.507,
+   "end": 78.23700000000001
+  },
+  {
+   "id": "_end",
+   "start": 78.23700000000001,
+   "end": 82.037
+  }
+ ],
+ "total": 82.037
+}

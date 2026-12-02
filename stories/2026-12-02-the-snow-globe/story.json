@@ -1,0 +1,45 @@
+{
+ "title": "The Snow Globe",
+ "slug": "2026-12-02-the-snow-globe",
+ "hook": "The antique shop sold me a snow globe for one dollar, with one rule: never shake it after dark.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "The old woman at the antique shop sold me the snow globe for one dollar.",
+  "She had one rule. Never shake it after dark.",
+  "Inside was a tiny house in the snow. Blue shutters. A crooked porch light. Exactly like mine.",
+  "The first night, I forgot. I shook it before bed and watched the snow drift down.",
+  "When it settled, a little dark figure was standing at the edge of the tiny yard.",
+  "The next night, it was halfway up the path.",
+  "The night after that, it stood on the porch... right under the crooked light.",
+  "So I stopped. I put the globe in a drawer and left it there.",
+  "Tonight, I took it out. Just to look.",
+  "The porch was empty. The tiny front door was open.",
+  "And in the upstairs window, the one that matches my bedroom, a small dark shape was standing beside the bed.",
+  "I set it down very gently. I didn't shake it. I swear.",
+  "But a minute ago, my whole house tilted... and outside my window, the snow began to swirl."
+ ],
+ "pauses": {"0": 0.6, "1": 1.1, "2": 0.7, "3": 1.0, "4": 1.6, "5": 1.2, "6": 1.2, "7": 0.8, "8": 0.9, "9": 1.6, "10": 1.8, "11": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 1000, "bed": "room"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "wind"},
+  {"id": "s4", "from_line": 4, "cx": 960, "bed": "drone", "cut": true},
+  {"id": "s4b", "from_line": 5, "cx": 960, "bed": "drone", "cut": true},
+  {"id": "s4c", "from_line": 6, "cx": 960, "bed": "drone_rise", "cut": true},
+  {"id": "s5", "from_line": 8, "cx": 960, "bed": "drone"},
+  {"id": "s6", "from_line": 10, "cx": 960, "bed": "drone_deep"},
+  {"id": "s7", "from_line": 11, "cx": 1000, "bed": "room"},
+  {"id": "s8", "from_line": 12, "cx": 960, "bed": "wind"}
+ ],
+ "events": [
+  {"sfx": "riser", "at": {"line": 3, "edge": "start", "offset": 1.2}, "dur": 3.0, "gain": -4},
+  {"sfx": "hit", "at": {"line": 4, "edge": "end", "offset": 0.2}},
+  {"sfx": "creak", "at": {"line": 6, "edge": "start", "offset": 0.2}, "dur": 2.5, "pan": -0.3},
+  {"sfx": "heartbeat", "at": {"line": 10, "edge": "start", "offset": 0.5}, "dur": 7.0, "every": 0.9},
+  {"sfx": "boom", "at": {"line": 12, "edge": "start", "offset": 2.4}},
+  {"sfx": "whisper", "at": {"line": 12, "edge": "end", "offset": 0.2}, "dur": 2.0}
+ ],
+ "end_card": ["Never shake it", "after dark.", "Something is shaking yours."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#snowglobe", "#fyp"]
+}
