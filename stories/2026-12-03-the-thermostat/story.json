@@ -1,0 +1,43 @@
+{
+ "title": "The Thermostat",
+ "slug": "2026-12-03-the-thermostat",
+ "hook": "The old house I rented had one rule taped by the thermostat: if it ever gets warmer than you set it, don't go looking for what's warming it.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "The old house I rented for the winter had a round brass thermostat in the hallway.",
+  "Taped beside it was one rule, in the owner's neat handwriting.",
+  "Keep it at sixty-five. And if the house ever gets warmer than you set it... don't go looking for what's warming it.",
+  "I laughed. Old house, old furnace. Of course it ran hot.",
+  "The first week, the needle crept up to sixty-seven. Then seventy.",
+  "I turned it down every night. And every morning... it had climbed again.",
+  "Then a snowstorm knocked out the power.",
+  "No lights. No furnace. Just snow piling up against the windows.",
+  "In the kitchen, I could see my own breath.",
+  "But the hallway was warm... like someone had just been standing there.",
+  "I pointed my flashlight at the thermostat. The needle sat at ninety-eight point six.",
+  "I followed the rule. I didn't go looking.",
+  "I just went to bed, and pulled the blankets up to my chin.",
+  "They were already warm... on the side where nobody sleeps."
+ ],
+ "pauses": {"0": 0.6, "1": 0.6, "2": 0.9, "3": 0.8, "4": 0.7, "5": 0.9, "6": 2.4, "7": 0.8, "8": 1.0, "9": 1.4, "10": 2.2, "11": 1.0, "12": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 1, "cx": 1040, "bed": "room"},
+  {"id": "s3", "from_line": 4, "cx": 960, "bed": "room"},
+  {"id": "s4", "from_line": 6, "cx": 1000, "bed": "wind"},
+  {"id": "s5", "from_line": 8, "cx": 860, "bed": "drone"},
+  {"id": "s6", "from_line": 10, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 11, "cx": 990, "bed": "room"},
+  {"id": "s8", "at": {"line": 13, "edge": "start", "offset": 0.6}, "cx": 1060, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "clock", "at": {"line": 4, "edge": "start", "offset": 0.2}, "dur": 7.0, "pan": 0.5, "gain": -4},
+  {"sfx": "boom", "at": {"line": 6, "edge": "end", "offset": 0.3}},
+  {"sfx": "creak", "at": {"line": 9, "edge": "start", "offset": 0.4}, "dur": 2.5, "pan": 0.4},
+  {"sfx": "heartbeat", "at": {"line": 10, "edge": "start", "offset": 0.5}, "dur": 6.5, "every": 0.85},
+  {"sfx": "whisper", "at": {"line": 13, "edge": "start", "offset": 0.8}, "dur": 2.5, "pan": 0.6, "gain": -6}
+ ],
+ "end_card": ["If the house gets warm...", "don't go looking", "for what's warming it."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#winterhorror", "#fyp"]
+}

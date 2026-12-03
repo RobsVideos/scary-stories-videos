@@ -1,0 +1,172 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.833,
+   "text": "The old house I rented for the winter had a round brass thermostat in the hallway."
+  },
+  {
+   "i": 1,
+   "start": 9.433,
+   "end": 13.849,
+   "text": "Taped beside it was one rule, in the owner's neat handwriting."
+  },
+  {
+   "i": 2,
+   "start": 14.449,
+   "end": 21.148,
+   "text": "Keep it at sixty-five. And if the house ever gets warmer than you set it... don't go looking for what's warming it."
+  },
+  {
+   "i": 3,
+   "start": 22.048,
+   "end": 26.208,
+   "text": "I laughed. Old house, old furnace. Of course it ran hot."
+  },
+  {
+   "i": 4,
+   "start": 27.008,
+   "end": 31.808,
+   "text": "The first week, the needle crept up to sixty-seven. Then seventy."
+  },
+  {
+   "i": 5,
+   "start": 32.508,
+   "end": 37.116,
+   "text": "I turned it down every night. And every morning... it had climbed again."
+  },
+  {
+   "i": 6,
+   "start": 38.016,
+   "end": 41.067,
+   "text": "Then a snowstorm knocked out the power."
+  },
+  {
+   "i": 7,
+   "start": 43.467,
+   "end": 48.075,
+   "text": "No lights. No furnace. Just snow piling up against the windows."
+  },
+  {
+   "i": 8,
+   "start": 48.875,
+   "end": 51.989,
+   "text": "In the kitchen, I could see my own breath."
+  },
+  {
+   "i": 9,
+   "start": 52.989,
+   "end": 57.512,
+   "text": "But the hallway was warm... like someone had just been standing there."
+  },
+  {
+   "i": 10,
+   "start": 58.912,
+   "end": 64.693,
+   "text": "I pointed my flashlight at the thermostat. The needle sat at ninety-eight point six."
+  },
+  {
+   "i": 11,
+   "start": 66.893,
+   "end": 69.859,
+   "text": "I followed the rule. I didn't go looking."
+  },
+  {
+   "i": 12,
+   "start": 70.859,
+   "end": 74.869,
+   "text": "I just went to bed, and pulled the blankets up to my chin."
+  },
+  {
+   "i": 13,
+   "start": 76.269,
+   "end": 80.344,
+   "text": "They were already warm... on the side where nobody sleeps."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 9.183
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 1040,
+   "bed": "room",
+   "start": 9.183,
+   "end": 26.758
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "room",
+   "start": 26.758,
+   "end": 37.766
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 37.766,
+   "end": 48.625
+  },
+  {
+   "id": "s5",
+   "from_line": 8,
+   "cx": 860,
+   "bed": "drone",
+   "start": 48.625,
+   "end": 58.662
+  },
+  {
+   "id": "s6",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 58.662,
+   "end": 66.643
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 990,
+   "bed": "room",
+   "start": 66.643,
+   "end": 76.869,
+   "fade_out": false
+  },
+  {
+   "id": "s8",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 0.6
+   },
+   "cx": 1060,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 76.869,
+   "end": 80.744,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 80.744,
+   "end": 84.544
+  }
+ ],
+ "total": 84.544
+}
