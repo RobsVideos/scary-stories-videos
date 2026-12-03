@@ -1,0 +1,184 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.495,
+   "text": "My uncle drove trucks for thirty years. Before my first solo run, he gave me one rule."
+  },
+  {
+   "i": 1,
+   "start": 10.095,
+   "end": 15.833,
+   "text": "If the mile markers ever start counting down... take the next exit. Wherever it goes."
+  },
+  {
+   "i": 2,
+   "start": 16.533,
+   "end": 22.805,
+   "text": "I laughed. Then, at two in the morning, on an empty highway in Nevada, I passed mile marker forty."
+  },
+  {
+   "i": 3,
+   "start": 23.605,
+   "end": 26.123,
+   "text": "A minute later... thirty-nine."
+  },
+  {
+   "i": 4,
+   "start": 26.923,
+   "end": 29.547,
+   "text": "Then thirty-eight. Thirty-seven."
+  },
+  {
+   "i": 5,
+   "start": 30.347,
+   "end": 36.363,
+   "text": "No cars. No exits. Just my headlights... and those little green signs, counting down."
+  },
+  {
+   "i": 6,
+   "start": 37.163,
+   "end": 43.584,
+   "text": "At mile ten, the radio clicked on by itself. Static. And under it... slow, steady breathing."
+  },
+  {
+   "i": 7,
+   "start": 44.884,
+   "end": 50.303,
+   "text": "At mile three, I saw a ramp. No sign. Just gravel, dropping into the dark."
+  },
+  {
+   "i": 8,
+   "start": 51.103,
+   "end": 52.212,
+   "text": "I took it."
+  },
+  {
+   "i": 9,
+   "start": 53.612,
+   "end": 58.519,
+   "text": "I drove dirt roads until sunrise... and somehow, I made it home."
+  },
+  {
+   "i": 10,
+   "start": 59.319,
+   "end": 62.881,
+   "text": "That evening, a state trooper knocked on my door."
+  },
+  {
+   "i": 11,
+   "start": 65.281,
+   "end": 71.191,
+   "text": "Last night, they'd found my truck at mile marker zero. My plates. Engine still running."
+  },
+  {
+   "i": 12,
+   "start": 72.091,
+   "end": 77.104,
+   "text": "Behind the wheel sat a man in my jacket... with my wallet... and my face."
+  },
+  {
+   "i": 13,
+   "start": 78.504,
+   "end": 82.536,
+   "text": "So the trooper wanted to know... who was standing in my doorway."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1100,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 16.283
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "wind",
+   "start": 16.283,
+   "end": 23.355
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 990,
+   "bed": "drone",
+   "start": 23.355,
+   "end": 26.673,
+   "fade_out": false
+  },
+  {
+   "id": "s3b",
+   "from_line": 4,
+   "cx": 990,
+   "bed": "drone",
+   "cut": true,
+   "start": 26.673,
+   "end": 30.097,
+   "fade_in": false
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "start": 30.097,
+   "end": 36.913
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 980,
+   "bed": "drone_rise",
+   "start": 36.913,
+   "end": 44.634
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 1150,
+   "bed": "wind",
+   "start": 44.634,
+   "end": 53.362
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "room",
+   "start": 53.362,
+   "end": 65.031
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 1200,
+   "bed": "drone_deep",
+   "start": 65.031,
+   "end": 78.254
+  },
+  {
+   "id": "s9",
+   "from_line": 13,
+   "cx": 860,
+   "bed": "drone_deep",
+   "start": 78.254,
+   "end": 82.936
+  },
+  {
+   "id": "_end",
+   "start": 82.936,
+   "end": 86.736
+  }
+ ],
+ "total": 86.736
+}
