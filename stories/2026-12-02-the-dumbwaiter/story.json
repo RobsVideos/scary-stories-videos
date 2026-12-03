@@ -1,0 +1,45 @@
+{
+ "title": "The Dumbwaiter",
+ "slug": "2026-12-02-the-dumbwaiter",
+ "hook": "The old house I rented had a dumbwaiter in the kitchen wall, and one rule: if the little bell ever rings... don't pull the rope.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "The old house I rented had a dumbwaiter... a tiny elevator in the kitchen wall, with a rope and a little brass bell.",
+  "The landlady gave me one rule. The box stays down here. If the bell ever rings... don't pull the rope.",
+  "The shaft went up to the third floor. She'd sealed that floor years ago.",
+  "For a month, the box just sat in the wall, empty and quiet.",
+  "Then, one night in December, the bell rang.",
+  "Once. Then again. Patient. Like someone waiting to be served.",
+  "I stood in the dark kitchen, and I didn't touch the rope.",
+  "Then a small, polite voice drifted down the shaft. Please... I'm so hungry.",
+  "I backed away. And the rope began to move on its own.",
+  "Something up there was pulling the box up... hand over hand.",
+  "Then the bell went quiet.",
+  "And the rope started moving again, bringing the box back down. Slower. Heavier.",
+  "It's been three nights. The little door is still shut.",
+  "And every night, from inside the box... something knocks to be let out."
+ ],
+ "pauses": {"0": 0.7, "1": 0.8, "2": 0.6, "3": 0.6, "4": 2.8, "5": 1.0, "6": 0.9, "7": 1.6, "8": 0.6, "9": 2.2, "10": 1.4, "11": 1.8, "12": 1.2},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "room"},
+  {"id": "s2", "from_line": 2, "cx": 980, "bed": "wind"},
+  {"id": "s3", "from_line": 4, "cx": 960, "bed": "drone"},
+  {"id": "s4", "from_line": 6, "cx": 820, "bed": "drone"},
+  {"id": "s5", "from_line": 7, "cx": 960, "bed": "drone_deep"},
+  {"id": "s6", "from_line": 8, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 11, "cx": 960, "bed": "drone_deep"},
+  {"id": "s8", "from_line": 12, "cx": 960, "bed": "room"},
+  {"id": "s8b", "at": {"line": 13, "edge": "start", "offset": 1.2}, "cx": 960, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "glass", "at": {"line": 4, "edge": "end", "offset": 0.3}, "pan": 0.3},
+  {"sfx": "glass", "at": {"line": 4, "edge": "end", "offset": 1.6}, "pan": 0.3, "gain": -2},
+  {"sfx": "whisper", "at": {"line": 7, "edge": "start", "offset": 1.0}, "dur": 2.5},
+  {"sfx": "creak", "at": {"line": 8, "edge": "start", "offset": 1.4}, "dur": 4.0},
+  {"sfx": "creak", "at": {"line": 11, "edge": "start", "offset": 0.4}, "dur": 4.5, "gain": -2},
+  {"sfx": "knock3", "at": {"line": 13, "edge": "end", "offset": 0.3}}
+ ],
+ "end_card": ["If the bell rings,", "don't answer.", "It already came down."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}

@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 10.732,
+   "text": "The old house I rented had a dumbwaiter... a tiny elevator in the kitchen wall, with a rope and a little brass bell."
+  },
+  {
+   "i": 1,
+   "start": 11.432,
+   "end": 17.853,
+   "text": "The landlady gave me one rule. The box stays down here. If the bell ever rings... don't pull the rope."
+  },
+  {
+   "i": 2,
+   "start": 18.653,
+   "end": 23.475,
+   "text": "The shaft went up to the third floor. She'd sealed that floor years ago."
+  },
+  {
+   "i": 3,
+   "start": 24.075,
+   "end": 28.32,
+   "text": "For a month, the box just sat in the wall, empty and quiet."
+  },
+  {
+   "i": 4,
+   "start": 28.92,
+   "end": 32.248,
+   "text": "Then, one night in December, the bell rang."
+  },
+  {
+   "i": 5,
+   "start": 35.048,
+   "end": 39.293,
+   "text": "Once. Then again. Patient. Like someone waiting to be served."
+  },
+  {
+   "i": 6,
+   "start": 40.293,
+   "end": 44.091,
+   "text": "I stood in the dark kitchen, and I didn't touch the rope."
+  },
+  {
+   "i": 7,
+   "start": 44.991,
+   "end": 50.388,
+   "text": "Then a small, polite voice drifted down the shaft. Please... I'm so hungry."
+  },
+  {
+   "i": 8,
+   "start": 51.988,
+   "end": 55.849,
+   "text": "I backed away. And the rope began to move on its own."
+  },
+  {
+   "i": 9,
+   "start": 56.449,
+   "end": 60.396,
+   "text": "Something up there was pulling the box up... hand over hand."
+  },
+  {
+   "i": 10,
+   "start": 62.596,
+   "end": 64.836,
+   "text": "Then the bell went quiet."
+  },
+  {
+   "i": 11,
+   "start": 66.236,
+   "end": 71.612,
+   "text": "And the rope started moving again, bringing the box back down. Slower. Heavier."
+  },
+  {
+   "i": 12,
+   "start": 73.412,
+   "end": 77.06,
+   "text": "It's been three nights. The little door is still shut."
+  },
+  {
+   "i": 13,
+   "start": 78.26,
+   "end": 82.74,
+   "text": "And every night, from inside the box... something knocks to be let out."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "room",
+   "start": 3.5,
+   "end": 18.403
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 980,
+   "bed": "wind",
+   "start": 18.403,
+   "end": 28.67
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 28.67,
+   "end": 40.043
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 820,
+   "bed": "drone",
+   "start": 40.043,
+   "end": 44.741
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 44.741,
+   "end": 51.738
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 51.738,
+   "end": 65.986
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 65.986,
+   "end": 73.162
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "room",
+   "start": 73.162,
+   "end": 79.46000000000001,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 1.2
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 79.46000000000001,
+   "end": 83.14,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 83.14,
+   "end": 86.94
+  }
+ ],
+ "total": 86.94
+}
