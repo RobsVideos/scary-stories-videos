@@ -1,0 +1,170 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 10.177,
+   "text": "Every old theater leaves one bare bulb burning on the empty stage all night. They call it the ghost light."
+  },
+  {
+   "i": 1,
+   "start": 10.877,
+   "end": 18.237,
+   "text": "When I took the closing shift, the stage manager gave me one rule. If you ever find it dark... don't turn on the house lights."
+  },
+  {
+   "i": 2,
+   "start": 19.037,
+   "end": 23.731,
+   "text": "I asked her why. She said, so you never see how many seats are taken."
+  },
+  {
+   "i": 3,
+   "start": 24.931,
+   "end": 28.429,
+   "text": "For six weeks, that bulb never even flickered."
+  },
+  {
+   "i": 4,
+   "start": 29.329,
+   "end": 33.873,
+   "text": "Then one night, I came back for my keys... and the stage was black."
+  },
+  {
+   "i": 5,
+   "start": 34.873,
+   "end": 38.137,
+   "text": "I stood at the back of the house, and I listened."
+  },
+  {
+   "i": 6,
+   "start": 40.737,
+   "end": 46.156,
+   "text": "Seats creaking. Hundreds of them. Somebody coughed. Somebody whispered, shh."
+  },
+  {
+   "i": 7,
+   "start": 47.556,
+   "end": 50.692,
+   "text": "My hand found the house light switch."
+  },
+  {
+   "i": 8,
+   "start": 51.892,
+   "end": 57.524,
+   "text": "Instead, I felt my way down to the stage, found the ghost light, and turned it back on."
+  },
+  {
+   "i": 9,
+   "start": 58.524,
+   "end": 60.764,
+   "text": "Every seat was empty."
+  },
+  {
+   "i": 10,
+   "start": 62.364,
+   "end": 67.036,
+   "text": "But every seat was folded down... like someone was still sitting in it."
+  },
+  {
+   "i": 11,
+   "start": 68.436,
+   "end": 73.172,
+   "text": "I couldn't move. The ghost light was shining right on me... center stage."
+  },
+  {
+   "i": 12,
+   "start": 74.772,
+   "end": 78.783,
+   "text": "And out in the dark, very slowly... they began to clap."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "room",
+   "start": 3.5,
+   "end": 10.627
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 980,
+   "bed": "room",
+   "start": 10.627,
+   "end": 24.681
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "rain",
+   "start": 24.681,
+   "end": 29.079
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 29.079,
+   "end": 40.487,
+   "fade_out": false
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "cut": true,
+   "start": 40.487,
+   "end": 47.306,
+   "fade_in": false
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 1060,
+   "bed": "drone_rise",
+   "start": 47.306,
+   "end": 51.642
+  },
+  {
+   "id": "s7",
+   "from_line": 8,
+   "cx": 1060,
+   "bed": "room",
+   "start": 51.642,
+   "end": 62.114
+  },
+  {
+   "id": "s8",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 62.114,
+   "end": 68.186
+  },
+  {
+   "id": "s9",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 68.186,
+   "end": 79.183
+  },
+  {
+   "id": "_end",
+   "start": 79.183,
+   "end": 82.983
+  }
+ ],
+ "total": 82.983
+}

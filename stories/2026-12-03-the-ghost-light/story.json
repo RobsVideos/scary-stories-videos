@@ -1,0 +1,44 @@
+{
+ "title": "The Ghost Light",
+ "slug": "2026-12-03-the-ghost-light",
+ "hook": "Every old theater leaves one bulb burning on the empty stage all night. The rule: if you ever find it dark... don't turn on the house lights.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "Every old theater leaves one bare bulb burning on the empty stage all night. They call it the ghost light.",
+  "When I took the closing shift, the stage manager gave me one rule. If you ever find it dark... don't turn on the house lights.",
+  "I asked her why. She said, so you never see how many seats are taken.",
+  "For six weeks, that bulb never even flickered.",
+  "Then one night, I came back for my keys... and the stage was black.",
+  "I stood at the back of the house, and I listened.",
+  "Seats creaking. Hundreds of them. Somebody coughed. Somebody whispered, shh.",
+  "My hand found the house light switch.",
+  "Instead, I felt my way down to the stage, found the ghost light, and turned it back on.",
+  "Every seat was empty.",
+  "But every seat was folded down... like someone was still sitting in it.",
+  "I couldn't move. The ghost light was shining right on me... center stage.",
+  "And out in the dark, very slowly... they began to clap."
+ ],
+ "pauses": {"0": 0.7, "1": 0.8, "2": 1.2, "3": 0.9, "4": 1.0, "5": 2.6, "6": 1.4, "7": 1.2, "8": 1.0, "9": 1.6, "10": 1.4, "11": 1.6},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "room"},
+  {"id": "s2", "from_line": 1, "cx": 980, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "rain"},
+  {"id": "s4", "from_line": 4, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 6, "cx": 960, "bed": "drone", "cut": true},
+  {"id": "s6", "from_line": 7, "cx": 1060, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 8, "cx": 1060, "bed": "room"},
+  {"id": "s8", "from_line": 10, "cx": 960, "bed": "drone_deep"},
+  {"id": "s9", "from_line": 11, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "footsteps", "at": {"line": 4, "edge": "start", "offset": 0.0}, "dur": 2.6, "every": 0.6, "pan": -0.3},
+  {"sfx": "creak", "at": {"line": 5, "edge": "end", "offset": 0.2}, "dur": 2.2, "pan": 0.4},
+  {"sfx": "whisper", "at": {"line": 6, "edge": "start", "offset": 0.4}, "dur": 4.5, "pan": -0.2},
+  {"sfx": "lock", "at": {"line": 8, "edge": "end", "offset": 0.1}, "pan": 0.3},
+  {"sfx": "heartbeat", "at": {"line": 11, "edge": "start", "offset": 0.0}, "dur": 5.0, "every": 0.85},
+  {"sfx": "hit", "at": {"line": 12, "edge": "end", "offset": 0.2}}
+ ],
+ "end_card": ["Never let", "the ghost light", "go out."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#theater", "#fyp"]
+}
