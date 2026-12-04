@@ -1,0 +1,169 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.812,
+   "text": "My night job at the aquarium came with one rule, taped to the fish food bin."
+  },
+  {
+   "i": 1,
+   "start": 9.412,
+   "end": 12.889,
+   "text": "Never stand alone at the big tank in the dark."
+  },
+  {
+   "i": 2,
+   "start": 13.789,
+   "end": 18.931,
+   "text": "The day guy said it was about the sharks. They get nervous when the lights go out."
+  },
+  {
+   "i": 3,
+   "start": 19.631,
+   "end": 24.58,
+   "text": "So every night, I turned the tank lights on before I fed them. Easy."
+  },
+  {
+   "i": 4,
+   "start": 25.38,
+   "end": 28.751,
+   "text": "Until the night a storm knocked the power out."
+  },
+  {
+   "i": 5,
+   "start": 30.951,
+   "end": 36.455,
+   "text": "The emergency lights glowed red. The pumps went quiet. And the big tank... went black."
+  },
+  {
+   "i": 6,
+   "start": 37.355,
+   "end": 41.877,
+   "text": "I stood there with my flashlight, waiting for the power to come back."
+  },
+  {
+   "i": 7,
+   "start": 42.877,
+   "end": 47.016,
+   "text": "That's when I heard it. Tap... tap... tap. From inside the glass."
+  },
+  {
+   "i": 8,
+   "start": 49.416,
+   "end": 53.213,
+   "text": "I told myself it was a fish. A turtle. Anything."
+  },
+  {
+   "i": 9,
+   "start": 54.213,
+   "end": 58.096,
+   "text": "Then the power came back, and the whole tank lit up blue."
+  },
+  {
+   "i": 10,
+   "start": 58.996,
+   "end": 64.607,
+   "text": "The sharks were all pressed into the far corner... as far from the glass as they could get."
+  },
+  {
+   "i": 11,
+   "start": 65.807,
+   "end": 70.692,
+   "text": "And right in front of my face, on the inside of the glass... was a handprint."
+  },
+  {
+   "i": 12,
+   "start": 71.692,
+   "end": 74.465,
+   "text": "Small. Pale. Slowly fading."
+  },
+  {
+   "i": 13,
+   "start": 76.065,
+   "end": 80.823,
+   "text": "Above me, at the top of the tank... I heard the feeding hatch creak open."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "room",
+   "start": 3.5,
+   "end": 13.539
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 1000,
+   "bed": "room",
+   "start": 13.539,
+   "end": 25.13
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 980,
+   "bed": "rain",
+   "start": 25.13,
+   "end": 30.701
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 1050,
+   "bed": "drone",
+   "start": 30.701,
+   "end": 42.627
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 42.627,
+   "end": 53.963
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 1040,
+   "bed": "room",
+   "start": 53.963,
+   "end": 65.557
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 65.557,
+   "end": 76.365
+  },
+  {
+   "id": "s8",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 0.3
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 76.365,
+   "end": 81.223
+  },
+  {
+   "id": "_end",
+   "start": 81.223,
+   "end": 85.023
+  }
+ ],
+ "total": 85.023
+}
