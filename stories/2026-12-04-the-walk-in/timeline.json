@@ -1,0 +1,159 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.708,
+   "text": "I close a little diner off the highway. Alone. And the old cook who trained me gave me one rule."
+  },
+  {
+   "i": 1,
+   "start": 10.308,
+   "end": 16.495,
+   "text": "Before you lock up, open the walk-in freezer... and say goodnight. Out loud. Every single night."
+  },
+  {
+   "i": 2,
+   "start": 17.095,
+   "end": 21.127,
+   "text": "Then shut the door. And don't open it again until morning."
+  },
+  {
+   "i": 3,
+   "start": 22.027,
+   "end": 29.024,
+   "text": "I figured it was a prank they pulled on the new kid. But I did it anyway. Goodnight, frozen fries. Goodnight, ice."
+  },
+  {
+   "i": 4,
+   "start": 29.724,
+   "end": 33.009,
+   "text": "For three months, the freezer just hummed back."
+  },
+  {
+   "i": 5,
+   "start": 34.109,
+   "end": 38.056,
+   "text": "Then, on the first snowy night of December... I forgot."
+  },
+  {
+   "i": 6,
+   "start": 39.256,
+   "end": 44.952,
+   "text": "I was halfway out the back door when I heard it. Three slow knocks... from inside the walk-in."
+  },
+  {
+   "i": 7,
+   "start": 47.752,
+   "end": 51.635,
+   "text": "And a voice, muffled by the steel. You didn't say goodnight."
+  },
+  {
+   "i": 8,
+   "start": 52.835,
+   "end": 57.699,
+   "text": "My hands were shaking. I walked back to that silver door... and I said it."
+  },
+  {
+   "i": 9,
+   "start": 58.499,
+   "end": 60.717,
+   "text": "Goodnight... everybody."
+  },
+  {
+   "i": 10,
+   "start": 62.317,
+   "end": 67.843,
+   "text": "The knocking stopped. And from inside, a whole crowd of voices answered me. Goodnight."
+  },
+  {
+   "i": 11,
+   "start": 70.043,
+   "end": 73.456,
+   "text": "I let out a breath I didn't know I was holding."
+  },
+  {
+   "i": 12,
+   "start": 74.656,
+   "end": 79.392,
+   "text": "Then one more voice said it. Not from the freezer... from right behind me."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 10.058
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 1000,
+   "bed": "room",
+   "start": 10.058,
+   "end": 21.777
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "drone",
+   "start": 21.777,
+   "end": 33.859
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 33.859,
+   "end": 39.006
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "room",
+   "start": 39.006,
+   "end": 52.585
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "drone",
+   "start": 52.585,
+   "end": 62.067
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 62.067,
+   "end": 74.406
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 920,
+   "bed": "drone_deep",
+   "start": 74.406,
+   "end": 79.792
+  },
+  {
+   "id": "_end",
+   "start": 79.792,
+   "end": 83.592
+  }
+ ],
+ "total": 83.592
+}

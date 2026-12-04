@@ -1,0 +1,43 @@
+{
+ "title": "The Walk-In",
+ "slug": "2026-12-04-the-walk-in",
+ "hook": "The cook at my diner had one rule: before you lock up, say goodnight to the walk-in freezer.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I close a little diner off the highway. Alone. And the old cook who trained me gave me one rule.",
+  "Before you lock up, open the walk-in freezer... and say goodnight. Out loud. Every single night.",
+  "Then shut the door. And don't open it again until morning.",
+  "I figured it was a prank they pulled on the new kid. But I did it anyway. Goodnight, frozen fries. Goodnight, ice.",
+  "For three months, the freezer just hummed back.",
+  "Then, on the first snowy night of December... I forgot.",
+  "I was halfway out the back door when I heard it. Three slow knocks... from inside the walk-in.",
+  "And a voice, muffled by the steel. You didn't say goodnight.",
+  "My hands were shaking. I walked back to that silver door... and I said it.",
+  "Goodnight... everybody.",
+  "The knocking stopped. And from inside, a whole crowd of voices answered me. Goodnight.",
+  "I let out a breath I didn't know I was holding.",
+  "Then one more voice said it. Not from the freezer... from right behind me."
+ ],
+ "pauses": {"0": 0.6, "1": 0.6, "2": 0.9, "3": 0.7, "4": 1.1, "5": 1.2, "6": 2.8, "7": 1.2, "8": 0.8, "9": 1.6, "10": 2.2, "11": 1.2},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 1, "cx": 1000, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "drone"},
+  {"id": "s4", "from_line": 5, "cx": 1000, "bed": "wind"},
+  {"id": "s5", "from_line": 6, "cx": 960, "bed": "room"},
+  {"id": "s6", "from_line": 8, "cx": 960, "bed": "drone"},
+  {"id": "s7", "from_line": 10, "cx": 960, "bed": "drone_rise"},
+  {"id": "s8", "from_line": 12, "cx": 920, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "footsteps", "at": {"line": 6, "edge": "start", "offset": 0.1}, "dur": 2.4, "every": 0.55, "gain": -4},
+  {"sfx": "knock3", "at": {"line": 6, "edge": "end", "offset": 0.3}},
+  {"sfx": "creak", "at": {"line": 8, "edge": "start", "offset": 0.5}, "dur": 2.0, "pan": 0.3},
+  {"sfx": "heartbeat", "at": {"line": 9, "edge": "start", "offset": 0.0}, "dur": 4.5, "every": 0.85},
+  {"sfx": "whisper", "at": {"line": 10, "edge": "end", "offset": 0.1}, "dur": 2.2, "gain": -5},
+  {"sfx": "hit", "at": {"line": 12, "edge": "end", "offset": 0.2}}
+ ],
+ "end_card": ["Always say", "goodnight", "to the walk-in."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}
