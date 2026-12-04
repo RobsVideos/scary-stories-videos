@@ -1,0 +1,42 @@
+{
+ "title": "The Typewriter",
+ "slug": "2026-12-04-the-typewriter",
+ "hook": "My grandfather's typewriter came with one rule: never leave paper in it overnight.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "My grandfather wrote eleven horror novels on one old black typewriter.",
+  "When he died, it came to me... with one rule, taped under the carriage.",
+  "Never leave paper in it overnight.",
+  "I write too. Badly. So I figured it was just superstition.",
+  "Then one night, I fell asleep at the desk... with a blank page still rolled in.",
+  "At three a.m., the keys woke me. Clack... clack... clack.",
+  "My hands were in my lap.",
+  "By morning, the page was full. A story, about a woman who inherits a typewriter.",
+  "It was the best thing I'd ever read. I sent it to Grandpa's old publisher, and they bought it that same day.",
+  "So now, every night, I roll in a fresh page... and go to bed.",
+  "Last night's page ended with the woman standing over her own bed... watching herself sleep.",
+  "This morning, I found Grandpa's last manuscript, in a trunk up in the attic.",
+  "Its very last line said... Thank you for taking my place."
+ ],
+ "pauses": {"0": 0.6, "1": 0.6, "2": 1.2, "3": 0.8, "4": 0.6, "5": 1.0, "6": 2.6, "7": 0.7, "8": 0.9, "9": 0.9, "10": 2.0, "11": 1.0},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 900, "bed": "room"},
+  {"id": "s2", "from_line": 1, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "room"},
+  {"id": "s4", "from_line": 5, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 7, "cx": 900, "bed": "room"},
+  {"id": "s6", "from_line": 9, "cx": 1100, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 11, "cx": 960, "bed": "wind"},
+  {"id": "s8", "at": {"line": 12, "edge": "start", "offset": 0.4}, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "clock", "at": {"line": 3, "edge": "start", "offset": 0.3}, "dur": 7.0, "pan": 0.5, "gain": -4},
+  {"sfx": "knock3", "at": {"line": 5, "edge": "start", "offset": 1.6}, "pan": -0.2, "gain": -6},
+  {"sfx": "heartbeat", "at": {"line": 6, "edge": "start", "offset": 0.2}, "dur": 4.5, "every": 0.85},
+  {"sfx": "creak", "at": {"line": 10, "edge": "start", "offset": 0.6}, "dur": 2.5, "pan": 0.4},
+  {"sfx": "whisper", "at": {"line": 12, "edge": "end", "offset": 0.2}, "dur": 2.5, "pan": 0.5, "gain": -6}
+ ],
+ "end_card": ["Never leave paper", "in the typewriter", "overnight."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}

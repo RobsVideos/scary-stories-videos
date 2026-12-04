@@ -1,0 +1,163 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.535,
+   "text": "My grandfather wrote eleven horror novels on one old black typewriter."
+  },
+  {
+   "i": 1,
+   "start": 9.135,
+   "end": 13.487,
+   "text": "When he died, it came to me... with one rule, taped under the carriage."
+  },
+  {
+   "i": 2,
+   "start": 14.087,
+   "end": 16.924,
+   "text": "Never leave paper in it overnight."
+  },
+  {
+   "i": 3,
+   "start": 18.124,
+   "end": 22.412,
+   "text": "I write too. Badly. So I figured it was just superstition."
+  },
+  {
+   "i": 4,
+   "start": 23.212,
+   "end": 28.46,
+   "text": "Then one night, I fell asleep at the desk... with a blank page still rolled in."
+  },
+  {
+   "i": 5,
+   "start": 29.06,
+   "end": 33.135,
+   "text": "At three a.m., the keys woke me. Clack... clack... clack."
+  },
+  {
+   "i": 6,
+   "start": 34.135,
+   "end": 36.481,
+   "text": "My hands were in my lap."
+  },
+  {
+   "i": 7,
+   "start": 39.081,
+   "end": 44.777,
+   "text": "By morning, the page was full. A story, about a woman who inherits a typewriter."
+  },
+  {
+   "i": 8,
+   "start": 45.477,
+   "end": 52.283,
+   "text": "It was the best thing I'd ever read. I sent it to Grandpa's old publisher, and they bought it that same day."
+  },
+  {
+   "i": 9,
+   "start": 53.183,
+   "end": 57.727,
+   "text": "So now, every night, I roll in a fresh page... and go to bed."
+  },
+  {
+   "i": 10,
+   "start": 58.627,
+   "end": 64.557,
+   "text": "Last night's page ended with the woman standing over her own bed... watching herself sleep."
+  },
+  {
+   "i": 11,
+   "start": 66.557,
+   "end": 71.848,
+   "text": "This morning, I found Grandpa's last manuscript, in a trunk up in the attic."
+  },
+  {
+   "i": 12,
+   "start": 72.848,
+   "end": 76.944,
+   "text": "Its very last line said... Thank you for taking my place."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 900,
+   "bed": "room",
+   "start": 3.5,
+   "end": 8.885
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 8.885,
+   "end": 17.874
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "room",
+   "start": 17.874,
+   "end": 28.81
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "start": 28.81,
+   "end": 38.831
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 900,
+   "bed": "room",
+   "start": 38.831,
+   "end": 52.933
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 1100,
+   "bed": "drone_rise",
+   "start": 52.933,
+   "end": 66.307
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "wind",
+   "start": 66.307,
+   "end": 73.248
+  },
+  {
+   "id": "s8",
+   "at": {
+    "line": 12,
+    "edge": "start",
+    "offset": 0.4
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 73.248,
+   "end": 77.34400000000001
+  },
+  {
+   "id": "_end",
+   "start": 77.34400000000001,
+   "end": 81.144
+  }
+ ],
+ "total": 81.144
+}
