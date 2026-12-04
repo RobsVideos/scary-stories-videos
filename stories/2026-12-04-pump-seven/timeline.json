@@ -1,0 +1,177 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.212,
+   "text": "The gas station where I work nights has six pumps."
+  },
+  {
+   "i": 1,
+   "start": 7.812,
+   "end": 14.553,
+   "text": "The owner gave me one rule: if the register ever says pump seven... don't turn it on. No matter what you see."
+  },
+  {
+   "i": 2,
+   "start": 15.253,
+   "end": 20.288,
+   "text": "There is no pump seven. Just a dark patch of gravel past the ice chest."
+  },
+  {
+   "i": 3,
+   "start": 21.088,
+   "end": 28.299,
+   "text": "For two months, nothing happened. Then, at three a.m., in the first heavy snow of the year... the register chimed."
+  },
+  {
+   "i": 4,
+   "start": 30.099,
+   "end": 32.104,
+   "text": "Pump seven. Ready."
+  },
+  {
+   "i": 5,
+   "start": 33.304,
+   "end": 38.104,
+   "text": "Out the window, the gravel was empty. Fresh snow. Not a single track."
+  },
+  {
+   "i": 6,
+   "start": 39.004,
+   "end": 45.809,
+   "text": "But on the security monitor, a long black car sat right there... idling. Headlights pointed straight at me."
+  },
+  {
+   "i": 7,
+   "start": 46.609,
+   "end": 50.471,
+   "text": "Its driver's door swung open. Nobody got out."
+  },
+  {
+   "i": 8,
+   "start": 52.271,
+   "end": 57.028,
+   "text": "I kept my hands flat on the counter. I didn't touch a single key."
+  },
+  {
+   "i": 9,
+   "start": 58.428,
+   "end": 62.417,
+   "text": "At sunrise, the screen went dark. The car was gone."
+  },
+  {
+   "i": 10,
+   "start": 63.417,
+   "end": 71.247,
+   "text": "When the owner came in, I told him I never turned it on. He let out a long breath... and played back the camera behind the counter."
+  },
+  {
+   "i": 11,
+   "start": 72.147,
+   "end": 75.944,
+   "text": "At three-oh-four, the front door opened by itself."
+  },
+  {
+   "i": 12,
+   "start": 77.744,
+   "end": 82.736,
+   "text": "And until sunrise, something stood right behind me... watching my hands."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 990,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 15.003
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 990,
+   "bed": "wind",
+   "start": 15.003,
+   "end": 20.838
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "room",
+   "start": 20.838,
+   "end": 33.054
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "wind",
+   "start": 33.054,
+   "end": 38.754
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 38.754,
+   "end": 46.709,
+   "fade_out": false
+  },
+  {
+   "id": "s5b",
+   "at": {
+    "line": 7,
+    "edge": "start",
+    "offset": 0.1
+   },
+   "cx": 960,
+   "bed": "drone",
+   "cut": true,
+   "start": 46.709,
+   "end": 52.021,
+   "fade_in": false
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 52.021,
+   "end": 63.167
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "room",
+   "start": 63.167,
+   "end": 77.494,
+   "fade_out": false
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 77.494,
+   "end": 83.13600000000001,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 83.13600000000001,
+   "end": 86.936
+  }
+ ],
+ "total": 86.936
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="ctr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2119"/><stop offset="1" stop-color="#0d0a08"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#060507"/>
+<polygon points="0,520 1920,520 1920,1080 0,1080" fill="url(#ctr)"/>
+<g transform="translate(860 560)">
+<rect x="0" y="0" width="200" height="240" rx="12" fill="#14161c"/>
+<rect x="18" y="20" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="78" y="20" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="138" y="20" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="18" y="74" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="78" y="74" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="138" y="74" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="18" y="128" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="78" y="128" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="138" y="128" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="18" y="182" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="78" y="182" width="46" height="40" rx="6" fill="#2a2e38"/><rect x="138" y="182" width="46" height="40" rx="6" fill="#2a2e38"/>
+<rect x="18" y="20" width="46" height="40" rx="6" fill="#2a2e38"/>
+</g>
+<rect x="938" y="236" width="44" height="18" fill="#ff3b2f" opacity="0.0"/>
+<g transform="translate(700 830) scale(1 1)" fill="#2a1f1a"><ellipse cx="0" cy="0" rx="120" ry="70"/><rect x="-80" y="-118" width="34" height="116" rx="17"/><rect x="-38" y="-135" width="34" height="129" rx="17"/><rect x="4" y="-148" width="34" height="139" rx="17"/><rect x="46" y="-132" width="34" height="126" rx="17"/><rect x="80" y="-40" width="110" height="34" rx="17" transform="rotate(-30 80 -20)"/><rect x="-60" y="30" width="140" height="220" rx="50"/></g>
+<g transform="translate(1220 830) scale(-1 1)" fill="#2a1f1a"><ellipse cx="0" cy="0" rx="120" ry="70"/><rect x="-80" y="-118" width="34" height="116" rx="17"/><rect x="-38" y="-135" width="34" height="129" rx="17"/><rect x="4" y="-148" width="34" height="139" rx="17"/><rect x="46" y="-132" width="34" height="126" rx="17"/><rect x="80" y="-40" width="110" height="34" rx="17" transform="rotate(-30 80 -20)"/><rect x="-60" y="30" width="140" height="220" rx="50"/></g>
+<rect x="740" y="170" width="440" height="290" rx="14" fill="#16171c"/>
+<rect x="760" y="190" width="400" height="250" rx="10" fill="#071018"/>
+<rect x="960" y="320" width="180" height="100" rx="8" fill="#3a0c10" stroke="#ff3b2f" stroke-width="4"/>
+<text x="1050" y="388" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="54" fill="#ff5a4a">7</text>
+<circle cx="1050" cy="370" r="140" fill="#ff3b2f" opacity="0.2" filter="url(#blur60)"/>
+<ellipse cx="960" cy="700" rx="700" ry="200" fill="#ff3b2f" opacity="0.06" filter="url(#blur60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

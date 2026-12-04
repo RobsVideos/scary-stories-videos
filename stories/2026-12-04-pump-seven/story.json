@@ -1,0 +1,44 @@
+{
+ "title": "Pump Seven",
+ "slug": "2026-12-04-pump-seven",
+ "hook": "The gas station where I work nights has six pumps. The owner's one rule: if the register ever says pump seven... don't turn it on.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "The gas station where I work nights has six pumps.",
+  "The owner gave me one rule: if the register ever says pump seven... don't turn it on. No matter what you see.",
+  "There is no pump seven. Just a dark patch of gravel past the ice chest.",
+  "For two months, nothing happened. Then, at three a.m., in the first heavy snow of the year... the register chimed.",
+  "Pump seven. Ready.",
+  "Out the window, the gravel was empty. Fresh snow. Not a single track.",
+  "But on the security monitor, a long black car sat right there... idling. Headlights pointed straight at me.",
+  "Its driver's door swung open. Nobody got out.",
+  "I kept my hands flat on the counter. I didn't touch a single key.",
+  "At sunrise, the screen went dark. The car was gone.",
+  "When the owner came in, I told him I never turned it on. He let out a long breath... and played back the camera behind the counter.",
+  "At three-oh-four, the front door opened by itself.",
+  "And until sunrise, something stood right behind me... watching my hands."
+ ],
+ "pauses": {"0": 0.6, "1": 0.7, "2": 0.8, "3": 1.8, "4": 1.2, "5": 0.9, "6": 0.8, "7": 1.8, "8": 1.4, "9": 1.0, "10": 0.9, "11": 1.8},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 990, "bed": "wind"},
+  {"id": "s2", "from_line": 2, "cx": 990, "bed": "wind"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "room"},
+  {"id": "s4", "from_line": 5, "cx": 960, "bed": "wind"},
+  {"id": "s5", "from_line": 6, "cx": 960, "bed": "drone"},
+  {"id": "s5b", "at": {"line": 7, "edge": "start", "offset": 0.1}, "cx": 960, "bed": "drone", "cut": true},
+  {"id": "s6", "from_line": 8, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 10, "cx": 960, "bed": "room"},
+  {"id": "s8", "from_line": 12, "cx": 960, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "monitor", "at": {"line": 3, "edge": "end", "offset": 0.2}, "dur": 1.2, "pan": 0.2},
+  {"sfx": "static", "at": {"line": 6, "edge": "start", "offset": 0.0}, "dur": 2.5, "gain": -6},
+  {"sfx": "creak", "at": {"line": 7, "edge": "start", "offset": 0.2}, "dur": 2.0, "pan": -0.3},
+  {"sfx": "heartbeat", "at": {"line": 8, "edge": "start", "offset": 0.0}, "dur": 6.0, "every": 0.9},
+  {"sfx": "creak", "at": {"line": 11, "edge": "start", "offset": 0.4}, "dur": 2.2, "pan": 0.3},
+  {"sfx": "riser", "at": {"line": 12, "edge": "start", "offset": 0.0}, "dur": 4.0}
+ ],
+ "end_card": ["If it says pump seven...", "don't turn it on.", "Don't even move."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#gasstation", "#fyp"]
+}
