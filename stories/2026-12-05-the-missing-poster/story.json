@@ -1,0 +1,166 @@
+{
+ "title": "The Missing Poster",
+ "slug": "2026-12-05-the-missing-poster",
+ "hook": "In my aunt's little town, there's one rule: if a missing poster goes up with no phone number... don't read the name out loud.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "In my aunt's little town, there's one rule about the telephone poles.",
+  "If a missing poster goes up with no phone number on it... don't read the name out loud.",
+  "I moved in with her last winter. I thought it was a joke.",
+  "Then one foggy morning, there was a poster on every pole on Main Street. Same photo. Same name. Eli Marsh.",
+  "Nobody looked at them. People crossed the street to avoid them.",
+  "So I stood right in front of one... and I read it. Out loud.",
+  "That night, every light next door went out. By morning, the house was empty. Not abandoned. Empty. Like nobody had ever lived there.",
+  "I asked my aunt about the family next door. She just frowned... What family?",
+  "I didn't sleep. I sat by the window, listening to the wind tug at the poster outside.",
+  "In the morning, the old posters were gone.",
+  "There was a new one on every pole.",
+  "No phone number. Just a gray photo of a young man, staring out of a window... my window.",
+  "And down the street, I watched my aunt stop in front of it... and read my name out loud."
+ ],
+ "pauses": {
+  "0": 0.5,
+  "1": 0.8,
+  "2": 0.7,
+  "3": 0.6,
+  "4": 0.6,
+  "5": 2.4,
+  "6": 0.8,
+  "7": 1.2,
+  "8": 0.9,
+  "9": 1.0,
+  "10": 1.2,
+  "11": 1.3
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind"
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 990,
+   "bed": "wind"
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 1000,
+   "bed": "wind"
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 990,
+   "bed": "wind"
+  },
+  {
+   "id": "s5b",
+   "at": {
+    "line": 6,
+    "edge": "start",
+    "offset": 2.4
+   },
+   "cx": 990,
+   "bed": "drone",
+   "cut": true
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 920,
+   "bed": "room"
+  },
+  {
+   "id": "s7",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "wind"
+  },
+  {
+   "id": "s8",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise"
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep"
+  }
+ ],
+ "events": [
+  {
+   "sfx": "whisper",
+   "at": {
+    "line": 5,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "dur": 2.2,
+   "pan": -0.3
+  },
+  {
+   "sfx": "hit",
+   "at": {
+    "line": 6,
+    "edge": "start",
+    "offset": 2.4
+   },
+   "gain": -3
+  },
+  {
+   "sfx": "creak",
+   "at": {
+    "line": 8,
+    "edge": "start",
+    "offset": 1.5
+   },
+   "dur": 2.5,
+   "pan": 0.4
+  },
+  {
+   "sfx": "heartbeat",
+   "at": {
+    "line": 11,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 5.5,
+   "every": 0.9
+  },
+  {
+   "sfx": "riser",
+   "at": {
+    "line": 12,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 4.0
+  }
+ ],
+ "end_card": [
+  "Never read",
+  "the name",
+  "out loud."
+ ],
+ "hashtags": [
+  "#scarystories",
+  "#horrorstories",
+  "#creepy",
+  "#scary",
+  "#horrortok",
+  "#fyp"
+ ]
+}

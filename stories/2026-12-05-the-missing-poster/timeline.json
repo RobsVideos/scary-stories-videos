@@ -1,0 +1,182 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.172,
+   "text": "In my aunt's little town, there's one rule about the telephone poles."
+  },
+  {
+   "i": 1,
+   "start": 8.672,
+   "end": 14.219,
+   "text": "If a missing poster goes up with no phone number on it... don't read the name out loud."
+  },
+  {
+   "i": 2,
+   "start": 15.019,
+   "end": 18.965,
+   "text": "I moved in with her last winter. I thought it was a joke."
+  },
+  {
+   "i": 3,
+   "start": 19.665,
+   "end": 26.663,
+   "text": "Then one foggy morning, there was a poster on every pole on Main Street. Same photo. Same name. Eli Marsh."
+  },
+  {
+   "i": 4,
+   "start": 27.263,
+   "end": 31.529,
+   "text": "Nobody looked at them. People crossed the street to avoid them."
+  },
+  {
+   "i": 5,
+   "start": 32.129,
+   "end": 36.268,
+   "text": "So I stood right in front of one... and I read it. Out loud."
+  },
+  {
+   "i": 6,
+   "start": 38.668,
+   "end": 46.796,
+   "text": "That night, every light next door went out. By morning, the house was empty. Not abandoned. Empty. Like nobody had ever lived there."
+  },
+  {
+   "i": 7,
+   "start": 47.596,
+   "end": 52.993,
+   "text": "I asked my aunt about the family next door. She just frowned... What family?"
+  },
+  {
+   "i": 8,
+   "start": 54.193,
+   "end": 59.719,
+   "text": "I didn't sleep. I sat by the window, listening to the wind tug at the poster outside."
+  },
+  {
+   "i": 9,
+   "start": 60.619,
+   "end": 63.648,
+   "text": "In the morning, the old posters were gone."
+  },
+  {
+   "i": 10,
+   "start": 64.648,
+   "end": 67.336,
+   "text": "There was a new one on every pole."
+  },
+  {
+   "i": 11,
+   "start": 68.536,
+   "end": 74.339,
+   "text": "No phone number. Just a gray photo of a young man, staring out of a window... my window."
+  },
+  {
+   "i": 12,
+   "start": 75.639,
+   "end": 81.207,
+   "text": "And down the street, I watched my aunt stop in front of it... and read my name out loud."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 14.769
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 990,
+   "bed": "wind",
+   "start": 14.769,
+   "end": 19.415
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 19.415,
+   "end": 31.878999999999998
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "start": 31.878999999999998,
+   "end": 38.418
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 990,
+   "bed": "wind",
+   "start": 38.418,
+   "end": 41.068,
+   "fade_out": false
+  },
+  {
+   "id": "s5b",
+   "at": {
+    "line": 6,
+    "edge": "start",
+    "offset": 2.4
+   },
+   "cx": 990,
+   "bed": "drone",
+   "cut": true,
+   "start": 41.068,
+   "end": 47.346,
+   "fade_in": false
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 920,
+   "bed": "room",
+   "start": 47.346,
+   "end": 53.943
+  },
+  {
+   "id": "s7",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "wind",
+   "start": 53.943,
+   "end": 64.398
+  },
+  {
+   "id": "s8",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 64.398,
+   "end": 75.389
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 75.389,
+   "end": 81.607
+  },
+  {
+   "id": "_end",
+   "start": 81.607,
+   "end": 85.407
+  }
+ ],
+ "total": 85.407
+}
