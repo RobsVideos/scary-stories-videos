@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><radialGradient id="water" cx="0.5" cy="0.55" r="0.6"><stop offset="0" stop-color="#1c3048"/><stop offset="1" stop-color="#02050a"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="#1a120c"/>
+<ellipse cx="960" cy="560" rx="720" ry="470" fill="#c9d6e6"/>
+<ellipse cx="960" cy="560" rx="660" ry="420" fill="url(#water)"/>
+<ellipse cx="900" cy="300" rx="180" ry="40" fill="#ffcf7a" opacity="0.15" filter="url(#blur30)"/>
+<line x1="960" y1="0" x2="960" y2="560" stroke="#e8edf3" stroke-width="3" opacity="0.8"/>
+<g opacity="0.55" filter="url(#blur8)">
+<ellipse cx="960" cy="640" rx="120" ry="150" fill="#bfc8cf"/>
+<path d="M760 900 C820 760 1100 760 1160 900 Z" fill="#9aa4ad"/>
+</g>
+<g opacity="0.75"><ellipse cx="920" cy="620" rx="20" ry="12" fill="#0a0d12"/><ellipse cx="1000" cy="620" rx="20" ry="12" fill="#0a0d12"/></g>
+<ellipse cx="960" cy="560" rx="660" ry="420" fill="none" stroke="#0a0f18" stroke-width="40" opacity="0.6" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

@@ -1,0 +1,172 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.769,
+   "text": "My grandfather left me his ice fishing shack, way out in the middle of Gray Lake."
+  },
+  {
+   "i": 1,
+   "start": 9.369,
+   "end": 16.324,
+   "text": "Burned into the wood above the hole was one rule. If the line goes down after dark... cut it. Never reel it in."
+  },
+  {
+   "i": 2,
+   "start": 16.924,
+   "end": 21.767,
+   "text": "Grandpa fished that lake for fifty years. He never once broke that rule."
+  },
+  {
+   "i": 3,
+   "start": 22.367,
+   "end": 26.676,
+   "text": "So the first night, I stayed out past sunset... just to see."
+  },
+  {
+   "i": 4,
+   "start": 27.476,
+   "end": 32.66,
+   "text": "Around midnight, the reel started clicking. Slow. Steady. Like footsteps."
+  },
+  {
+   "i": 5,
+   "start": 33.46,
+   "end": 37.236,
+   "text": "Fish don't pull like that. Fish don't stop... and wait."
+  },
+  {
+   "i": 6,
+   "start": 37.836,
+   "end": 42.359,
+   "text": "I should have cut it. Instead, I reeled. It came up easy. Too easy."
+  },
+  {
+   "i": 7,
+   "start": 43.059,
+   "end": 47.795,
+   "text": "Down in the black water, something pale drifted up toward my lantern."
+  },
+  {
+   "i": 8,
+   "start": 48.695,
+   "end": 50.764,
+   "text": "And it looked up at me."
+  },
+  {
+   "i": 9,
+   "start": 52.264,
+   "end": 56.168,
+   "text": "Then it knocked on the ice. Twice. Right under my boots."
+  },
+  {
+   "i": 10,
+   "start": 58.568,
+   "end": 62.323,
+   "text": "I cut the line and ran for shore. I didn't look back."
+  },
+  {
+   "i": 11,
+   "start": 63.323,
+   "end": 67.995,
+   "text": "In the morning, I went back for my gear. The hole had frozen solid."
+  },
+  {
+   "i": 12,
+   "start": 68.795,
+   "end": 73.979,
+   "text": "But there were wet footprints on the ice. They came out of the hole... and followed mine."
+  },
+  {
+   "i": 13,
+   "start": 75.179,
+   "end": 77.909,
+   "text": "All the way to my front door."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 980,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 9.119
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 9.119,
+   "end": 22.117
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 22.117,
+   "end": 27.226
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 1120,
+   "bed": "drone",
+   "start": 27.226,
+   "end": 42.809
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 42.809,
+   "end": 48.495,
+   "fade_out": false
+  },
+  {
+   "id": "s6",
+   "at": {
+    "line": 8,
+    "edge": "start",
+    "offset": -0.2
+   },
+   "cx": 960,
+   "bed": "drone_rise",
+   "cut": true,
+   "start": 48.495,
+   "end": 52.014,
+   "fade_in": false
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 52.014,
+   "end": 63.073
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 63.073,
+   "end": 78.30900000000001
+  },
+  {
+   "id": "_end",
+   "start": 78.30900000000001,
+   "end": 82.10900000000001
+  }
+ ],
+ "total": 82.10900000000001
+}

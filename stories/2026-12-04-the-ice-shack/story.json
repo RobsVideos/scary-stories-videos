@@ -1,0 +1,170 @@
+{
+ "title": "The Ice Shack",
+ "slug": "2026-12-04-the-ice-shack",
+ "hook": "My grandfather's ice fishing shack had one rule: if your line goes down after dark, cut it.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "My grandfather left me his ice fishing shack, way out in the middle of Gray Lake.",
+  "Burned into the wood above the hole was one rule. If the line goes down after dark... cut it. Never reel it in.",
+  "Grandpa fished that lake for fifty years. He never once broke that rule.",
+  "So the first night, I stayed out past sunset... just to see.",
+  "Around midnight, the reel started clicking. Slow. Steady. Like footsteps.",
+  "Fish don't pull like that. Fish don't stop... and wait.",
+  "I should have cut it. Instead, I reeled. It came up easy. Too easy.",
+  "Down in the black water, something pale drifted up toward my lantern.",
+  "And it looked up at me.",
+  "Then it knocked on the ice. Twice. Right under my boots.",
+  "I cut the line and ran for shore. I didn't look back.",
+  "In the morning, I went back for my gear. The hole had frozen solid.",
+  "But there were wet footprints on the ice. They came out of the hole... and followed mine.",
+  "All the way to my front door."
+ ],
+ "pauses": {
+  "3": 0.8,
+  "4": 0.8,
+  "6": 0.7,
+  "7": 0.9,
+  "8": 1.5,
+  "9": 2.4,
+  "10": 1.0,
+  "11": 0.8,
+  "12": 1.2
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 980,
+   "bed": "wind"
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room"
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 1000,
+   "bed": "wind"
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 1120,
+   "bed": "drone"
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise"
+  },
+  {
+   "id": "s6",
+   "at": {
+    "line": 8,
+    "edge": "start",
+    "offset": -0.2
+   },
+   "cx": 960,
+   "bed": "drone_rise",
+   "cut": true
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone_deep"
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 1000,
+   "bed": "wind"
+  }
+ ],
+ "events": [
+  {
+   "sfx": "clock",
+   "at": {
+    "line": 4,
+    "edge": "start",
+    "offset": 0.6
+   },
+   "dur": 5.0,
+   "gain": -4,
+   "pan": 0.3
+  },
+  {
+   "sfx": "creak",
+   "at": {
+    "line": 6,
+    "edge": "start",
+    "offset": 1.2
+   },
+   "dur": 2.5,
+   "pan": 0.3
+  },
+  {
+   "sfx": "hit",
+   "at": {
+    "line": 8,
+    "edge": "end",
+    "offset": 0.1
+   }
+  },
+  {
+   "sfx": "knock",
+   "at": {
+    "line": 9,
+    "edge": "end",
+    "offset": 0.3
+   },
+   "gain": -1
+  },
+  {
+   "sfx": "knock",
+   "at": {
+    "line": 9,
+    "edge": "end",
+    "offset": 1.0
+   },
+   "gain": -1
+  },
+  {
+   "sfx": "footsteps",
+   "at": {
+    "line": 12,
+    "edge": "start",
+    "offset": 0.5
+   },
+   "dur": 3.5,
+   "every": 0.6,
+   "gain": -5
+  },
+  {
+   "sfx": "boom",
+   "at": {
+    "line": 13,
+    "edge": "end",
+    "offset": 0.2
+   }
+  }
+ ],
+ "end_card": [
+  "If the line goes down,",
+  "cut it.",
+  "Never reel it in."
+ ],
+ "hashtags": [
+  "#scarystories",
+  "#horrorstories",
+  "#creepy",
+  "#scary",
+  "#horrortok",
+  "#fyp"
+ ]
+}

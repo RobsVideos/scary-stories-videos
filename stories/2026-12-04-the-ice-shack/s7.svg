@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2c44"/><stop offset="1" stop-color="#020408"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#1c130d"/>
+<circle cx="700" cy="200" r="260" fill="#ffb54a" opacity="0.25" filter="url(#blur30)"/>
+<rect x="0" y="560" width="1920" height="70" fill="#9fb4cc"/>
+<rect x="0" y="560" width="1920" height="8" fill="#e8f0ff"/>
+<g stroke="#e8f0ff" stroke-width="2" opacity="0.5" fill="none"><path d="M880 568 L900 600 L870 625"/><path d="M1020 570 L1000 598 L1030 626"/></g>
+<rect x="0" y="630" width="1920" height="450" fill="url(#deep)"/>
+<!-- boots and legs -->
+<g fill="#16100e">
+<path d="M800 0 L900 0 L905 470 L795 470 Z"/><path d="M1010 0 L1110 0 L1120 470 L1005 470 Z"/>
+<path d="M780 470 L915 470 L920 520 C960 525 975 540 975 560 L770 560 Z" fill="#2a1a12"/>
+<path d="M995 470 L1130 470 L1135 520 C1175 525 1190 540 1190 560 L990 560 Z" fill="#2a1a12"/>
+<rect x="770" y="548" width="205" height="12" fill="#0c0807"/><rect x="990" y="548" width="200" height="12" fill="#0c0807"/>
+</g>
+<!-- pale figure under the ice, hand pressed up -->
+<g opacity="0.9">
+<ellipse cx="880" cy="850" rx="72" ry="92" fill="#b9c3cb"/>
+<path d="M740 1080 C760 960 1060 950 1080 1080 Z" fill="#8d98a2"/>
+<path d="M1030 990 C1060 880 1010 740 965 655" stroke="#a9b3bb" stroke-width="40" fill="none" stroke-linecap="round"/>
+<path d="M935 640 C940 610 990 610 995 640 C1000 660 940 670 935 640 Z" fill="#cfd8de"/>
+<g stroke="#cfd8de" stroke-width="12" stroke-linecap="round"><line x1="945" y1="635" x2="938" y2="632"/><line x1="985" y1="634" x2="992" y2="631"/></g>
+</g>
+<ellipse cx="852" cy="835" rx="14" ry="9" fill="#0a0d12"/><ellipse cx="908" cy="835" rx="14" ry="9" fill="#0a0d12"/>
+<ellipse cx="960" cy="640" rx="90" ry="20" fill="#e8f0ff" opacity="0.35" filter="url(#blur8)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

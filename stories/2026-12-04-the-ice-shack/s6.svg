@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><radialGradient id="water2" cx="0.5" cy="0.5" r="0.6"><stop offset="0" stop-color="#243a54"/><stop offset="1" stop-color="#02050a"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="#1a120c"/>
+<ellipse cx="960" cy="560" rx="720" ry="470" fill="#c9d6e6"/>
+<ellipse cx="960" cy="560" rx="660" ry="420" fill="url(#water2)"/>
+<line x1="960" y1="0" x2="960" y2="420" stroke="#e8edf3" stroke-width="3" opacity="0.8"/>
+<g opacity="0.85" filter="url(#blur8)">
+<ellipse cx="960" cy="560" rx="170" ry="215" fill="#d3dadf"/>
+<path d="M700 1000 C760 800 1160 800 1220 1000 Z" fill="#aab3bb"/>
+</g>
+<path d="M800 480 C820 380 1100 380 1120 480" fill="none" stroke="#2a3540" stroke-width="18" opacity="0.6" filter="url(#blur8)"/>
+<ellipse cx="900" cy="540" rx="30" ry="18" fill="#05070a"/><ellipse cx="1020" cy="540" rx="30" ry="18" fill="#05070a"/>
+<circle cx="905" cy="538" r="5" fill="#e8edf3" opacity="0.8"/><circle cx="1025" cy="538" r="5" fill="#e8edf3" opacity="0.8"/>
+<ellipse cx="960" cy="668" rx="22" ry="14" fill="#1a2028" opacity="0.8"/>
+<g stroke="#e8edf3" stroke-width="2" opacity="0.25" fill="none"><ellipse cx="960" cy="560" rx="260" ry="60"/><ellipse cx="960" cy="560" rx="420" ry="110"/></g>
+<ellipse cx="960" cy="560" rx="660" ry="420" fill="none" stroke="#0a0f18" stroke-width="40" opacity="0.6" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

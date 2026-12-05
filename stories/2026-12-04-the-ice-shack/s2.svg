@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#24170f"/>
+<line x1="0" y1="0" x2="0" y2="720" stroke="#140d09" stroke-width="5"/><line x1="110" y1="0" x2="110" y2="720" stroke="#140d09" stroke-width="5"/><line x1="220" y1="0" x2="220" y2="720" stroke="#140d09" stroke-width="5"/><line x1="330" y1="0" x2="330" y2="720" stroke="#140d09" stroke-width="5"/><line x1="440" y1="0" x2="440" y2="720" stroke="#140d09" stroke-width="5"/><line x1="550" y1="0" x2="550" y2="720" stroke="#140d09" stroke-width="5"/><line x1="660" y1="0" x2="660" y2="720" stroke="#140d09" stroke-width="5"/><line x1="770" y1="0" x2="770" y2="720" stroke="#140d09" stroke-width="5"/><line x1="880" y1="0" x2="880" y2="720" stroke="#140d09" stroke-width="5"/><line x1="990" y1="0" x2="990" y2="720" stroke="#140d09" stroke-width="5"/><line x1="1100" y1="0" x2="1100" y2="720" stroke="#140d09" stroke-width="5"/><line x1="1210" y1="0" x2="1210" y2="720" stroke="#140d09" stroke-width="5"/><line x1="1320" y1="0" x2="1320" y2="720" stroke="#140d09" stroke-width="5"/><line x1="1430" y1="0" x2="1430" y2="720" stroke="#140d09" stroke-width="5"/><line x1="1540" y1="0" x2="1540" y2="720" stroke="#140d09" stroke-width="5"/><line x1="1650" y1="0" x2="1650" y2="720" stroke="#140d09" stroke-width="5"/><line x1="1760" y1="0" x2="1760" y2="720" stroke="#140d09" stroke-width="5"/><line x1="1870" y1="0" x2="1870" y2="720" stroke="#140d09" stroke-width="5"/>
+<rect x="0" y="720" width="1920" height="360" fill="#1c130d"/>
+<g stroke="#120c08" stroke-width="4"><line x1="960" y1="720" x2="-900" y2="1080"/><line x1="960" y1="720" x2="-660" y2="1080"/><line x1="960" y1="720" x2="-420" y2="1080"/><line x1="960" y1="720" x2="-180" y2="1080"/><line x1="960" y1="720" x2="60" y2="1080"/><line x1="960" y1="720" x2="300" y2="1080"/><line x1="960" y1="720" x2="540" y2="1080"/><line x1="960" y1="720" x2="780" y2="1080"/><line x1="960" y1="720" x2="1020" y2="1080"/><line x1="960" y1="720" x2="1260" y2="1080"/><line x1="960" y1="720" x2="1500" y2="1080"/><line x1="960" y1="720" x2="1740" y2="1080"/><line x1="960" y1="720" x2="1980" y2="1080"/><line x1="960" y1="720" x2="2220" y2="1080"/><line x1="960" y1="720" x2="2460" y2="1080"/><line x1="960" y1="720" x2="2700" y2="1080"/></g>
+<rect x="0" y="712" width="1920" height="14" fill="#100a07"/>
+<circle cx="960" cy="330" r="360" fill="#ffb54a" opacity="0.22" filter="url(#blur30)"/>
+<!-- burned board with the rule -->
+<rect x="700" y="160" width="520" height="250" rx="8" fill="#5a3d26"/>
+<rect x="700" y="160" width="520" height="250" rx="8" fill="none" stroke="#2e1d12" stroke-width="10"/>
+<g font-family="DejaVu Serif, serif" fill="#1c0f08" text-anchor="middle" font-weight="bold">
+<text x="960" y="230" font-size="38">IF THE LINE GOES</text>
+<text x="960" y="282" font-size="38">DOWN AFTER DARK</text>
+<text x="960" y="370" font-size="74" fill="#2a0806">CUT IT.</text></g>
+<circle cx="720" cy="180" r="7" fill="#2a2a2a"/><circle cx="1200" cy="180" r="7" fill="#2a2a2a"/>
+<!-- knife hanging -->
+<path d="M1290 220 l14 0 l0 70 l-14 0z" fill="#3a2414"/><path d="M1290 290 l14 0 l-4 140 l-10 -20z" fill="#b8c2cc"/>
+<!-- lantern hanging -->
+<line x1="560" y1="0" x2="560" y2="260" stroke="#111" stroke-width="4"/>
+<rect x="525" y="260" width="70" height="20" fill="#222"/><rect x="532" y="280" width="56" height="80" fill="#ffcf7a"/>
+<rect x="525" y="360" width="70" height="16" fill="#222"/>
+<circle cx="560" cy="320" r="120" fill="#ffb54a" opacity="0.7" filter="url(#blur30)"/>
+<!-- the hole -->
+<ellipse cx="960" cy="900" rx="230" ry="80" fill="#c9d6e6"/>
+<ellipse cx="960" cy="905" rx="200" ry="64" fill="#04070c"/>
+<ellipse cx="960" cy="905" rx="200" ry="64" fill="#1b2a3e" opacity="0.4"/>
+<ellipse cx="930" cy="890" rx="60" ry="10" fill="#ffcf7a" opacity="0.25"/>
+<!-- rod on a little stand -->
+<line x1="1250" y1="820" x2="1000" y2="740" stroke="#1a1a1a" stroke-width="8"/>
+<circle cx="1220" cy="812" r="22" fill="#383838"/>
+<line x1="1000" y1="740" x2="975" y2="905" stroke="#d8dde4" stroke-width="2" opacity="0.8"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

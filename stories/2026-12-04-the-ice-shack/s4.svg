@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#140d09"/>
+<circle cx="700" cy="260" r="300" fill="#ffb54a" opacity="0.25" filter="url(#blur30)"/>
+<rect x="0" y="560" width="1920" height="520" fill="#1a120c"/>
+<ellipse cx="960" cy="900" rx="330" ry="110" fill="#c9d6e6"/>
+<ellipse cx="960" cy="905" rx="290" ry="90" fill="#04070c"/>
+<ellipse cx="960" cy="905" rx="290" ry="90" fill="#16253a" opacity="0.4"/>
+<!-- bent rod -->
+<path d="M1500 560 C1300 520 1100 560 1010 700" stroke="#1c1c1c" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M1500 560 C1300 520 1100 560 1010 700" stroke="#3a3a3a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g transform="translate(1380 600)"><circle r="64" fill="#2e2e2e"/><circle r="50" fill="#444"/><circle r="10" fill="#777"/>
+<line x1="0" y1="0" x2="54" y2="-30" stroke="#888" stroke-width="8" stroke-linecap="round"/></g>
+<line x1="1010" y1="700" x2="960" y2="905" stroke="#e8edf3" stroke-width="3"/>
+<!-- ripples -->
+<ellipse cx="960" cy="905" rx="40" ry="10" fill="none" stroke="#7d93b0" stroke-width="2" opacity="0.6"/>
+<ellipse cx="960" cy="905" rx="90" ry="24" fill="none" stroke="#7d93b0" stroke-width="2" opacity="0.35"/>
+<!-- wall planks and lantern -->
+<g stroke="#0d0806" stroke-width="5"><line x1="40" y1="0" x2="40" y2="560"/><line x1="150" y1="0" x2="150" y2="560"/><line x1="260" y1="0" x2="260" y2="560"/><line x1="370" y1="0" x2="370" y2="560"/><line x1="480" y1="0" x2="480" y2="560"/><line x1="590" y1="0" x2="590" y2="560"/><line x1="700" y1="0" x2="700" y2="560"/><line x1="810" y1="0" x2="810" y2="560"/><line x1="920" y1="0" x2="920" y2="560"/><line x1="1030" y1="0" x2="1030" y2="560"/><line x1="1140" y1="0" x2="1140" y2="560"/><line x1="1250" y1="0" x2="1250" y2="560"/><line x1="1360" y1="0" x2="1360" y2="560"/><line x1="1470" y1="0" x2="1470" y2="560"/><line x1="1580" y1="0" x2="1580" y2="560"/><line x1="1690" y1="0" x2="1690" y2="560"/><line x1="1800" y1="0" x2="1800" y2="560"/><line x1="1910" y1="0" x2="1910" y2="560"/></g>
+<line x1="700" y1="0" x2="700" y2="200" stroke="#111" stroke-width="4"/>
+<rect x="668" y="200" width="64" height="18" fill="#222"/><rect x="674" y="218" width="52" height="72" fill="#ffcf7a"/><rect x="668" y="290" width="64" height="14" fill="#222"/>
+<!-- line spool tension marks -->
+<g stroke="#e8edf3" stroke-width="2" opacity="0.5"><line x1="1040" y1="690" x2="1060" y2="680"/><line x1="1030" y1="720" x2="1052" y2="712"/></g>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
