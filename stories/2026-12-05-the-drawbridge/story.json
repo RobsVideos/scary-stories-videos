@@ -1,0 +1,168 @@
+{
+ "title": "The Drawbridge",
+ "slug": "2026-12-05-the-drawbridge",
+ "hook": "The old bridge tender left me one rule: if you hear footsteps on the bridge while it's raised, don't lower it.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I tend an old drawbridge over the Slate River. Nights. Alone. In a little booth above the road.",
+  "The man who had the job before me left one rule, scratched into the control panel.",
+  "If you hear footsteps on the bridge while it's raised... don't lower it. Not until they stop.",
+  "For a year, I only raised it for barges. The road would split and tilt up into the fog. Empty.",
+  "Then, one night in December, I raised it for a tugboat... and heard footsteps on the steel.",
+  "Slow. Heavy. Walking up the tilted road... toward the gap.",
+  "They reached the edge, where there's nothing but black water... and they didn't stop.",
+  "They kept walking. Across the empty air. Toward my booth.",
+  "My hand shook on the lever. But I didn't touch it.",
+  "The footsteps climbed my stairs... and stopped right outside my door.",
+  "Then nothing. For hours.",
+  "At sunrise, I lowered the bridge and opened the door. Wet bootprints climbed my stairs... and stopped on my mat.",
+  "Then I looked down at my own boots. They were soaked... and my mouth tasted like the river."
+ ],
+ "pauses": {
+  "0": 0.5,
+  "1": 0.5,
+  "2": 0.7,
+  "3": 0.5,
+  "4": 0.5,
+  "5": 2.0,
+  "6": 0.5,
+  "7": 1.1,
+  "8": 0.8,
+  "9": 1.9,
+  "10": 1.2,
+  "11": 1.0
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1000,
+   "bed": "wind"
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 900,
+   "bed": "room"
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 980,
+   "bed": "wind"
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 1040,
+   "bed": "drone"
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 980,
+   "bed": "drone_rise"
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 1000,
+   "bed": "drone"
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "room"
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "wind"
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep"
+  }
+ ],
+ "events": [
+  {
+   "sfx": "footsteps",
+   "at": {
+    "line": 5,
+    "edge": "start",
+    "offset": -0.3
+   },
+   "dur": 5.8,
+   "every": 0.95,
+   "pan": -0.3
+  },
+  {
+   "sfx": "footsteps",
+   "at": {
+    "line": 7,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 4.5,
+   "every": 0.95,
+   "pan": 0.2,
+   "gain": -2
+  },
+  {
+   "sfx": "creak",
+   "at": {
+    "line": 9,
+    "edge": "start",
+    "offset": 0.2
+   },
+   "dur": 2.5,
+   "pan": 0.3
+  },
+  {
+   "sfx": "knock",
+   "at": {
+    "line": 9,
+    "edge": "end",
+    "offset": 0.5
+   },
+   "gain": -4
+  },
+  {
+   "sfx": "heartbeat",
+   "at": {
+    "line": 10,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 3.4,
+   "every": 0.9
+  },
+  {
+   "sfx": "riser",
+   "at": {
+    "line": 12,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 4.0
+  }
+ ],
+ "end_card": [
+  "Wait until",
+  "the footsteps stop.",
+  "Then check your boots."
+ ],
+ "hashtags": [
+  "#scarystories",
+  "#horrorstories",
+  "#creepy",
+  "#scary",
+  "#horrortok",
+  "#fyp"
+ ]
+}

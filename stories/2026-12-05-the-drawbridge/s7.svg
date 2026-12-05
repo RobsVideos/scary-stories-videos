@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#0d0c0e"/>
+<rect x="0" y="0" width="1920" height="1080" fill="#1a1512"/>
+<rect x="0" y="820" width="1920" height="260" fill="#120e0c"/>
+<rect x="760" y="180" width="400" height="660" fill="#09080a"/>
+<rect x="790" y="210" width="340" height="300" fill="#16233a"/>
+<rect x="790" y="210" width="340" height="300" fill="#a9c2e8" opacity="0.12"/>
+<ellipse cx="960" cy="380" rx="120" ry="150" fill="#000" opacity="0.85" filter="url(#blur30)"/><ellipse cx="960" cy="300" rx="55" ry="65" fill="#000" opacity="0.7" filter="url(#blur8)"/>
+<g stroke="#cfe0f5" stroke-width="2" opacity="0.25"><line x1="1005" y1="425" x2="864" y2="335"/><line x1="873" y1="402" x2="875" y2="374"/><line x1="894" y1="409" x2="1007" y2="480"/><line x1="939" y1="350" x2="820" y2="451"/><line x1="947" y1="268" x2="945" y2="289"/><line x1="881" y1="241" x2="1024" y2="218"/><line x1="1089" y1="456" x2="808" y2="370"/><line x1="845" y1="311" x2="884" y2="393"/><line x1="901" y1="330" x2="1097" y2="451"/><line x1="1094" y1="470" x2="904" y2="436"/><line x1="884" y1="353" x2="996" y2="298"/><line x1="949" y1="490" x2="1071" y2="455"/></g>
+<g fill="#9fc7ee" opacity="0.5"><ellipse cx="953" cy="384" rx="3" ry="12"/><ellipse cx="995" cy="429" rx="3" ry="14"/><ellipse cx="867" cy="383" rx="3" ry="9"/><ellipse cx="1024" cy="272" rx="3" ry="9"/><ellipse cx="888" cy="465" rx="3" ry="12"/><ellipse cx="1090" cy="463" rx="3" ry="14"/><ellipse cx="960" cy="461" rx="3" ry="6"/><ellipse cx="941" cy="262" rx="3" ry="13"/><ellipse cx="1010" cy="375" rx="3" ry="9"/><ellipse cx="1035" cy="415" rx="3" ry="8"/><ellipse cx="1032" cy="300" rx="3" ry="11"/><ellipse cx="894" cy="326" rx="3" ry="14"/><ellipse cx="887" cy="423" rx="3" ry="10"/><ellipse cx="1084" cy="396" rx="3" ry="6"/><ellipse cx="897" cy="406" rx="3" ry="8"/><ellipse cx="820" cy="312" rx="3" ry="8"/></g>
+<rect x="790" y="540" width="340" height="270" fill="#0e0c0d"/>
+<circle cx="1110" cy="560" r="12" fill="#a7853f"/>
+<polygon points="790,840 1130,840 1220,1080 700,1080" fill="#9fc7ee" opacity="0.05"/>
+<rect x="770" y="830" width="380" height="14" fill="#9fc7ee" opacity="0.18" filter="url(#blur8)"/>
+<circle cx="330" cy="300" r="160" fill="#ffb54a" opacity="0.25" filter="url(#blur30)"/><rect x="300" y="250" width="60" height="90" fill="#ffb54a" opacity="0.7"/>
+<rect x="1400" y="420" width="360" height="400" fill="#1f1c19"/>
+<circle cx="1580" cy="400" r="12" fill="#ff3b2f"/><circle cx="1580" cy="400" r="30" fill="#ff3b2f" opacity="0.5" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
