@@ -1,0 +1,173 @@
+{
+ "title": "The Party Line",
+ "slug": "2026-12-05-the-party-line",
+ "hook": "My grandmother's house still has a party line, and one rule: if someone's already breathing on the line, hang up and don't say a word.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "My grandmother's house in the hills still has a party line. One phone line, shared by every house on the road.",
+  "The first night I stayed with her, she gave me one rule.",
+  "If you pick up, and someone's already breathing on the line... hang up. And don't say a word.",
+  "For a week, all I ever heard was the dial tone.",
+  "Then, on a snowy night in December, I picked up to call my mom... and someone was there.",
+  "Slow, wet breathing. Close. Like a mouth pressed right against the phone.",
+  "I hung up.",
+  "The next night, it was there again. And this time... it whispered.",
+  "She's in the kitchen. She's wearing the blue sweater.",
+  "I was standing in the kitchen. In my blue sweater.",
+  "I asked Grandma who else shares our line.",
+  "She didn't look up from her knitting. Nobody, sweetheart. Every other house on this road has been empty for forty years.",
+  "Then, from the hallway upstairs... I heard someone hang up the other phone."
+ ],
+ "pauses": {
+  "0": 0.6,
+  "1": 0.5,
+  "2": 0.8,
+  "3": 0.6,
+  "4": 0.6,
+  "5": 3.0,
+  "6": 1.4,
+  "7": 0.8,
+  "8": 1.6,
+  "9": 1.6,
+  "10": 0.7,
+  "11": 1.6
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 760,
+   "bed": "wind"
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 1080,
+   "bed": "room"
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 900,
+   "bed": "wind"
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise"
+  },
+  {
+   "id": "s6",
+   "from_line": 10,
+   "cx": 920,
+   "bed": "room"
+  },
+  {
+   "id": "s7",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep"
+  },
+  {
+   "id": "s7b",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": -1.0
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true
+  }
+ ],
+ "events": [
+  {
+   "sfx": "static",
+   "at": {
+    "line": 5,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 6.0,
+   "gain": -6,
+   "pan": 0.3
+  },
+  {
+   "sfx": "lock",
+   "at": {
+    "line": 6,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "pan": 0.2
+  },
+  {
+   "sfx": "whisper",
+   "at": {
+    "line": 8,
+    "edge": "start",
+    "offset": -0.2
+   },
+   "dur": 3.5
+  },
+  {
+   "sfx": "heartbeat",
+   "at": {
+    "line": 9,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 5.0,
+   "every": 0.9
+  },
+  {
+   "sfx": "clock",
+   "at": {
+    "line": 10,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 9.0,
+   "pan": -0.5
+  },
+  {
+   "sfx": "lock",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": -1.0
+   },
+   "gain": 3,
+   "pan": -0.2
+  },
+  {
+   "sfx": "hit",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": 0.4
+   }
+  }
+ ],
+ "end_card": [
+  "If someone's breathing",
+  "on the line...",
+  "hang up."
+ ],
+ "hashtags": [
+  "#scarystories",
+  "#horrorstories",
+  "#creepy",
+  "#scary",
+  "#horrortok",
+  "#fyp"
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 10.604,
+   "text": "My grandmother's house in the hills still has a party line. One phone line, shared by every house on the road."
+  },
+  {
+   "i": 1,
+   "start": 11.204,
+   "end": 15.023,
+   "text": "The first night I stayed with her, she gave me one rule."
+  },
+  {
+   "i": 2,
+   "start": 15.523,
+   "end": 20.963,
+   "text": "If you pick up, and someone's already breathing on the line... hang up. And don't say a word."
+  },
+  {
+   "i": 3,
+   "start": 21.763,
+   "end": 25.517,
+   "text": "For a week, all I ever heard was the dial tone."
+  },
+  {
+   "i": 4,
+   "start": 26.117,
+   "end": 31.899,
+   "text": "Then, on a snowy night in December, I picked up to call my mom... and someone was there."
+  },
+  {
+   "i": 5,
+   "start": 32.499,
+   "end": 37.405,
+   "text": "Slow, wet breathing. Close. Like a mouth pressed right against the phone."
+  },
+  {
+   "i": 6,
+   "start": 40.405,
+   "end": 41.557,
+   "text": "I hung up."
+  },
+  {
+   "i": 7,
+   "start": 42.957,
+   "end": 47.053,
+   "text": "The next night, it was there again. And this time... it whispered."
+  },
+  {
+   "i": 8,
+   "start": 47.853,
+   "end": 51.395,
+   "text": "She's in the kitchen. She's wearing the blue sweater."
+  },
+  {
+   "i": 9,
+   "start": 52.995,
+   "end": 56.685,
+   "text": "I was standing in the kitchen. In my blue sweater."
+  },
+  {
+   "i": 10,
+   "start": 58.285,
+   "end": 61.507,
+   "text": "I asked Grandma who else shares our line."
+  },
+  {
+   "i": 11,
+   "start": 62.207,
+   "end": 69.375,
+   "text": "She didn't look up from her knitting. Nobody, sweetheart. Every other house on this road has been empty for forty years."
+  },
+  {
+   "i": 12,
+   "start": 70.975,
+   "end": 75.796,
+   "text": "Then, from the hallway upstairs... I heard someone hang up the other phone."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 760,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 10.954
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 1080,
+   "bed": "room",
+   "start": 10.954,
+   "end": 21.513
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 900,
+   "bed": "wind",
+   "start": 21.513,
+   "end": 32.249
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "start": 32.249,
+   "end": 42.707
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 42.707,
+   "end": 58.035
+  },
+  {
+   "id": "s6",
+   "from_line": 10,
+   "cx": 920,
+   "bed": "room",
+   "start": 58.035,
+   "end": 70.725
+  },
+  {
+   "id": "s7",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 70.725,
+   "end": 74.796,
+   "fade_out": false
+  },
+  {
+   "id": "s7b",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": -1.0
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 74.796,
+   "end": 76.19600000000001,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 76.19600000000001,
+   "end": 79.99600000000001
+  }
+ ],
+ "total": 79.99600000000001
+}
