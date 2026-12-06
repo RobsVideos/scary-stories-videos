@@ -1,0 +1,193 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.196,
+   "text": "The cabin I rented for Christmas had one rule, written on a card by the front door."
+  },
+  {
+   "i": 1,
+   "start": 9.796,
+   "end": 12.953,
+   "text": "Never make a snow angel in the yard."
+  },
+  {
+   "i": 2,
+   "start": 14.053,
+   "end": 19.835,
+   "text": "I laughed. The first morning, I flopped down in the fresh snow... and made the biggest one I could."
+  },
+  {
+   "i": 3,
+   "start": 20.635,
+   "end": 25.307,
+   "text": "The next morning, there was a second snow angel. Right beside mine."
+  },
+  {
+   "i": 4,
+   "start": 26.107,
+   "end": 30.907,
+   "text": "Perfect wings. Perfect edges. And not one footprint going to it."
+  },
+  {
+   "i": 5,
+   "start": 31.907,
+   "end": 36.152,
+   "text": "The morning after that, there was another one... halfway to the cabin."
+  },
+  {
+   "i": 6,
+   "start": 36.852,
+   "end": 40.073,
+   "text": "Then another. At the bottom of the porch steps."
+  },
+  {
+   "i": 7,
+   "start": 41.073,
+   "end": 45.489,
+   "text": "I started sleeping with every light on, and the curtains shut tight."
+  },
+  {
+   "i": 8,
+   "start": 46.289,
+   "end": 53.372,
+   "text": "Around three in the morning, I heard it. Soft. Slow. Something sweeping back and forth in the snow... right under my window."
+  },
+  {
+   "i": 9,
+   "start": 55.772,
+   "end": 60.444,
+   "text": "I didn't look. I pulled the blanket over my head... and waited for the sun."
+  },
+  {
+   "i": 10,
+   "start": 61.844,
+   "end": 65.663,
+   "text": "In the morning, there was no new snow angel outside."
+  },
+  {
+   "i": 11,
+   "start": 66.863,
+   "end": 70.852,
+   "text": "But the sheets beside me were soaking wet, and ice cold..."
+  },
+  {
+   "i": 12,
+   "start": 71.752,
+   "end": 74.355,
+   "text": "pressed into the shape of wings."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 9.546
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 1000,
+   "bed": "room",
+   "start": 9.546,
+   "end": 13.803
+  },
+  {
+   "id": "s3",
+   "from_line": 2,
+   "cx": 1060,
+   "bed": "wind",
+   "start": 13.803,
+   "end": 20.385
+  },
+  {
+   "id": "s4",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "drone",
+   "start": 20.385,
+   "end": 31.657
+  },
+  {
+   "id": "s5",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "wind",
+   "start": 31.657,
+   "end": 36.602,
+   "fade_out": false
+  },
+  {
+   "id": "s5b",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "cut": true,
+   "start": 36.602,
+   "end": 40.823,
+   "fade_in": false
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 900,
+   "bed": "room",
+   "start": 40.823,
+   "end": 48.689,
+   "fade_out": false
+  },
+  {
+   "id": "s6b",
+   "at": {
+    "line": 8,
+    "edge": "start",
+    "offset": 2.4
+   },
+   "cx": 900,
+   "bed": "drone_rise",
+   "cut": true,
+   "start": 48.689,
+   "end": 55.522,
+   "fade_in": false
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 1000,
+   "bed": "drone",
+   "start": 55.522,
+   "end": 61.594
+  },
+  {
+   "id": "s8",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "wind",
+   "start": 61.594,
+   "end": 66.613
+  },
+  {
+   "id": "s9",
+   "from_line": 11,
+   "cx": 860,
+   "bed": "drone_deep",
+   "start": 66.613,
+   "end": 74.75500000000001
+  },
+  {
+   "id": "_end",
+   "start": 74.75500000000001,
+   "end": 78.555
+  }
+ ],
+ "total": 78.555
+}

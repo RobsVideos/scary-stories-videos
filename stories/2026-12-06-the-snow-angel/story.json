@@ -1,0 +1,46 @@
+{
+ "title": "The Snow Angel",
+ "slug": "2026-12-06-the-snow-angel",
+ "hook": "The cabin had one rule, on a card by the door: never make a snow angel in the yard.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "The cabin I rented for Christmas had one rule, written on a card by the front door.",
+  "Never make a snow angel in the yard.",
+  "I laughed. The first morning, I flopped down in the fresh snow... and made the biggest one I could.",
+  "The next morning, there was a second snow angel. Right beside mine.",
+  "Perfect wings. Perfect edges. And not one footprint going to it.",
+  "The morning after that, there was another one... halfway to the cabin.",
+  "Then another. At the bottom of the porch steps.",
+  "I started sleeping with every light on, and the curtains shut tight.",
+  "Around three in the morning, I heard it. Soft. Slow. Something sweeping back and forth in the snow... right under my window.",
+  "I didn't look. I pulled the blanket over my head... and waited for the sun.",
+  "In the morning, there was no new snow angel outside.",
+  "But the sheets beside me were soaking wet, and ice cold...",
+  "pressed into the shape of wings."
+ ],
+ "pauses": {"0": 0.6, "1": 1.1, "2": 0.8, "3": 0.8, "4": 1.0, "5": 0.7, "6": 1.0, "7": 0.8, "8": 2.4, "9": 1.4, "10": 1.2, "11": 0.9},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 1, "cx": 1000, "bed": "room"},
+  {"id": "s3", "from_line": 2, "cx": 1060, "bed": "wind"},
+  {"id": "s4", "from_line": 3, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 5, "cx": 960, "bed": "wind"},
+  {"id": "s5b", "from_line": 6, "cx": 960, "bed": "drone", "cut": true},
+  {"id": "s6", "from_line": 7, "cx": 900, "bed": "room"},
+  {"id": "s6b", "at": {"line": 8, "edge": "start", "offset": 2.4}, "cx": 900, "bed": "drone_rise", "cut": true},
+  {"id": "s7", "from_line": 9, "cx": 1000, "bed": "drone"},
+  {"id": "s8", "from_line": 10, "cx": 960, "bed": "wind"},
+  {"id": "s9", "from_line": 11, "cx": 860, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "hit", "at": {"line": 3, "edge": "start", "offset": 2.0}, "gain": -3},
+  {"sfx": "riser", "at": {"line": 6, "edge": "start", "offset": -0.3}, "dur": 2.0},
+  {"sfx": "clock", "at": {"line": 7, "edge": "start", "offset": 0.2}, "dur": 6.0, "pan": 0.5, "gain": -4},
+  {"sfx": "whisper", "at": {"line": 8, "edge": "start", "offset": 3.0}, "dur": 5.5, "pan": -0.4, "gain": -2},
+  {"sfx": "heartbeat", "at": {"line": 9, "edge": "start", "offset": 0.0}, "dur": 5.0, "every": 0.9},
+  {"sfx": "boom", "at": {"line": 12, "edge": "end", "offset": 0.1}}
+ ],
+ "end_card": ["Never make a snow angel", "where something", "can make one back."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#winter", "#fyp"]
+}

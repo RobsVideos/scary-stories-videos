@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#1a120e"/>
+<rect x="0" y="0" width="1920" height="58" fill="#2a1b13"/><line x1="0" y1="58" x2="1920" y2="58" stroke="#0b0705" stroke-width="6"/><rect x="0" y="64" width="1920" height="58" fill="#24170f"/><line x1="0" y1="122" x2="1920" y2="122" stroke="#0b0705" stroke-width="6"/><rect x="0" y="128" width="1920" height="58" fill="#2e1d14"/><line x1="0" y1="186" x2="1920" y2="186" stroke="#0b0705" stroke-width="6"/><rect x="0" y="192" width="1920" height="58" fill="#22150e"/><line x1="0" y1="250" x2="1920" y2="250" stroke="#0b0705" stroke-width="6"/><rect x="0" y="256" width="1920" height="58" fill="#2a1b13"/><line x1="0" y1="314" x2="1920" y2="314" stroke="#0b0705" stroke-width="6"/><rect x="0" y="320" width="1920" height="58" fill="#24170f"/><line x1="0" y1="378" x2="1920" y2="378" stroke="#0b0705" stroke-width="6"/><rect x="0" y="384" width="1920" height="58" fill="#2e1d14"/><line x1="0" y1="442" x2="1920" y2="442" stroke="#0b0705" stroke-width="6"/><rect x="0" y="448" width="1920" height="58" fill="#22150e"/><line x1="0" y1="506" x2="1920" y2="506" stroke="#0b0705" stroke-width="6"/><rect x="0" y="512" width="1920" height="58" fill="#2a1b13"/><line x1="0" y1="570" x2="1920" y2="570" stroke="#0b0705" stroke-width="6"/><rect x="0" y="576" width="1920" height="58" fill="#24170f"/><line x1="0" y1="634" x2="1920" y2="634" stroke="#0b0705" stroke-width="6"/><rect x="0" y="640" width="1920" height="58" fill="#2e1d14"/><line x1="0" y1="698" x2="1920" y2="698" stroke="#0b0705" stroke-width="6"/><rect x="0" y="704" width="1920" height="58" fill="#22150e"/><line x1="0" y1="762" x2="1920" y2="762" stroke="#0b0705" stroke-width="6"/><rect x="0" y="768" width="1920" height="58" fill="#2a1b13"/><line x1="0" y1="826" x2="1920" y2="826" stroke="#0b0705" stroke-width="6"/><rect x="0" y="832" width="1920" height="58" fill="#24170f"/><line x1="0" y1="890" x2="1920" y2="890" stroke="#0b0705" stroke-width="6"/><rect x="0" y="896" width="1920" height="58" fill="#2e1d14"/><line x1="0" y1="954" x2="1920" y2="954" stroke="#0b0705" stroke-width="6"/><rect x="0" y="960" width="1920" height="58" fill="#22150e"/><line x1="0" y1="1018" x2="1920" y2="1018" stroke="#0b0705" stroke-width="6"/><rect x="0" y="1024" width="1920" height="58" fill="#2a1b13"/><line x1="0" y1="1082" x2="1920" y2="1082" stroke="#0b0705" stroke-width="6"/>
+<rect x="380" y="0" width="120" height="1080" fill="#120c09"/>
+<rect x="395" y="0" width="90" height="1080" fill="#1f150f"/>
+<circle cx="1080" cy="330" r="420" fill="#ffb54a" opacity="0.18" filter="url(#blur60)"/>
+<g transform="rotate(-3 1000 520)">
+<rect x="700" y="300" width="620" height="430" fill="#000" opacity="0.45" filter="url(#blur30)" transform="translate(20 30)"/>
+<rect x="700" y="300" width="620" height="430" fill="#e6dcc3"/>
+<rect x="720" y="320" width="580" height="390" fill="none" stroke="#b8a986" stroke-width="3"/>
+<circle cx="1010" cy="330" r="13" fill="#8c1c1c"/>
+<text x="1010" y="430" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="44" fill="#2a2118" font-style="italic">House Rule</text>
+<line x1="880" y1="460" x2="1140" y2="460" stroke="#8c1c1c" stroke-width="3"/>
+<text x="1010" y="550" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="50" fill="#1e1712">NO SNOW ANGELS</text>
+<text x="1010" y="625" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="50" fill="#1e1712">IN THE YARD.</text>
+</g>
+<g transform="translate(1440 520)">
+<rect x="-14" y="-200" width="28" height="140" fill="#a7853f"/>
+<path d="M-70 -60 L70 -60 L50 120 L-50 120Z" fill="#0d0907"/>
+</g>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
