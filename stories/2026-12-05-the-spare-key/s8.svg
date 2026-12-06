@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="d8" x1="0" x2="1"><stop offset="0" stop-color="#140b09"/><stop offset="1" stop-color="#32201a"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#0a0607"/>
+<rect x="1120" y="0" width="70" height="1080" fill="#000"/>
+<rect x="1120" y="0" width="70" height="1080" fill="#3a1416" opacity="0.25"/>
+<!-- door (opened toward us, angled) -->
+<polygon points="380,0 1120,0 1120,1080 380,1080" fill="url(#d8)"/>
+<polygon points="1100,0 1124,0 1124,1080 1100,1080" fill="#3a2418"/>
+<rect x="1190" y="0" width="730" height="1080" fill="#120b0b"/>
+<rect x="1190" y="0" width="22" height="1080" fill="#2a1a14"/>
+<!-- chain taut across the gap -->
+<rect x="980" y="380" width="80" height="36" rx="8" fill="#b8a070"/>
+<rect x="1240" y="380" width="90" height="36" rx="8" fill="#b8a070"/>
+<ellipse cx="1063.1" cy="398.0" rx="22" ry="11" transform="rotate(0.0 1063.1 398.0)" fill="none" stroke="#c9b07a" stroke-width="6.0"/><ellipse cx="1089.4" cy="398.0" rx="22" ry="5" transform="rotate(0.0 1089.4 398.0)" fill="none" stroke="#c9b07a" stroke-width="6.0"/><ellipse cx="1115.6" cy="398.0" rx="22" ry="11" transform="rotate(0.0 1115.6 398.0)" fill="none" stroke="#c9b07a" stroke-width="6.0"/><ellipse cx="1141.9" cy="398.0" rx="22" ry="5" transform="rotate(0.0 1141.9 398.0)" fill="none" stroke="#c9b07a" stroke-width="6.0"/><ellipse cx="1168.1" cy="398.0" rx="22" ry="11" transform="rotate(0.0 1168.1 398.0)" fill="none" stroke="#c9b07a" stroke-width="6.0"/><ellipse cx="1194.4" cy="398.0" rx="22" ry="5" transform="rotate(0.0 1194.4 398.0)" fill="none" stroke="#c9b07a" stroke-width="6.0"/><ellipse cx="1220.6" cy="398.0" rx="22" ry="11" transform="rotate(0.0 1220.6 398.0)" fill="none" stroke="#c9b07a" stroke-width="6.0"/><ellipse cx="1246.9" cy="398.0" rx="22" ry="5" transform="rotate(0.0 1246.9 398.0)" fill="none" stroke="#c9b07a" stroke-width="6.0"/>
+<circle cx="1266" cy="398" r="15" fill="#d6be88"/>
+<!-- fingers curling around the door edge -->
+<g fill="#cfc7bd">
+<path d="M1130 520 C1150 516 1186 520 1200 528 C1210 534 1200 546 1186 544 L1130 542 Z"/>
+<path d="M1130 556 C1150 552 1194 556 1208 564 C1218 570 1208 582 1192 580 L1130 578 Z"/>
+<path d="M1130 592 C1150 588 1188 592 1202 600 C1212 606 1202 618 1188 616 L1130 614 Z"/>
+<path d="M1130 628 C1150 626 1176 628 1188 634 C1196 640 1188 650 1176 648 L1130 646 Z"/>
+</g>
+<g fill="#6e5a5a" opacity="0.6"><rect x="1196" y="528" width="8" height="8" rx="3"/><rect x="1196" y="564" width="8" height="8" rx="3"/><rect x="1196" y="600" width="8" height="8" rx="3"/></g>
+<g fill="#ff3b2f"><circle cx="1144.0" cy="300" r="5"/><circle cx="1166.0" cy="300" r="5"/></g><g fill="#ff3b2f" opacity="0.6" filter="url(#blur8)"><circle cx="1144.0" cy="300" r="12.5"/><circle cx="1166.0" cy="300" r="12.5"/></g>
+<rect x="380" y="0" width="740" height="1080" fill="#000" opacity="0.25"/>
+<circle cx="1150" cy="560" r="170" fill="#cfc7bd" opacity="0.06" filter="url(#blur60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

@@ -1,0 +1,173 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.068,
+   "text": "When I moved into my first apartment, the old woman across the hall gave me one rule."
+  },
+  {
+   "i": 1,
+   "start": 9.668,
+   "end": 14.703,
+   "text": "Never hide a spare key outside your door. Not under the mat. Not anywhere."
+  },
+  {
+   "i": 2,
+   "start": 15.503,
+   "end": 22.756,
+   "text": "I laughed. Then I locked myself out twice in one week... so I taped a key behind the fire extinguisher in the hall."
+  },
+  {
+   "i": 3,
+   "start": 23.456,
+   "end": 28.832,
+   "text": "The next morning, my shoes were lined up by the door. Neatly. Toes pointing in."
+  },
+  {
+   "i": 4,
+   "start": 29.732,
+   "end": 34.319,
+   "text": "The morning after that, there was a warm cup of tea on my kitchen table."
+  },
+  {
+   "i": 5,
+   "start": 35.319,
+   "end": 39.543,
+   "text": "I tore the key down, and I had the lock changed that same day."
+  },
+  {
+   "i": 6,
+   "start": 40.343,
+   "end": 44.716,
+   "text": "That night, at three a.m., I woke up to a sound in the hall."
+  },
+  {
+   "i": 7,
+   "start": 45.416,
+   "end": 49.704,
+   "text": "A key... sliding into my brand new lock. Slowly. Carefully."
+  },
+  {
+   "i": 8,
+   "start": 50.504,
+   "end": 51.549,
+   "text": "It turned."
+  },
+  {
+   "i": 9,
+   "start": 54.149,
+   "end": 58.288,
+   "text": "The door swung open two inches... and caught on the chain."
+  },
+  {
+   "i": 10,
+   "start": 59.288,
+   "end": 63.448,
+   "text": "Through the gap, something whispered... It's okay. I live here."
+  },
+  {
+   "i": 11,
+   "start": 65.248,
+   "end": 69.941,
+   "text": "I lay frozen until sunrise, so grateful for that little chain."
+  },
+  {
+   "i": 12,
+   "start": 71.141,
+   "end": 74.235,
+   "text": "Then I remembered... I never put it on."
+  },
+  {
+   "i": 13,
+   "start": 75.635,
+   "end": 78.387,
+   "text": "And it only hooks from the inside."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1280,
+   "bed": "room",
+   "start": 3.5,
+   "end": 15.253
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 980,
+   "bed": "room",
+   "start": 15.253,
+   "end": 23.206
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "drone",
+   "start": 23.206,
+   "end": 29.482
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 1100,
+   "bed": "drone",
+   "start": 29.482,
+   "end": 35.069
+  },
+  {
+   "id": "s5",
+   "from_line": 5,
+   "cx": 1100,
+   "bed": "room",
+   "start": 35.069,
+   "end": 40.093
+  },
+  {
+   "id": "s6",
+   "from_line": 6,
+   "cx": 440,
+   "bed": "room",
+   "start": 40.093,
+   "end": 45.166
+  },
+  {
+   "id": "s7",
+   "from_line": 7,
+   "cx": 1050,
+   "bed": "drone_rise",
+   "start": 45.166,
+   "end": 53.899
+  },
+  {
+   "id": "s8",
+   "from_line": 9,
+   "cx": 1150,
+   "bed": "drone",
+   "start": 53.899,
+   "end": 70.891
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 1200,
+   "bed": "drone_deep",
+   "start": 70.891,
+   "end": 78.787
+  },
+  {
+   "id": "_end",
+   "start": 78.787,
+   "end": 82.587
+  }
+ ],
+ "total": 82.587
+}

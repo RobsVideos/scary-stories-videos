@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="wl1" x1="0" x2="1"><stop offset="0" stop-color="#2b1d20"/><stop offset="1" stop-color="#181013"/></linearGradient>
+<linearGradient id="wr1" x1="1" x2="0"><stop offset="0" stop-color="#2b1d20"/><stop offset="1" stop-color="#181013"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#0d090c"/>
+<polygon points="0,0 660,330 660,700 0,1080" fill="url(#wl1)"/>
+<polygon points="1920,0 1260,330 1260,700 1920,1080" fill="url(#wr1)"/>
+<polygon points="0,0 1920,0 1260,330 660,330" fill="#0a0709"/>
+<polygon points="0,1080 660,700 1260,700 1920,1080" fill="#2a1b1a"/>
+<polygon points="300,1080 780,700 1140,700 1620,1080" fill="#5a1b1e" opacity="0.55"/>
+<rect x="660" y="330" width="600" height="370" fill="#140d10"/>
+<rect x="880" y="430" width="160" height="270" fill="#1e1415"/><rect x="899.2" y="451.6" width="121.6" height="97.2" fill="none" stroke="#140c0d" stroke-width="4"/><rect x="899.2" y="570.4" width="121.6" height="108.0" fill="none" stroke="#140c0d" stroke-width="4"/><circle cx="1017.6" cy="565.0" r="7" fill="#7a5c25"/><circle cx="960.0" cy="511.0" r="3" fill="#7a5c25"/>
+<rect x="955" y="335" width="10" height="20" fill="#2a1e1e"/><ellipse cx="960" cy="362" rx="34" ry="10" fill="#ffe0a8"/>
+<circle cx="960" cy="380" r="90" fill="#ffcf8a" opacity="0.35" filter="url(#blur30)"/>
+<polygon points="53,231 145,257 145,996 53,1050" fill="#160f12"/><circle cx="135" cy="564" r="6.0" fill="#7a5c25"/><polygon points="251,287 343,314 343,882 251,936" fill="#160f12"/><circle cx="333" cy="557" r="4.5" fill="#7a5c25"/><polygon points="409,333 502,359 502,791 409,844" fill="#160f12"/><circle cx="492" cy="551" r="3.0" fill="#7a5c25"/>
+<!-- right wall: neighbor's open door, warm light -->
+<polygon points="1440,240 1640,150 1640,1000 1440,880" fill="#ffb555"/>
+<polygon points="1440,240 1640,150 1640,1000 1440,880" fill="#ffb555" filter="url(#blur30)" opacity="0.7"/>
+<polygon points="1440,240 1490,226 1490,895 1440,880" fill="#3a2414"/>
+<polygon points="1640,150 1700,118 1700,1040 1640,1000" fill="#0c0708"/>
+<polygon points="1440,880 1640,1000 1100,1080 900,1080" fill="#ffb555" opacity="0.18"/>
+<g fill="#06040a"><path d="M1490 960 C1480 840 1490 730 1520 660 C1540 610 1600 600 1620 640 C1640 710 1645 840 1640 960 Z"/><path d="M1500 660 C1470 700 1490 760 1550 750 C1610 740 1650 690 1630 640 Z"/><ellipse cx="1542" cy="595" rx="38" ry="44"/><circle cx="1566" cy="555" r="20"/><path d="M1520 580 l-14 18 l12 4 z"/><path d="M1600 680 C1650 660 1670 630 1678 600" stroke="#06040a" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+<rect x="1480" y="520" width="12" height="40" fill="#0a0608"/>
+<!-- my door on the left, near -->
+<polygon points="120,150 330,240 330,880 120,1000" fill="#24171a"/>
+<polygon points="140,190 310,262 310,520 140,470" fill="none" stroke="#150d0f" stroke-width="6"/>
+<circle cx="300" cy="580" r="10" fill="#a7853f"/>
+<rect x="150" y="990" width="170" height="40" fill="#3a2a1c" transform="skewX(-12)"/>
+<ellipse cx="960" cy="900" rx="1250" ry="110" fill="#c8a080" opacity="0.06" filter="url(#blur60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

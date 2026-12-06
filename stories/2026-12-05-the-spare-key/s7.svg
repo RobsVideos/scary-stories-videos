@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="d7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#160d0b"/><stop offset="1" stop-color="#2c1a14"/></linearGradient>
+<linearGradient id="brass7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8c97e"/><stop offset="0.5" stop-color="#a8853c"/><stop offset="1" stop-color="#5a3e16"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#d7)"/>
+<g stroke="#0f0806" stroke-width="3" opacity="0.5"><path d="M60 0 C80 300 40 700 70 1080" fill="none"/><path d="M220 0 C240 300 200 700 230 1080" fill="none"/><path d="M380 0 C400 300 360 700 390 1080" fill="none"/><path d="M540 0 C560 300 520 700 550 1080" fill="none"/><path d="M700 0 C720 300 680 700 710 1080" fill="none"/><path d="M860 0 C880 300 840 700 870 1080" fill="none"/><path d="M1020 0 C1040 300 1000 700 1030 1080" fill="none"/><path d="M1180 0 C1200 300 1160 700 1190 1080" fill="none"/><path d="M1340 0 C1360 300 1320 700 1350 1080" fill="none"/><path d="M1500 0 C1520 300 1480 700 1510 1080" fill="none"/><path d="M1660 0 C1680 300 1640 700 1670 1080" fill="none"/><path d="M1820 0 C1840 300 1800 700 1830 1080" fill="none"/></g>
+<rect x="1360" y="0" width="560" height="1080" fill="#070404"/>
+<rect x="1340" y="0" width="24" height="1080" fill="#2a1a12"/>
+<rect x="840" y="350" width="240" height="240" rx="26" fill="url(#brass7)"/>
+<circle cx="960" cy="470" r="82" fill="#9a7a30"/>
+<rect x="940" y="390" width="40" height="160" rx="16" fill="url(#brass7)" transform="rotate(-50 960 470)"/>
+<rect x="940" y="390" width="40" height="160" rx="16" fill="#ffe8b0" opacity="0.18" transform="rotate(-25 960 470)"/>
+<path d="M902 310 A170 170 0 0 1 1018 310" stroke="#ffd88a" stroke-width="5" fill="none" opacity="0.6"/><path d="M1018 630 A170 170 0 0 1 902 630" stroke="#ffd88a" stroke-width="5" fill="none" opacity="0.6"/>
+<!-- bolt sliding back -->
+<rect x="1080" y="450" width="260" height="40" fill="#1a110c"/><rect x="1080" y="452" width="150" height="36" rx="4" fill="#c9a85a"/>
+<!-- thin line of hall light around the door edge -->
+<rect x="1362" y="0" width="8" height="1080" fill="#ffcf8a" opacity="0.6"/><rect x="1362" y="0" width="8" height="1080" fill="#ffcf8a" filter="url(#blur8)"/>
+<circle cx="960" cy="470" r="260" fill="#ffd88a" opacity="0.15" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="#3a0808" opacity="0.18"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
