@@ -1,0 +1,159 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.617,
+   "text": "The sign at the trailhead had one rule, painted under the map."
+  },
+  {
+   "i": 1,
+   "start": 8.217,
+   "end": 14.575,
+   "text": "Follow the white marks on the trees. If you ever see a red one... stop. Sit down. Wait for daylight."
+  },
+  {
+   "i": 2,
+   "start": 15.475,
+   "end": 20.851,
+   "text": "I started up Cold Ridge alone, just after four. Plenty of time, I thought."
+  },
+  {
+   "i": 3,
+   "start": 21.451,
+   "end": 29.728,
+   "text": "By six, the fog rolled in. I could barely see ten feet. But every hundred steps, there it was. A white stripe of paint, on a tree."
+  },
+  {
+   "i": 4,
+   "start": 30.528,
+   "end": 32.981,
+   "text": "Then the next stripe was red."
+  },
+  {
+   "i": 5,
+   "start": 34.581,
+   "end": 39.488,
+   "text": "So I did what the sign said. I sat down against that tree... and I waited."
+  },
+  {
+   "i": 6,
+   "start": 40.488,
+   "end": 48.851,
+   "text": "Around midnight, flashlights started moving through the fog. Voices, calling my name. Come on out. We can see you. The trail's right here."
+  },
+  {
+   "i": 7,
+   "start": 49.751,
+   "end": 52.887,
+   "text": "I didn't answer. I didn't move. Not once."
+  },
+  {
+   "i": 8,
+   "start": 55.087,
+   "end": 59.801,
+   "text": "At sunrise, a ranger found me. Cold. Shaking. But alive."
+  },
+  {
+   "i": 9,
+   "start": 60.501,
+   "end": 64.085,
+   "text": "I told him about the red mark. About the sign."
+  },
+  {
+   "i": 10,
+   "start": 64.885,
+   "end": 67.68,
+   "text": "He looked at me for a long time."
+  },
+  {
+   "i": 11,
+   "start": 69.28,
+   "end": 74.336,
+   "text": "Son... there's no sign at that trailhead. And we were the ones calling you all night."
+  },
+  {
+   "i": 12,
+   "start": 75.736,
+   "end": 80.088,
+   "text": "Then he looked at the tree behind me... and the red paint was still wet."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 15.225
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 15.225,
+   "end": 21.201
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 980,
+   "bed": "wind",
+   "start": 21.201,
+   "end": 30.278
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 30.278,
+   "end": 34.331
+  },
+  {
+   "id": "s5",
+   "from_line": 5,
+   "cx": 940,
+   "bed": "drone",
+   "start": 34.331,
+   "end": 40.238
+  },
+  {
+   "id": "s6",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 40.238,
+   "end": 54.837
+  },
+  {
+   "id": "s7",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "wind",
+   "start": 54.837,
+   "end": 75.486
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 75.486,
+   "end": 80.488
+  },
+  {
+   "id": "_end",
+   "start": 80.488,
+   "end": 84.288
+  }
+ ],
+ "total": 84.288
+}
