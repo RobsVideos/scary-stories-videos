@@ -1,0 +1,167 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.535,
+   "text": "When I moved in, the super gave me one rule about the apartment upstairs."
+  },
+  {
+   "i": 1,
+   "start": 9.135,
+   "end": 15.471,
+   "text": "It's empty. It's been empty for years. If you ever hear someone walking up there... don't knock on the ceiling."
+  },
+  {
+   "i": 2,
+   "start": 16.371,
+   "end": 22.429,
+   "text": "Two weeks later, at two in the morning, I heard footsteps. Slow. Heavy. Right over my bed."
+  },
+  {
+   "i": 3,
+   "start": 23.129,
+   "end": 29.188,
+   "text": "I was tired, and I was angry. So I grabbed a broom... and banged on the ceiling. Three times."
+  },
+  {
+   "i": 4,
+   "start": 31.588,
+   "end": 33.273,
+   "text": "The footsteps stopped."
+  },
+  {
+   "i": 5,
+   "start": 34.673,
+   "end": 38.3,
+   "text": "Then, right above my face... something knocked back."
+  },
+  {
+   "i": 6,
+   "start": 41.1,
+   "end": 47.671,
+   "text": "After that, it walked every night. And it followed me. Kitchen. Hallway. Bedroom. Always right above me."
+  },
+  {
+   "i": 7,
+   "start": 48.371,
+   "end": 53.64,
+   "text": "I stopped sleeping. I sat on the couch with every light on... listening to it wait."
+  },
+  {
+   "i": 8,
+   "start": 54.64,
+   "end": 57.797,
+   "text": "On Friday, I made the super unlock it."
+  },
+  {
+   "i": 9,
+   "start": 58.797,
+   "end": 63.043,
+   "text": "No furniture. Just years of dust. And not one footprint."
+  },
+  {
+   "i": 10,
+   "start": 64.043,
+   "end": 71.36,
+   "text": "But right above my bed, there was a clean shape in the dust. A person, lying flat... with one ear pressed to the floor."
+  },
+  {
+   "i": 11,
+   "start": 72.56,
+   "end": 76.699,
+   "text": "Beside it, the heating vent was open. The grate was gone."
+  },
+  {
+   "i": 12,
+   "start": 78.099,
+   "end": 83.965,
+   "text": "That vent comes out in my bedroom ceiling... and last night, I didn't hear footsteps at all."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 16.121
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 900,
+   "bed": "room",
+   "start": 16.121,
+   "end": 22.879
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "room",
+   "start": 22.879,
+   "end": 31.338
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 31.338,
+   "end": 40.85
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "room",
+   "start": 40.85,
+   "end": 54.39
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 1220,
+   "bed": "drone",
+   "start": 54.39,
+   "end": 58.547
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 1000,
+   "bed": "drone_rise",
+   "start": 58.547,
+   "end": 72.31
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 72.31,
+   "end": 77.849
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 1000,
+   "bed": "drone_deep",
+   "start": 77.849,
+   "end": 84.36500000000001
+  },
+  {
+   "id": "_end",
+   "start": 84.36500000000001,
+   "end": 88.165
+  }
+ ],
+ "total": 88.165
+}

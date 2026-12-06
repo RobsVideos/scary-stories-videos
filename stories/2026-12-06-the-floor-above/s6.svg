@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><filter id="bb30" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="30"/></filter><filter id="bb60" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="60"/></filter><filter id="bb8" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="8"/></filter>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#14131c"/>
+<polygon points="0,0 1920,0 1200,300 720,300" fill="#0f0e16"/>
+<polygon points="0,1080 1920,1080 1200,760 720,760" fill="#1a1416"/>
+<polygon points="0,0 720,300 720,760 0,1080" fill="#1a1924"/>
+<polygon points="1920,0 1200,300 1200,760 1920,1080" fill="#17161f"/>
+<rect x="720" y="300" width="480" height="460" fill="#08080c"/>
+<polygon points="1340,240 1560,170 1560,960 1340,880" fill="#3a2418"/>
+<polygon points="1350,255 1550,190 1550,945 1350,868" fill="none" stroke="#1a100a" stroke-width="6"/>
+<text x="1450" y="330" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="44" font-weight="700" fill="#c9b48a" transform="skewY(-12) translate(0,300)">5B</text>
+<circle cx="1385" cy="580" r="10" fill="#c9b48a"/>
+<g fill="#050407"><ellipse cx="1180" cy="503" rx="37" ry="45"/><path d="M1118 553 C1108 633 1121 708 1130 745 L1135 980 L1173 980 L1180 770 L1187 980 L1225 980 L1230 745 C1239 708 1252 633 1242 553 C1217 534 1143 534 1118 553 Z"/><path d="M1126 571 L1103 745" stroke="#050407" stroke-width="27" stroke-linecap="round"/><path d="M1234 571 L1257 745" stroke="#050407" stroke-width="27" stroke-linecap="round"/></g>
+<path d="M1230 690 L1370 600" stroke="#050407" stroke-width="22" stroke-linecap="round"/>
+<polygon points="1300,640 1560,500 1560,760" fill="#ffe7a8" opacity="0.12"/>
+<circle cx="1390" cy="590" r="70" fill="#ffd27a" opacity="0.6" filter="url(#bb30)"/>
+<circle cx="980" cy="270" r="10" fill="#c8c890" opacity="0.6"/><circle cx="960" cy="280" r="60" fill="#c8c890" opacity="0.25" filter="url(#bb30)"/>
+<ellipse cx="960" cy="900" rx="1250" ry="100" fill="#606478" opacity="0.1" filter="url(#bb60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
