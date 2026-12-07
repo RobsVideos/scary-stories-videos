@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#08070d"/>
+<circle cx="960" cy="540" r="420" fill="#2a3354" opacity="0.5" filter="url(#blur30)"/>
+<g>
+<path d="M-40 760 C200 700 520 640 760 600 L900 590 C930 590 940 620 920 640 L790 700 C700 740 400 860 -40 940 Z" fill="#b07a5a"/>
+<path d="M-40 760 C200 700 520 640 760 600" stroke="#8a5b42" stroke-width="5" fill="none"/>
+</g>
+<g>
+<path d="M1960 380 C1700 420 1360 470 1120 520 L940 560 C900 570 890 600 910 620 L1050 640 C1200 650 1500 600 1960 560 Z" fill="#c6d0e6"/>
+<path d="M1960 380 C1700 420 1360 470 1120 520" stroke="#8f9ab5" stroke-width="5" fill="none"/>
+<g fill="#c6d0e6" stroke="#8f9ab5" stroke-width="4">
+<rect x="840" y="560" width="160" height="40" rx="20" transform="rotate(10 920 580)"/>
+<rect x="830" y="600" width="170" height="40" rx="20" transform="rotate(14 915 620)"/>
+<rect x="840" y="640" width="150" height="38" rx="19" transform="rotate(18 915 660)"/>
+</g>
+</g>
+<g fill="#b07a5a" stroke="#8a5b42" stroke-width="4">
+<rect x="860" y="600" width="190" height="44" rx="22" transform="rotate(-24 955 622)"/>
+<rect x="880" y="645" width="200" height="44" rx="22" transform="rotate(-20 980 667)"/>
+<rect x="890" y="690" width="180" height="42" rx="21" transform="rotate(-16 980 711)"/>
+<rect x="790" y="530" width="150" height="40" rx="20" transform="rotate(-50 865 550)"/>
+</g>
+<g fill="#cfe2ff" opacity="0.5"><circle cx="1373" cy="619" r="3"/><circle cx="1356" cy="632" r="2"/><circle cx="908" cy="571" r="3"/><circle cx="1116" cy="517" r="4"/><circle cx="1083" cy="453" r="4"/><circle cx="998" cy="488" r="3"/><circle cx="907" cy="476" r="4"/><circle cx="1132" cy="426" r="2"/><circle cx="943" cy="601" r="3"/><circle cx="1115" cy="425" r="4"/><circle cx="1221" cy="607" r="3"/><circle cx="1083" cy="617" r="2"/><circle cx="1005" cy="620" r="2"/><circle cx="1201" cy="514" r="4"/><circle cx="988" cy="578" r="2"/><circle cx="1397" cy="608" r="3"/><circle cx="1189" cy="614" r="3"/><circle cx="1395" cy="566" r="3"/><circle cx="1238" cy="500" r="4"/><circle cx="943" cy="628" r="3"/><circle cx="990" cy="603" r="3"/><circle cx="1202" cy="622" r="3"/><circle cx="1245" cy="584" r="2"/><circle cx="993" cy="624" r="2"/><circle cx="1173" cy="502" r="4"/><circle cx="1317" cy="553" r="2"/><circle cx="1198" cy="449" r="2"/><circle cx="950" cy="529" r="2"/><circle cx="1190" cy="490" r="4"/><circle cx="1043" cy="630" r="4"/></g>
+<circle cx="1150" cy="560" r="200" fill="#9fc0ff" opacity="0.18" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

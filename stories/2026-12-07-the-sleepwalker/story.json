@@ -1,0 +1,181 @@
+{
+ "title": "The Sleepwalker",
+ "slug": "2026-12-07-the-sleepwalker",
+ "hook": "My new roommate sleepwalks, and she gave me one rule: never wake her. Just walk her back to bed.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "My new roommate warned me on the very first night... she sleepwalks.",
+  "And she gave me one rule. Never wake her up. Just take her hand, and walk her back to bed.",
+  "For a month, it was easy. Two in the morning, a soft shuffle in the hall, her eyes half open.",
+  "I'd lead her back, tuck her in, and she'd never remember a thing.",
+  "Then the walks got longer. First she'd stop at the front door. Then at the foot of my bed.",
+  "Last night, I woke up and she was leaning over me... whispering something I couldn't make out.",
+  "I took her hand. It was cold. Much colder than a hand should be.",
+  "I walked her down the dark hall, slowly, the way I always did.",
+  "She lay down without a sound. I pulled the blanket up to her chin...",
+  "and her eyes were open. Watching me. Smiling.",
+  "Back in my room, my phone was glowing on the nightstand.",
+  "A text from her, sent at nine. Staying at my mom's tonight. Lock up.",
+  "Down the hall... her door creaked open. And the shuffling started again."
+ ],
+ "pauses": {
+  "0": 0.8,
+  "1": 0.8,
+  "2": 0.6,
+  "3": 0.8,
+  "4": 0.8,
+  "5": 1.2,
+  "6": 1.0,
+  "7": 0.8,
+  "8": 0.6,
+  "9": 2.4,
+  "10": 0.7,
+  "11": 1.8
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "room"
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 970,
+   "bed": "room"
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 700,
+   "bed": "drone_rise"
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 900,
+   "bed": "room"
+  },
+  {
+   "id": "s7",
+   "from_line": 8,
+   "cx": 900,
+   "bed": "room"
+  },
+  {
+   "id": "s7b",
+   "at": {
+    "line": 9,
+    "edge": "start",
+    "offset": -0.1
+   },
+   "cx": 900,
+   "bed": "drone_deep",
+   "cut": true
+  },
+  {
+   "id": "s8",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep"
+  }
+ ],
+ "events": [
+  {
+   "sfx": "footsteps",
+   "at": {
+    "line": 2,
+    "edge": "start",
+    "offset": 1.6
+   },
+   "dur": 4.0,
+   "every": 0.9,
+   "gain": -4,
+   "pan": -0.3
+  },
+  {
+   "sfx": "heartbeat",
+   "at": {
+    "line": 6,
+    "edge": "start",
+    "offset": 0.3
+   },
+   "dur": 6.5,
+   "every": 0.85
+  },
+  {
+   "sfx": "footsteps",
+   "at": {
+    "line": 7,
+    "edge": "start",
+    "offset": 0.2
+   },
+   "dur": 4.0,
+   "every": 0.85,
+   "gain": -5
+  },
+  {
+   "sfx": "hit",
+   "at": {
+    "line": 9,
+    "edge": "start",
+    "offset": -0.1
+   }
+  },
+  {
+   "sfx": "creak",
+   "at": {
+    "line": 12,
+    "edge": "start",
+    "offset": 0.9
+   },
+   "dur": 2.4,
+   "pan": 0.2
+  },
+  {
+   "sfx": "footsteps",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": 0.3
+   },
+   "dur": 3.0,
+   "every": 0.8,
+   "gain": -3
+  }
+ ],
+ "end_card": [
+  "Never wake her.",
+  "Just make sure",
+  "it's really her."
+ ],
+ "hashtags": [
+  "#scarystories",
+  "#horrorstories",
+  "#creepy",
+  "#scary",
+  "#horrortok",
+  "#fyp",
+  "#sleepwalking"
+ ]
+}

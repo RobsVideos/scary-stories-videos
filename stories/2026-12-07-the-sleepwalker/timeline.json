@@ -1,0 +1,182 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.98,
+   "text": "My new roommate warned me on the very first night... she sleepwalks."
+  },
+  {
+   "i": 1,
+   "start": 8.78,
+   "end": 14.369,
+   "text": "And she gave me one rule. Never wake her up. Just take her hand, and walk her back to bed."
+  },
+  {
+   "i": 2,
+   "start": 15.169,
+   "end": 21.036,
+   "text": "For a month, it was easy. Two in the morning, a soft shuffle in the hall, her eyes half open."
+  },
+  {
+   "i": 3,
+   "start": 21.636,
+   "end": 25.86,
+   "text": "I'd lead her back, tuck her in, and she'd never remember a thing."
+  },
+  {
+   "i": 4,
+   "start": 26.66,
+   "end": 32.249,
+   "text": "Then the walks got longer. First she'd stop at the front door. Then at the foot of my bed."
+  },
+  {
+   "i": 5,
+   "start": 33.049,
+   "end": 38.617,
+   "text": "Last night, I woke up and she was leaning over me... whispering something I couldn't make out."
+  },
+  {
+   "i": 6,
+   "start": 39.817,
+   "end": 44.319,
+   "text": "I took her hand. It was cold. Much colder than a hand should be."
+  },
+  {
+   "i": 7,
+   "start": 45.319,
+   "end": 49.671,
+   "text": "I walked her down the dark hall, slowly, the way I always did."
+  },
+  {
+   "i": 8,
+   "start": 50.471,
+   "end": 55.121,
+   "text": "She lay down without a sound. I pulled the blanket up to her chin..."
+  },
+  {
+   "i": 9,
+   "start": 55.721,
+   "end": 59.391,
+   "text": "and her eyes were open. Watching me. Smiling."
+  },
+  {
+   "i": 10,
+   "start": 61.791,
+   "end": 65.695,
+   "text": "Back in my room, my phone was glowing on the nightstand."
+  },
+  {
+   "i": 11,
+   "start": 66.395,
+   "end": 71.237,
+   "text": "A text from her, sent at nine. Staying at my mom's tonight. Lock up."
+  },
+  {
+   "i": 12,
+   "start": 73.037,
+   "end": 77.581,
+   "text": "Down the hall... her door creaked open. And the shuffling started again."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "room",
+   "start": 3.5,
+   "end": 14.919
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 970,
+   "bed": "room",
+   "start": 14.919,
+   "end": 26.41
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 26.41,
+   "end": 32.799
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 700,
+   "bed": "drone_rise",
+   "start": 32.799,
+   "end": 39.567
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 39.567,
+   "end": 45.069
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 900,
+   "bed": "room",
+   "start": 45.069,
+   "end": 50.221
+  },
+  {
+   "id": "s7",
+   "from_line": 8,
+   "cx": 900,
+   "bed": "room",
+   "start": 50.221,
+   "end": 55.620999999999995,
+   "fade_out": false
+  },
+  {
+   "id": "s7b",
+   "at": {
+    "line": 9,
+    "edge": "start",
+    "offset": -0.1
+   },
+   "cx": 900,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 55.620999999999995,
+   "end": 61.541,
+   "fade_in": false
+  },
+  {
+   "id": "s8",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone",
+   "start": 61.541,
+   "end": 72.787
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 72.787,
+   "end": 77.98100000000001
+  },
+  {
+   "id": "_end",
+   "start": 77.98100000000001,
+   "end": 81.781
+  }
+ ],
+ "total": 81.781
+}
