@@ -1,0 +1,151 @@
+{
+ "title": "The Runway Lights",
+ "slug": "2026-12-07-the-runway-lights",
+ "hook": "I watch a tiny mountain airstrip at night. One rule: if a plane asks for the runway lights after midnight... leave them off.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I watch a tiny mountain airstrip at night, all winter, alone.",
+  "The old manager left me one rule. If a plane asks for the runway lights after midnight... leave them off.",
+  "Nothing lands here after dark. There's nowhere for a plane to come from.",
+  "For six weeks, the radio stayed silent.",
+  "Then, last night, at two in the morning... it crackled.",
+  "A man's voice. Calm. Tired. Requesting lights... I can't see the ground.",
+  "My hand was on the switch. I left it there. I didn't press it.",
+  "He asked again. Every minute, for an hour. Quieter each time.",
+  "Then... nothing.",
+  "At sunrise, I walked the whole runway. No wreck. No tracks. Just smooth, fresh snow.",
+  "I told myself it was a prank. Some kid with a radio.",
+  "Tonight, at two, the radio clicked on again. Same voice.",
+  "It's alright... I don't need your runway lights anymore.",
+  "I can see your window."
+ ],
+ "pauses": {
+  "3": 0.9,
+  "4": 2.6,
+  "5": 1.0,
+  "7": 0.8,
+  "8": 2.4,
+  "10": 1.0,
+  "11": 1.6,
+  "12": 1.3
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1120,
+   "bed": "wind"
+  },
+  {
+   "id": "s2",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "room"
+  },
+  {
+   "id": "s3",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone"
+  },
+  {
+   "id": "s4",
+   "from_line": 7,
+   "cx": 970,
+   "bed": "wind"
+  },
+  {
+   "id": "s5",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "wind"
+  },
+  {
+   "id": "s6",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_rise"
+  },
+  {
+   "id": "s7",
+   "from_line": 13,
+   "cx": 990,
+   "bed": "drone_deep"
+  }
+ ],
+ "events": [
+  {
+   "sfx": "static",
+   "at": {
+    "line": 4,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "dur": 2.2,
+   "pan": 0.3
+  },
+  {
+   "sfx": "static",
+   "at": {
+    "line": 5,
+    "edge": "start",
+    "offset": 0.0
+   },
+   "dur": 4.0,
+   "pan": 0.3,
+   "gain": -10
+  },
+  {
+   "sfx": "heartbeat",
+   "at": {
+    "line": 6,
+    "edge": "start",
+    "offset": 0.2
+   },
+   "dur": 5.0,
+   "every": 0.9
+  },
+  {
+   "sfx": "riser",
+   "at": {
+    "line": 8,
+    "edge": "end",
+    "offset": 0.2
+   },
+   "dur": 2.0,
+   "gain": -8
+  },
+  {
+   "sfx": "static",
+   "at": {
+    "line": 11,
+    "edge": "end",
+    "offset": 0.1
+   },
+   "dur": 1.4,
+   "pan": 0.3
+  },
+  {
+   "sfx": "hit",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": -0.1
+   }
+  }
+ ],
+ "end_card": [
+  "Leave the",
+  "runway lights off...",
+  "and your window dark."
+ ],
+ "hashtags": [
+  "#scarystories",
+  "#horrorstories",
+  "#creepy",
+  "#scary",
+  "#horrortok",
+  "#fyp"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.937,
+   "text": "I watch a tiny mountain airstrip at night, all winter, alone."
+  },
+  {
+   "i": 1,
+   "start": 8.537,
+   "end": 15.172,
+   "text": "The old manager left me one rule. If a plane asks for the runway lights after midnight... leave them off."
+  },
+  {
+   "i": 2,
+   "start": 15.772,
+   "end": 20.551,
+   "text": "Nothing lands here after dark. There's nowhere for a plane to come from."
+  },
+  {
+   "i": 3,
+   "start": 21.151,
+   "end": 24.436,
+   "text": "For six weeks, the radio stayed silent."
+  },
+  {
+   "i": 4,
+   "start": 25.336,
+   "end": 29.048,
+   "text": "Then, last night, at two in the morning... it crackled."
+  },
+  {
+   "i": 5,
+   "start": 31.648,
+   "end": 36.64,
+   "text": "A man's voice. Calm. Tired. Requesting lights... I can't see the ground."
+  },
+  {
+   "i": 6,
+   "start": 37.64,
+   "end": 41.821,
+   "text": "My hand was on the switch. I left it there. I didn't press it."
+  },
+  {
+   "i": 7,
+   "start": 42.421,
+   "end": 46.709,
+   "text": "He asked again. Every minute, for an hour. Quieter each time."
+  },
+  {
+   "i": 8,
+   "start": 47.509,
+   "end": 48.896,
+   "text": "Then... nothing."
+  },
+  {
+   "i": 9,
+   "start": 51.296,
+   "end": 56.821,
+   "text": "At sunrise, I walked the whole runway. No wreck. No tracks. Just smooth, fresh snow."
+  },
+  {
+   "i": 10,
+   "start": 57.421,
+   "end": 61.389,
+   "text": "I told myself it was a prank. Some kid with a radio."
+  },
+  {
+   "i": 11,
+   "start": 62.389,
+   "end": 66.571,
+   "text": "Tonight, at two, the radio clicked on again. Same voice."
+  },
+  {
+   "i": 12,
+   "start": 68.171,
+   "end": 71.669,
+   "text": "It's alright... I don't need your runway lights anymore."
+  },
+  {
+   "i": 13,
+   "start": 72.969,
+   "end": 74.889,
+   "text": "I can see your window."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1120,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 20.901
+  },
+  {
+   "id": "s2",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "room",
+   "start": 20.901,
+   "end": 37.39
+  },
+  {
+   "id": "s3",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 37.39,
+   "end": 42.171
+  },
+  {
+   "id": "s4",
+   "from_line": 7,
+   "cx": 970,
+   "bed": "wind",
+   "start": 42.171,
+   "end": 51.046
+  },
+  {
+   "id": "s5",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "wind",
+   "start": 51.046,
+   "end": 62.139
+  },
+  {
+   "id": "s6",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 62.139,
+   "end": 72.719
+  },
+  {
+   "id": "s7",
+   "from_line": 13,
+   "cx": 990,
+   "bed": "drone_deep",
+   "start": 72.719,
+   "end": 75.289
+  },
+  {
+   "id": "_end",
+   "start": 75.289,
+   "end": 79.089
+  }
+ ],
+ "total": 79.089
+}
