@@ -1,0 +1,46 @@
+{
+ "title": "The Passenger Chime",
+ "slug": "2026-12-07-the-passenger-chime",
+ "hook": "The old man who sold me my car had one rule: if the passenger seatbelt chime goes off while you're alone... say 'buckle up.' And don't look over.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I bought my first car from an old man who made me promise one thing before he'd hand over the keys.",
+  "If the passenger seatbelt chime ever goes off while you're driving alone... say, buckle up. And don't look over.",
+  "I laughed. He didn't.",
+  "The first time, I was on the back road home, near midnight. Ding. Ding. Ding. The seat beside me was empty.",
+  "So I said it. Buckle up.",
+  "And I heard the belt slide across the empty seat... and click.",
+  "After that, it happened every night on that road. Same chime. Same click. I almost got used to it.",
+  "Then one night I was tired, and the radio was loud, and when the chime started... I forgot.",
+  "Ding. Ding. Ding. Faster. Louder.",
+  "From the corner of my eye, something leaned toward me. Slowly. The way you lean in to see someone's face.",
+  "I screamed the words. Click. Silence.",
+  "I haven't missed a night since.",
+  "But last night, on that same road, the passenger chime went off...",
+  "and so did the one in the back seat."
+ ],
+ "pauses": {"2": 1.1, "3": 0.8, "4": 1.6, "5": 1.2, "6": 0.7, "7": 0.6, "8": 1.0, "9": 0.8, "10": 1.8, "11": 1.2, "12": 1.0},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 930, "bed": "wind"},
+  {"id": "s2", "from_line": 1, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "wind"},
+  {"id": "s4", "from_line": 4, "cx": 1000, "bed": "drone"},
+  {"id": "s5", "from_line": 6, "cx": 1000, "bed": "wind"},
+  {"id": "s6", "from_line": 7, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 9, "cx": 960, "bed": "drone_rise"},
+  {"id": "s8", "from_line": 11, "cx": 960, "bed": "drone_deep"},
+  {"id": "s8b", "at": {"line": 12, "edge": "end", "offset": 0.4}, "cx": 960, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "monitor", "at": {"line": 3, "edge": "start", "offset": 2.8}, "dur": 3.4, "pan": 0.35, "gain": 4},
+  {"sfx": "lock", "at": {"line": 5, "edge": "end", "offset": 0.1}, "pan": 0.4},
+  {"sfx": "monitor", "at": {"line": 7, "edge": "end", "offset": -0.4}, "dur": 4.0, "pan": 0.35, "gain": 7},
+  {"sfx": "heartbeat", "at": {"line": 9, "edge": "start", "offset": 0.0}, "dur": 7.0, "every": 0.6},
+  {"sfx": "lock", "at": {"line": 10, "edge": "start", "offset": 1.6}, "pan": 0.4, "gain": 3},
+  {"sfx": "monitor", "at": {"line": 12, "edge": "end", "offset": -0.8}, "dur": 4.5, "pan": 0.4, "gain": 3},
+  {"sfx": "monitor", "at": {"line": 13, "edge": "end", "offset": 0.1}, "dur": 2.4, "pan": -0.5, "gain": 3}
+ ],
+ "end_card": ["If it chimes,", "say buckle up.", "Don't look over."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}

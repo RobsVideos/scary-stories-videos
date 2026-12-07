@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04050c"/><stop offset="0.55" stop-color="#141632"/><stop offset="1" stop-color="#2c2240"/></linearGradient><linearGradient id="ws" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05060f"/>
+<stop offset="0.7" stop-color="#151835"/><stop offset="1" stop-color="#241d36"/></linearGradient>
+<clipPath id="wsclip"><path d="M330 120 L1610 120 L1720 640 L220 640 Z"/></clipPath>
+<linearGradient id="seat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c1a22"/><stop offset="1" stop-color="#0d0c12"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#05060b"/>
+<path d="M330 120 L1610 120 L1720 640 L220 640 Z" fill="url(#ws)"/>
+<g clip-path="url(#wsclip)">
+<polygon points="453,286 401,470 505,470" fill="#070810"/><polygon points="1330,326 1290,470 1370,470" fill="#070810"/><polygon points="384,215 313,470 455,470" fill="#070810"/><polygon points="1372,286 1320,470 1424,470" fill="#070810"/><polygon points="1452,225 1383,470 1521,470" fill="#070810"/><polygon points="464,209 391,470 537,470" fill="#070810"/><polygon points="938,293 888,470 988,470" fill="#070810"/><polygon points="1108,204 1034,470 1182,470" fill="#070810"/><polygon points="1426,322 1385,470 1467,470" fill="#070810"/><polygon points="1506,219 1436,470 1576,470" fill="#070810"/><polygon points="1862,200 1786,470 1938,470" fill="#070810"/><polygon points="1160,330 1121,470 1199,470" fill="#070810"/><polygon points="1743,246 1680,470 1806,470" fill="#070810"/><polygon points="1391,332 1352,470 1430,470" fill="#070810"/><polygon points="1639,238 1574,470 1704,470" fill="#070810"/><polygon points="275,222 206,470 344,470" fill="#070810"/><polygon points="1127,221 1057,470 1197,470" fill="#070810"/><polygon points="1463,321 1421,470 1505,470" fill="#070810"/><polygon points="1283,219 1213,470 1353,470" fill="#070810"/><polygon points="209,233 143,470 275,470" fill="#070810"/><polygon points="1700,175 1617,470 1783,470" fill="#070810"/><polygon points="802,211 729,470 875,470" fill="#070810"/><polygon points="350,301 303,470 397,470" fill="#070810"/><polygon points="1153,229 1086,470 1220,470" fill="#070810"/><polygon points="1587,327 1547,470 1627,470" fill="#070810"/><polygon points="280,255 220,470 340,470" fill="#070810"/><polygon points="1589,192 1511,470 1667,470" fill="#070810"/><polygon points="117,247 55,470 179,470" fill="#070810"/><polygon points="485,338 448,470 522,470" fill="#070810"/><polygon points="762,340 726,470 798,470" fill="#070810"/><polygon points="31,171 -53,470 115,470" fill="#070810"/><polygon points="1217,296 1168,470 1266,470" fill="#070810"/><polygon points="941,274 886,470 996,470" fill="#070810"/><polygon points="246,316 203,470 289,470" fill="#070810"/><polygon points="872,328 832,470 912,470" fill="#070810"/><polygon points="1272,299 1224,470 1320,470" fill="#070810"/><polygon points="1152,321 1110,470 1194,470" fill="#070810"/><polygon points="1879,260 1820,470 1938,470" fill="#070810"/><polygon points="344,257 284,470 404,470" fill="#070810"/><polygon points="1526,263 1468,470 1584,470" fill="#070810"/><polygon points="1646,176 1564,470 1728,470" fill="#070810"/><polygon points="23,285 -29,470 75,470" fill="#070810"/><polygon points="251,289 200,470 302,470" fill="#070810"/><polygon points="763,219 693,470 833,470" fill="#070810"/><polygon points="1509,216 1438,470 1580,470" fill="#070810"/><polygon points="731,225 662,470 800,470" fill="#070810"/><polygon points="89,196 12,470 166,470" fill="#070810"/><polygon points="723,325 682,470 764,470" fill="#070810"/><polygon points="728,210 655,470 801,470" fill="#070810"/><polygon points="670,196 593,470 747,470" fill="#070810"/><polygon points="231,342 195,470 267,470" fill="#070810"/><polygon points="1895,178 1813,470 1977,470" fill="#070810"/><polygon points="496,285 444,470 548,470" fill="#070810"/><polygon points="725,301 678,470 772,470" fill="#070810"/><polygon points="1421,236 1355,470 1487,470" fill="#070810"/><polygon points="43,202 -32,470 118,470" fill="#070810"/><polygon points="900,321 858,470 942,470" fill="#070810"/><polygon points="1620,345 1585,470 1655,470" fill="#070810"/><polygon points="999,322 958,470 1040,470" fill="#070810"/><polygon points="151,284 99,470 203,470" fill="#070810"/>
+<path d="M940 470 L980 470 L1400 640 L520 640 Z" fill="#1f2028"/><path d="M958 470 L962 470 L975 640 L945 640Z" fill="#c9b55a" opacity="0.35"/>
+<ellipse cx="960" cy="600" rx="420" ry="90" fill="#e8dcaa" opacity="0.12" filter="url(#blur30)"/>
+<ellipse cx="960" cy="500" rx="1250" ry="60" fill="#8f97b4" opacity="0.12" filter="url(#blur60)"/>
+
+</g>
+<path d="M330 120 L1610 120 L1720 640 L220 640 Z" fill="none" stroke="#0d0e15" stroke-width="40"/>
+<rect x="880" y="130" width="160" height="46" rx="10" fill="#0b0b12"/>
+
+<path d="M0 640 L1920 640 L1920 790 C1500 760 420 760 0 790 Z" fill="#100f16"/>
+<path d="M0 640 L1920 640 L1920 660 L0 660 Z" fill="#1d1c26"/>
+<rect x="430" y="665" width="360" height="90" rx="40" fill="#08080d"/>
+<circle cx="530" cy="710" r="34" fill="#0f1a1d" stroke="#3a6670" stroke-width="3"/><line x1="530" y1="710" x2="552" y2="690" stroke="#e08a3a" stroke-width="4"/>
+<circle cx="690" cy="710" r="34" fill="#0f1a1d" stroke="#3a6670" stroke-width="3"/><line x1="690" y1="710" x2="668" y2="694" stroke="#e08a3a" stroke-width="4"/>
+<g opacity="1.0"><circle cx="610" cy="712" r="60.50000000000001" fill="#ff3030" opacity="0.55" filter="url(#blur30)"/><g fill="#ff3030"><circle cx="610" cy="687" r="9"/><path d="M594 742 L594 709 C594 700 600 698 610 698 C620 698 626 700 626 709 L626 742 Z"/></g><line x1="591" y1="700" x2="626" y2="734" stroke="#1a0506" stroke-width="5"/><line x1="591" y1="700" x2="626" y2="734" stroke="#ff3030" stroke-width="2" opacity="0.5"/></g>
+<rect x="880" y="680" width="170" height="50" rx="6" fill="#0a1418"/>
+<rect x="890" y="690" width="150" height="30" rx="4" fill="#3fbfa0" opacity="0.25"/>
+
+<path d="M1040 1080 L1050 560 C1055 470 1110 430 1210 430 C1310 430 1370 470 1375 560 L1400 1080 Z" fill="url(#seat)"/>
+<path d="M1120 430 C1120 330 1150 300 1210 300 C1270 300 1300 330 1300 430 Z" fill="#17161d"/>
+<rect x="1170" y="425" width="12" height="30" fill="#2c2b33"/><rect x="1240" y="425" width="12" height="30" fill="#2c2b33"/>
+<path d="M1060 600 L1380 600" stroke="#0a090e" stroke-width="4"/><path d="M1055 760 L1390 760" stroke="#0a090e" stroke-width="4"/>
+<rect x="1380" y="250" width="60" height="830" fill="#0a0a10"/>
+<g fill="#020203">
+<path d="M1030 1080 C1040 900 1050 760 1090 680 C1120 620 1180 590 1260 595 C1330 600 1370 650 1375 720 L1390 1080 Z"/>
+<path d="M1120 650 C1080 600 1040 560 990 535" stroke="#020203" stroke-width="80" fill="none" stroke-linecap="round"/>
+<ellipse cx="940" cy="505" rx="70" ry="86" transform="rotate(-40 940 505)"/>
+<path d="M1110 700 C1040 760 960 800 880 830" stroke="#020203" stroke-width="44" fill="none" stroke-linecap="round"/>
+<path d="M880 830 l-30 10 m30 -10 l-26 22 m26 -22 l-14 28" stroke="#020203" stroke-width="10" stroke-linecap="round"/>
+</g>
+<ellipse cx="920" cy="520" rx="120" ry="140" fill="#ff2020" opacity="0.08" filter="url(#blur30)"/>
+<path d="M1395 470 C1410 620 1420 760 1425 900" stroke="#2b2a33" stroke-width="34" fill="none"/><rect x="1400" y="890" width="50" height="40" rx="8" fill="#6d6c76"/>
+<rect x="900" y="820" width="120" height="260" fill="#09080d"/><path d="M1395 470 C1410 620 1420 760 1425 900" stroke="#2b2a33" stroke-width="34" fill="none"/><circle cx="1000" cy="500" r="220" fill="#ff2020" opacity="0.12" filter="url(#blur30)"/>
+<circle cx="610" cy="960" r="250" fill="none" stroke="#07070b" stroke-width="54"/>
+<circle cx="610" cy="960" r="250" fill="none" stroke="#25232e" stroke-width="4" opacity="0.6"/>
+<path d="M380 980 C480 900 740 900 840 980" stroke="#07070b" stroke-width="60" fill="none"/>
+<circle cx="610" cy="960" r="70" fill="#0a090f"/><rect width="1920" height="1080" fill="url(#vig)"/></svg>

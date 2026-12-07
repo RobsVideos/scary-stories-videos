@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.815,
+   "text": "I bought my first car from an old man who made me promise one thing before he'd hand over the keys."
+  },
+  {
+   "i": 1,
+   "start": 10.415,
+   "end": 17.22,
+   "text": "If the passenger seatbelt chime ever goes off while you're driving alone... say, buckle up. And don't look over."
+  },
+  {
+   "i": 2,
+   "start": 17.82,
+   "end": 19.676,
+   "text": "I laughed. He didn't."
+  },
+  {
+   "i": 3,
+   "start": 20.776,
+   "end": 27.773,
+   "text": "The first time, I was on the back road home, near midnight. Ding. Ding. Ding. The seat beside me was empty."
+  },
+  {
+   "i": 4,
+   "start": 28.573,
+   "end": 30.877,
+   "text": "So I said it. Buckle up."
+  },
+  {
+   "i": 5,
+   "start": 32.477,
+   "end": 36.701,
+   "text": "And I heard the belt slide across the empty seat... and click."
+  },
+  {
+   "i": 6,
+   "start": 37.901,
+   "end": 44.301,
+   "text": "After that, it happened every night on that road. Same chime. Same click. I almost got used to it."
+  },
+  {
+   "i": 7,
+   "start": 45.001,
+   "end": 51.06,
+   "text": "Then one night I was tired, and the radio was loud, and when the chime started... I forgot."
+  },
+  {
+   "i": 8,
+   "start": 51.66,
+   "end": 54.647,
+   "text": "Ding. Ding. Ding. Faster. Louder."
+  },
+  {
+   "i": 9,
+   "start": 55.647,
+   "end": 62.26,
+   "text": "From the corner of my eye, something leaned toward me. Slowly. The way you lean in to see someone's face."
+  },
+  {
+   "i": 10,
+   "start": 63.06,
+   "end": 66.111,
+   "text": "I screamed the words. Click. Silence."
+  },
+  {
+   "i": 11,
+   "start": 67.911,
+   "end": 70.407,
+   "text": "I haven't missed a night since."
+  },
+  {
+   "i": 12,
+   "start": 71.607,
+   "end": 76.065,
+   "text": "But last night, on that same road, the passenger chime went off..."
+  },
+  {
+   "i": 13,
+   "start": 77.065,
+   "end": 79.988,
+   "text": "and so did the one in the back seat."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 930,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 10.165
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 10.165,
+   "end": 20.526
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 20.526,
+   "end": 28.323
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 1000,
+   "bed": "drone",
+   "start": 28.323,
+   "end": 37.651
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 37.651,
+   "end": 44.751
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 44.751,
+   "end": 55.397
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 55.397,
+   "end": 67.661
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 67.661,
+   "end": 76.465,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 12,
+    "edge": "end",
+    "offset": 0.4
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 76.465,
+   "end": 80.388,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 80.388,
+   "end": 84.188
+  }
+ ],
+ "total": 84.188
+}
