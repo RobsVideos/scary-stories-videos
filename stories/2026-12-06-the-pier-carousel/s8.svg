@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1822"/><stop offset="1" stop-color="#3a2e34"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#dawn)"/>
+<rect x="1200" y="140" width="420" height="520" fill="#6a7090" opacity="0.5"/>
+<line x1="1410" y1="140" x2="1410" y2="660" stroke="#120f14" stroke-width="12"/>
+<line x1="1200" y1="400" x2="1620" y2="400" stroke="#120f14" stroke-width="12"/>
+<rect x="1190" y="130" width="440" height="540" fill="none" stroke="#120f14" stroke-width="18"/>
+<polygon points="0,720 1920,720 1920,1080 0,1080" fill="#1c1512"/>
+<g stroke="#0e0a08" stroke-width="3" opacity="0.7"><line x1="0" y1="760" x2="1920" y2="760"/><line x1="0" y1="820" x2="1920" y2="820"/><line x1="0" y1="880" x2="1920" y2="880"/><line x1="0" y1="940" x2="1920" y2="940"/><line x1="0" y1="1000" x2="1920" y2="1000"/><line x1="0" y1="1060" x2="1920" y2="1060"/></g>
+<g transform="translate(960 760) rotate(-8)">
+<rect x="-120" y="-220" width="240" height="440" rx="34" fill="#0b0b0d"/>
+<rect x="-104" y="-196" width="208" height="392" rx="18" fill="#122230"/>
+<rect x="-104" y="-196" width="208" height="392" rx="18" fill="#7fc0ff" opacity="0.18"/>
+<circle cx="0" cy="-90" r="44" fill="#2e4a60"/><circle cx="0" cy="-104" r="16" fill="#9ab8cc"/><path d="M-26 -62 C-20 -84 20 -84 26 -62 Z" fill="#9ab8cc"/>
+<rect x="-70" y="-20" width="140" height="18" rx="9" fill="#cfe2f0" opacity="0.8"/>
+<rect x="-50" y="12" width="100" height="12" rx="6" fill="#cfe2f0" opacity="0.4"/>
+<circle cx="-50" cy="130" r="30" fill="#c0392b"/><circle cx="50" cy="130" r="30" fill="#2ecc71"/>
+</g>
+<ellipse cx="960" cy="760" rx="260" ry="320" fill="#7fc0ff" opacity="0.18" filter="url(#blur60)"/>
+<rect x="420" y="640" width="260" height="90" rx="12" fill="#2a1f19"/>
+<path d="M450 640 C450 560 650 560 650 640" fill="none" stroke="#2a1f19" stroke-width="16"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

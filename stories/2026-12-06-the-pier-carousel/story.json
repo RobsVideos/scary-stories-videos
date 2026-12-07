@@ -1,0 +1,44 @@
+{
+ "title": "The Pier Carousel",
+ "slug": "2026-12-06-the-pier-carousel",
+ "hook": "The old carousel on the pier came with one rule: if it ever starts turning by itself, let the song play all the way through.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "Every winter, when the boardwalk closes, I watch over the old carousel at the end of the pier.",
+  "The man who ran it for forty years left me one rule.",
+  "If it ever starts turning by itself... let it. Don't touch the lever. Let the song play all the way through.",
+  "For weeks, it sat silent under its canvas, rocking in the wind off the sea.",
+  "Then, at three in the morning, I heard the music.",
+  "The lights were on. Thirty-one painted horses, rising and falling... and every saddle empty.",
+  "I stood at the rail with my hand on the lever. And I didn't pull it.",
+  "On the third time around, I saw him.",
+  "The old man. Riding the white horse, smiling, waving at me like a little kid.",
+  "When the song ended, the carousel stopped... and he was gone.",
+  "That morning, his daughter called. He had died in his sleep... a little after three.",
+  "Tonight, the music started again.",
+  "There are thirty-two horses now. And the new one... has my name painted on the saddle."
+ ],
+ "pauses": {"0": 0.6, "1": 0.6, "2": 0.8, "3": 0.6, "4": 2.6, "5": 0.8, "6": 1.0, "7": 1.2, "8": 0.7, "9": 1.4, "10": 1.8, "11": 1.6},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 1150, "bed": "wind"},
+  {"id": "s2", "from_line": 1, "cx": 990, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "wind"},
+  {"id": "s4", "from_line": 4, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 6, "cx": 1000, "bed": "drone"},
+  {"id": "s6", "from_line": 7, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 9, "cx": 960, "bed": "wind"},
+  {"id": "s8", "from_line": 10, "cx": 980, "bed": "room"},
+  {"id": "s9", "from_line": 11, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "riser", "at": {"line": 4, "edge": "start", "offset": 0.2}, "dur": 3.0},
+  {"sfx": "creak", "at": {"line": 4, "edge": "end", "offset": 0.4}, "dur": 2.0, "pan": -0.3},
+  {"sfx": "heartbeat", "at": {"line": 6, "edge": "start", "offset": 0.0}, "dur": 5.0, "every": 0.85},
+  {"sfx": "whisper", "at": {"line": 8, "edge": "start", "offset": 0.4}, "dur": 2.5, "pan": 0.3},
+  {"sfx": "phone", "at": {"line": 10, "edge": "start", "offset": -0.6}, "dur": 2.2, "pan": 0.4},
+  {"sfx": "hit", "at": {"line": 12, "edge": "end", "offset": 0.1}}
+ ],
+ "end_card": ["Never stop", "the song.", "It's saving you a seat."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}

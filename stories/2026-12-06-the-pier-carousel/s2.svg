@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e140f"/><stop offset="1" stop-color="#0f0a08"/></linearGradient>
+<linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#5a5e60"/><stop offset="0.5" stop-color="#c9cfd2"/><stop offset="1" stop-color="#4a4e50"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#wood)"/>
+<g stroke="#120c09" stroke-width="3" opacity="0.6"><line x1="0" y1="0" x2="0" y2="1080"/><line x1="120" y1="0" x2="120" y2="1080"/><line x1="240" y1="0" x2="240" y2="1080"/><line x1="360" y1="0" x2="360" y2="1080"/><line x1="480" y1="0" x2="480" y2="1080"/><line x1="600" y1="0" x2="600" y2="1080"/><line x1="720" y1="0" x2="720" y2="1080"/><line x1="840" y1="0" x2="840" y2="1080"/><line x1="960" y1="0" x2="960" y2="1080"/><line x1="1080" y1="0" x2="1080" y2="1080"/><line x1="1200" y1="0" x2="1200" y2="1080"/><line x1="1320" y1="0" x2="1320" y2="1080"/><line x1="1440" y1="0" x2="1440" y2="1080"/><line x1="1560" y1="0" x2="1560" y2="1080"/><line x1="1680" y1="0" x2="1680" y2="1080"/><line x1="1800" y1="0" x2="1800" y2="1080"/></g>
+<rect x="640" y="260" width="640" height="620" rx="18" fill="#2a2c2c"/>
+<rect x="660" y="280" width="600" height="580" rx="12" fill="#3a3d3b"/>
+<g fill="#1d1f1f"><circle cx="700" cy="320" r="10"/><circle cx="1220" cy="320" r="10"/><circle cx="700" cy="820" r="10"/><circle cx="1220" cy="820" r="10"/></g>
+<rect x="890" y="430" width="70" height="330" rx="20" fill="#141515"/>
+<g transform="rotate(-18 925 700)">
+<rect x="912" y="360" width="26" height="340" rx="10" fill="url(#steel)"/>
+<circle cx="925" cy="350" r="42" fill="#8c1c1c"/><circle cx="912" cy="338" r="12" fill="#e06a5a" opacity="0.6"/>
+</g>
+<circle cx="760" cy="400" r="26" fill="#2a1010"/><circle cx="760" cy="400" r="16" fill="#5a1414"/>
+<circle cx="1120" cy="400" r="26" fill="#102a12"/><circle cx="1120" cy="400" r="16" fill="#1d5a22"/>
+<path d="M1040 520 L1060 520 L1080 600" stroke="#cfc3a0" stroke-width="3" fill="none"/>
+<g transform="rotate(6 1150 650)">
+<rect x="1060" y="590" width="200" height="120" rx="6" fill="#d8ccaa"/>
+<circle cx="1080" cy="610" r="7" fill="#3a3d3b"/>
+<text x="1165" y="645" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="26" fill="#2a1a10" font-style="italic">let it play.</text>
+<text x="1165" y="685" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="22" fill="#7a1414" font-style="italic">never stop it.</text>
+</g>
+<ellipse cx="960" cy="560" rx="520" ry="360" fill="#ffcf8a" opacity="0.10" filter="url(#blur60)"/>
+<circle cx="960" cy="120" r="200" fill="#ffcf8a" opacity="0.12" filter="url(#blur60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
