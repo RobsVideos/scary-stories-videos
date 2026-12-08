@@ -1,0 +1,55 @@
+{
+ "title": "The Open Grave",
+ "slug": "2026-12-08-the-open-grave",
+ "hook": "I dig graves on Ashby Hill, and the old keeper left one rule: never leave a grave open overnight. Not even in a storm.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I dig graves at a little cemetery on Ashby Hill.",
+  "The old keeper left me one rule. Never leave a grave open overnight. Not one night. Not even in a storm.",
+  "He said an open grave is an invitation... and something always accepts.",
+  "For two years, I covered every hole before dark.",
+  "Then one October evening, the storm hit early. I ran for my cottage and left a fresh grave wide open.",
+  "At three in the morning, a sound woke me up.",
+  "Out on the hill. Shoveling. Slow and steady, by lantern light.",
+  "I didn't go out. I sat at the window and watched until sunrise.",
+  "When the sun came up... the grave was filled in. Packed smooth. A neat little mound.",
+  "The funeral was at ten. So I grabbed my shovel and dug it all back out.",
+  "Four feet down, my blade hit a wooden lid.",
+  "But Mrs. Pell's casket was still at the funeral home.",
+  "I stood there in the hole, staring down at it... and from inside, something knocked back."
+ ],
+ "pauses": {
+  "1": 0.7,
+  "2": 1.4,
+  "3": 0.8,
+  "4": 2.2,
+  "5": 0.8,
+  "6": 1.6,
+  "7": 1.2,
+  "8": 0.9,
+  "9": 0.8,
+  "10": 2.4,
+  "11": 1.8,
+  "12": 2.6
+ },
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 2, "cx": 980, "bed": "wind"},
+  {"id": "s3", "from_line": 4, "cx": 1000, "bed": "rain"},
+  {"id": "s4", "from_line": 5, "cx": 960, "bed": "rain"},
+  {"id": "s5", "from_line": 6, "cx": 960, "bed": "drone"},
+  {"id": "s6", "from_line": 8, "cx": 960, "bed": "wind"},
+  {"id": "s7", "from_line": 10, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7b", "at": {"line": 12, "edge": "start", "offset": 2.0}, "cx": 960, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "thunder", "at": {"line": 4, "edge": "start", "offset": 1.2}},
+  {"sfx": "footsteps", "at": {"line": 6, "edge": "start", "offset": 0.8}, "dur": 4.5, "every": 1.3, "gain": -4, "pan": 0.4},
+  {"sfx": "hit", "at": {"line": 10, "edge": "end", "offset": -0.6}, "gain": -3},
+  {"sfx": "heartbeat", "at": {"line": 11, "edge": "start", "offset": 0.0}, "dur": 6.5, "every": 0.9},
+  {"sfx": "knock3", "at": {"line": 12, "edge": "end", "offset": 0.3}}
+ ],
+ "end_card": ["Never leave", "a grave open", "overnight."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#graveyard", "#fyp"]
+}

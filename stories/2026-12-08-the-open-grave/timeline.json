@@ -1,0 +1,166 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.34,
+   "text": "I dig graves at a little cemetery on Ashby Hill."
+  },
+  {
+   "i": 1,
+   "start": 7.94,
+   "end": 14.617,
+   "text": "The old keeper left me one rule. Never leave a grave open overnight. Not one night. Not even in a storm."
+  },
+  {
+   "i": 2,
+   "start": 15.317,
+   "end": 20.544,
+   "text": "He said an open grave is an invitation... and something always accepts."
+  },
+  {
+   "i": 3,
+   "start": 21.944,
+   "end": 25.677,
+   "text": "For two years, I covered every hole before dark."
+  },
+  {
+   "i": 4,
+   "start": 26.477,
+   "end": 33.624,
+   "text": "Then one October evening, the storm hit early. I ran for my cottage and left a fresh grave wide open."
+  },
+  {
+   "i": 5,
+   "start": 35.824,
+   "end": 39.088,
+   "text": "At three in the morning, a sound woke me up."
+  },
+  {
+   "i": 6,
+   "start": 39.888,
+   "end": 44.069,
+   "text": "Out on the hill. Shoveling. Slow and steady, by lantern light."
+  },
+  {
+   "i": 7,
+   "start": 45.669,
+   "end": 50.107,
+   "text": "I didn't go out. I sat at the window and watched until sunrise."
+  },
+  {
+   "i": 8,
+   "start": 51.307,
+   "end": 56.512,
+   "text": "When the sun came up... the grave was filled in. Packed smooth. A neat little mound."
+  },
+  {
+   "i": 9,
+   "start": 57.412,
+   "end": 62.447,
+   "text": "The funeral was at ten. So I grabbed my shovel and dug it all back out."
+  },
+  {
+   "i": 10,
+   "start": 63.247,
+   "end": 66.575,
+   "text": "Four feet down, my blade hit a wooden lid."
+  },
+  {
+   "i": 11,
+   "start": 68.975,
+   "end": 72.943,
+   "text": "But Mrs. Pell's casket was still at the funeral home."
+  },
+  {
+   "i": 12,
+   "start": 74.743,
+   "end": 80.204,
+   "text": "I stood there in the hole, staring down at it... and from inside, something knocked back."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 15.067
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 980,
+   "bed": "wind",
+   "start": 15.067,
+   "end": 26.227
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 1000,
+   "bed": "rain",
+   "start": 26.227,
+   "end": 35.574
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "rain",
+   "start": 35.574,
+   "end": 39.638
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 39.638,
+   "end": 51.057
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "wind",
+   "start": 51.057,
+   "end": 62.997
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 62.997,
+   "end": 76.743,
+   "fade_out": false
+  },
+  {
+   "id": "s7b",
+   "at": {
+    "line": 12,
+    "edge": "start",
+    "offset": 2.0
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 76.743,
+   "end": 80.604,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 80.604,
+   "end": 84.404
+  }
+ ],
+ "total": 84.404
+}
