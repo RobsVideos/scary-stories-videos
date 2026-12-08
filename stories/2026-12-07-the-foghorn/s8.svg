@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#07080c"/>
+<rect x="680" y="200" width="560" height="780" fill="#242a35"/>
+<rect x="720" y="230" width="480" height="740" fill="#2e3542" stroke="#161a22" stroke-width="8"/>
+<rect x="880" y="300" width="160" height="200" fill="#1a2030"/><rect x="880" y="300" width="160" height="200" fill="none" stroke="#11141b" stroke-width="12"/><line x1="960" y1="300" x2="960" y2="500" stroke="#11141b" stroke-width="6"/>
+<rect x="1140" y="600" width="34" height="60" rx="6" fill="#5a4a2a"/>
+<rect x="720" y="960" width="480" height="14" fill="#c8d0e0" opacity="0.6"/>
+<circle cx="960" cy="968" r="140" fill="#cfd8e8" opacity="0.4" filter="url(#blur30)"/>
+
+<path d="M780 980 C790 1010 760 1040 770 1080 M1130 980 C1120 1020 1150 1050 1140 1080" stroke="#3a5a70" stroke-width="10" fill="none" opacity="0.5"/>
+<rect x="0" y="980" width="1920" height="100" fill="#0b0d12"/>
+<ellipse cx="960" cy="1010" rx="300" ry="30" fill="#3a5a70" opacity="0.3" filter="url(#blur8)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

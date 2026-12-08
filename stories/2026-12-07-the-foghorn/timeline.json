@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.831,
+   "text": "I keep the lighthouse on Gull Rock. Alone, all winter."
+  },
+  {
+   "i": 1,
+   "start": 8.431,
+   "end": 13.252,
+   "text": "The keeper before me left one rule, painted inside the lamp room door."
+  },
+  {
+   "i": 2,
+   "start": 13.852,
+   "end": 19.463,
+   "text": "In fog, sound the horn once a minute. If anything ever answers... stop. Go dark."
+  },
+  {
+   "i": 3,
+   "start": 20.263,
+   "end": 23.591,
+   "text": "All November, nothing answered but the wind."
+  },
+  {
+   "i": 4,
+   "start": 24.191,
+   "end": 29.225,
+   "text": "Then, one night in December, the fog came in so thick I couldn't see the rail."
+  },
+  {
+   "i": 5,
+   "start": 29.825,
+   "end": 34.049,
+   "text": "I pulled the cord. The horn groaned out across the black water."
+  },
+  {
+   "i": 6,
+   "start": 36.049,
+   "end": 39.761,
+   "text": "And somewhere out in the fog... something groaned back."
+  },
+  {
+   "i": 7,
+   "start": 41.761,
+   "end": 44.663,
+   "text": "Long. Low. The exact same note."
+  },
+  {
+   "i": 8,
+   "start": 45.463,
+   "end": 50.903,
+   "text": "I let go. I switched off the lamp. I sat on the cold iron floor... and waited."
+  },
+  {
+   "i": 9,
+   "start": 51.803,
+   "end": 54.725,
+   "text": "For an hour, there was only the sea."
+  },
+  {
+   "i": 10,
+   "start": 56.225,
+   "end": 61.217,
+   "text": "Then I heard it again. Not out on the water. Down at the bottom of the stairs."
+  },
+  {
+   "i": 11,
+   "start": 61.817,
+   "end": 65.508,
+   "text": "Wet steps. One at a time. Slowly winding up."
+  },
+  {
+   "i": 12,
+   "start": 66.508,
+   "end": 69.9,
+   "text": "They stopped just outside the lamp room door."
+  },
+  {
+   "i": 13,
+   "start": 71.3,
+   "end": 76.868,
+   "text": "And a voice called through it... my voice... It's okay. You can go now. I'll keep the light."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 8.181
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 8.181,
+   "end": 20.013
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 20.013,
+   "end": 29.575
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 29.575,
+   "end": 35.799
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 35.799,
+   "end": 45.213
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 800,
+   "bed": "drone_deep",
+   "start": 45.213,
+   "end": 55.975
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 55.975,
+   "end": 66.258
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 66.258,
+   "end": 72.5,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 1.2
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 72.5,
+   "end": 77.268,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 77.268,
+   "end": 81.068
+  }
+ ],
+ "total": 81.068
+}

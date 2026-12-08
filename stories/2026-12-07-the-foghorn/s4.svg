@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="sk4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3040"/><stop offset="0.55" stop-color="#3c4454"/><stop offset="1" stop-color="#2a303c"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#sk4)"/>
+<ellipse cx="960" cy="500" rx="1250" ry="300" fill="#c7cedb" opacity="0.3" filter="url(#blur60)"/>
+<rect x="0" y="760" width="1920" height="320" fill="#090b11"/>
+<rect x="300" y="740" width="1320" height="20" fill="#0c0e15"/>
+<g fill="#16191f" stroke="#2a2e36" stroke-width="4">
+<path d="M820 520 L1160 400 L1180 400 L1180 680 L1160 680 L820 560 Z"/>
+<rect x="760" y="510" width="80" height="60" rx="10"/>
+</g>
+<ellipse cx="1170" cy="540" rx="22" ry="140" fill="#05060a" stroke="#3a3f4a" stroke-width="6"/>
+<rect x="880" y="570" width="22" height="180" fill="#0c0e15"/>
+<path d="M800 560 L796 700" stroke="#8c7a55" stroke-width="6" fill="none"/><circle cx="796" cy="706" r="10" fill="#8c7a55"/>
+<path d="M520 1080 C560 900 640 760 760 640" stroke="#07080c" stroke-width="70" fill="none" stroke-linecap="round"/>
+<path d="M520 1080 C560 900 640 760 760 640" stroke="#07080c" stroke-width="90" fill="none" stroke-linecap="butt" opacity="0.9" transform="translate(-30 60)"/>
+<g fill="#07080c"><ellipse cx="790" cy="630" rx="42" ry="34"/>
+<rect x="770" y="580" width="16" height="50" rx="8"/><rect x="788" y="575" width="16" height="55" rx="8"/><rect x="806" y="582" width="15" height="48" rx="7"/></g>
+<path d="M1180 440 q70 130 0 260" stroke="#e6e9f0" stroke-width="6" fill="none" opacity="0.35"/><path d="M1270 380 q90 190 0 380" stroke="#e6e9f0" stroke-width="5" fill="none" opacity="0.29"/><path d="M1360 320 q110 250 0 500" stroke="#e6e9f0" stroke-width="4" fill="none" opacity="0.23"/><path d="M1450 260 q130 310 0 620" stroke="#e6e9f0" stroke-width="3" fill="none" opacity="0.17"/>
+<circle cx="400" cy="300" r="200" fill="#ffdf8a" opacity="0.2" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
