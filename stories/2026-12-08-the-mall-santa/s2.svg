@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="bwall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0a0c"/><stop offset="1" stop-color="#241a1e"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#120e12"/>
+<rect x="0" y="0" width="1920" height="840" fill="url(#bwall)"/>
+<g stroke="#0d0a0d" stroke-width="3" opacity="0.6"><line x1="0" y1="60" x2="1920" y2="60"/><line x1="0" y1="130" x2="1920" y2="130"/><line x1="0" y1="200" x2="1920" y2="200"/><line x1="0" y1="270" x2="1920" y2="270"/><line x1="0" y1="340" x2="1920" y2="340"/><line x1="0" y1="410" x2="1920" y2="410"/><line x1="0" y1="480" x2="1920" y2="480"/><line x1="0" y1="550" x2="1920" y2="550"/><line x1="0" y1="620" x2="1920" y2="620"/><line x1="0" y1="690" x2="1920" y2="690"/><line x1="0" y1="760" x2="1920" y2="760"/><line x1="0" y1="830" x2="1920" y2="830"/></g>
+<rect x="0" y="840" width="1920" height="240" fill="#0d0a0c"/>
+<line x1="960" y1="0" x2="960" y2="120" stroke="#050405" stroke-width="4"/>
+<path d="M940 120 h40 v30 h-40z" fill="#1a1416"/>
+<ellipse cx="960" cy="172" rx="24" ry="30" fill="#ffe2a8"/>
+<circle cx="960" cy="172" r="120" fill="#ffb54a" opacity="0.55" filter="url(#blur30)"/>
+<polygon points="960,170 520,1080 1400,1080" fill="#ffb54a" opacity="0.05"/>
+<rect x="900" y="250" width="120" height="16" fill="#2a2024"/>
+<circle cx="960" cy="258" r="9" fill="#6d5a4a"/>
+<path d="M960 262 q0 24 -16 30" stroke="#8a8a90" stroke-width="5" fill="none"/>
+<path d="M960 296 L800 360 L1120 360 Z" fill="none" stroke="#6d6a70" stroke-width="6"/>
+<path d="M820 360 C790 420 770 560 780 720 L1140 720 C1150 560 1130 420 1100 360 Q960 330 820 360Z" fill="#b3202a"/>
+<path d="M820 360 C790 420 770 560 780 720 L840 720 C830 560 840 420 860 360 Z" fill="#6e1018" opacity="0.7"/>
+<path d="M940 360 L960 720 L980 360 Z" fill="#e8e2dc" opacity="0.9"/>
+<rect x="780" y="580" width="360" height="40" fill="#0a0809"/>
+<rect x="935" y="576" width="50" height="48" fill="none" stroke="#c9a24a" stroke-width="6"/>
+<rect x="780" y="700" width="360" height="30" rx="8" fill="#e8e2dc"/>
+<path d="M820 360 C770 380 740 460 730 560 L770 600 C780 500 800 430 830 400Z" fill="#b3202a"/>
+<path d="M1100 360 C1150 380 1180 460 1190 560 L1150 600 C1140 500 1120 430 1090 400Z" fill="#b3202a"/>
+<path d="M880 200 C900 120 1010 120 1050 180 C1090 210 1110 240 1130 280 L1110 300 C1080 270 1060 250 1040 240 L880 250 Z" fill="#b3202a" transform="translate(-40 -10)"/>
+<circle cx="1100" cy="300" r="20" fill="#e8e2dc" transform="translate(-40 -10)"/>
+<rect x="830" y="236" width="190" height="26" rx="12" fill="#e8e2dc" transform="translate(-40 -10)"/>
+<g transform="rotate(-6 1040 470)">
+<rect x="975" y="420" width="140" height="100" fill="#e6dcc2"/>
+<rect x="975" y="420" width="140" height="100" fill="#ffb54a" opacity="0.12"/>
+<circle cx="1045" cy="428" r="6" fill="#7a1a1a"/>
+<text x="1045" y="465" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="24" fill="#2a1a14">NEVER</text>
+<text x="1045" y="498" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="24" fill="#2a1a14">ASK.</text>
+</g>
+<g fill="#050405">
+<path d="M860 840 L860 760 Q860 740 880 740 L930 740 L930 820 L990 830 L990 850 L860 850Z"/>
+<path d="M1000 840 L1000 760 Q1000 740 1020 740 L1070 740 L1070 820 L1130 830 L1130 850 L1000 850Z"/>
+</g>
+<ellipse cx="960" cy="900" rx="1250" ry="70" fill="#8a7f8f" opacity="0.08" filter="url(#blur60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

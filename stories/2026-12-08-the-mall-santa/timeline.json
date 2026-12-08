@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.641,
+   "text": "I play Santa at the mall, and the man who wore the suit before me left one rule."
+  },
+  {
+   "i": 1,
+   "start": 9.241,
+   "end": 16.367,
+   "text": "After closing, if a child is still waiting in line... take the picture. But never ask what they want for Christmas."
+  },
+  {
+   "i": 2,
+   "start": 17.167,
+   "end": 21.903,
+   "text": "I figured he meant the parents. Nobody wants Santa promising a pony."
+  },
+  {
+   "i": 3,
+   "start": 22.803,
+   "end": 29.843,
+   "text": "Then, one night in December, the music stopped, the lights went down... and a little girl was standing at the velvet rope."
+  },
+  {
+   "i": 4,
+   "start": 30.543,
+   "end": 34.447,
+   "text": "No parents. No coat. Snow melting on her shoes."
+  },
+  {
+   "i": 5,
+   "start": 35.447,
+   "end": 39.052,
+   "text": "She climbed onto my knee. She weighed nothing at all."
+  },
+  {
+   "i": 6,
+   "start": 40.352,
+   "end": 44.192,
+   "text": "I smiled for the camera, and the words just slipped out."
+  },
+  {
+   "i": 7,
+   "start": 44.592,
+   "end": 47.813,
+   "text": "And what do you want for Christmas, sweetheart?"
+  },
+  {
+   "i": 8,
+   "start": 49.413,
+   "end": 53.659,
+   "text": "She leaned in close. Her breath was colder than the parking lot."
+  },
+  {
+   "i": 9,
+   "start": 54.359,
+   "end": 59.799,
+   "text": "The last Santa asked me that too. I told him... I wanted a Santa of my own."
+  },
+  {
+   "i": 10,
+   "start": 61.399,
+   "end": 65.751,
+   "text": "Then she hopped down, and walked off into the dark between the stores."
+  },
+  {
+   "i": 11,
+   "start": 67.051,
+   "end": 73.984,
+   "text": "This morning, I went through the camera's memory card... and found the last photo from the night the old Santa quit."
+  },
+  {
+   "i": 12,
+   "start": 74.984,
+   "end": 78.355,
+   "text": "It's her, in the big red chair. Smiling."
+  },
+  {
+   "i": 13,
+   "start": 79.955,
+   "end": 82.792,
+   "text": "And he's the one sitting on her knee."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "room",
+   "start": 3.5,
+   "end": 8.991
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 8.991,
+   "end": 22.553
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "drone",
+   "start": 22.553,
+   "end": 35.197
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 980,
+   "bed": "drone",
+   "start": 35.197,
+   "end": 49.163
+  },
+  {
+   "id": "s5",
+   "from_line": 8,
+   "cx": 1000,
+   "bed": "drone_rise",
+   "start": 49.163,
+   "end": 61.149
+  },
+  {
+   "id": "s6",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "wind",
+   "start": 61.149,
+   "end": 66.801
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "room",
+   "start": 66.801,
+   "end": 74.734
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 74.734,
+   "end": 80.855,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 0.9
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 80.855,
+   "end": 83.19200000000001,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 83.19200000000001,
+   "end": 86.992
+  }
+ ],
+ "total": 86.992
+}
