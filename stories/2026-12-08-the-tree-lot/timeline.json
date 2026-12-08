@@ -1,0 +1,174 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.855,
+   "text": "Every December, I guard a Christmas tree lot at night, from a little trailer by the road."
+  },
+  {
+   "i": 1,
+   "start": 9.455,
+   "end": 16.921,
+   "text": "The old owner left me one rule. Count the trees before bed. If there's ever one more in the morning... don't cut the twine."
+  },
+  {
+   "i": 2,
+   "start": 17.821,
+   "end": 24.392,
+   "text": "The first night, I counted two hundred and twelve. All wrapped tight in white netting, leaning on the fence."
+  },
+  {
+   "i": 3,
+   "start": 24.992,
+   "end": 28.213,
+   "text": "The next morning... two hundred and thirteen."
+  },
+  {
+   "i": 4,
+   "start": 29.613,
+   "end": 36.653,
+   "text": "The new one stood at the back. Taller than the rest. Wrapped so tight it looked like someone standing very, very still."
+  },
+  {
+   "i": 5,
+   "start": 37.453,
+   "end": 39.181,
+   "text": "I left it alone."
+  },
+  {
+   "i": 6,
+   "start": 40.481,
+   "end": 46.028,
+   "text": "But every morning, there was one more. And every new one stood a little closer to my trailer."
+  },
+  {
+   "i": 7,
+   "start": 46.828,
+   "end": 53.548,
+   "text": "Last night, around three, I heard the netting creak outside my window... like something breathing in. Slowly."
+  },
+  {
+   "i": 8,
+   "start": 55.148,
+   "end": 60.14,
+   "text": "This morning, I found the old owner's count book, in a drawer in the trailer."
+  },
+  {
+   "i": 9,
+   "start": 60.74,
+   "end": 65.604,
+   "text": "Every page, the numbers went up. Two-twelve. Two-thirteen. Two-fourteen."
+  },
+  {
+   "i": 10,
+   "start": 66.504,
+   "end": 70.899,
+   "text": "The last page just said... I cut the twine. I had to know."
+  },
+  {
+   "i": 11,
+   "start": 72.499,
+   "end": 76.211,
+   "text": "So I went out to that first tall tree, by the fence."
+  },
+  {
+   "i": 12,
+   "start": 77.611,
+   "end": 81.749,
+   "text": "Under the netting, at the very bottom... it's wearing his boots."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 9.205
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 9.205,
+   "end": 17.571
+  },
+  {
+   "id": "s3",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "wind",
+   "start": 17.571,
+   "end": 24.742
+  },
+  {
+   "id": "s4",
+   "from_line": 3,
+   "cx": 965,
+   "bed": "drone",
+   "start": 24.742,
+   "end": 40.231
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 40.231,
+   "end": 46.578
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 46.578,
+   "end": 54.898
+  },
+  {
+   "id": "s7",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "room",
+   "start": 54.898,
+   "end": 72.249
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 965,
+   "bed": "wind",
+   "start": 72.249,
+   "end": 79.01100000000001,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 12,
+    "edge": "start",
+    "offset": 1.4
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 79.01100000000001,
+   "end": 82.149,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 82.149,
+   "end": 85.949
+  }
+ ],
+ "total": 85.949
+}
