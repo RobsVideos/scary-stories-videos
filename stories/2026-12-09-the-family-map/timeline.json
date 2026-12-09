@@ -1,0 +1,167 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.769,
+   "text": "My family shares our locations on an app, and my mom made one rule about it."
+  },
+  {
+   "i": 1,
+   "start": 9.369,
+   "end": 14.532,
+   "text": "If the map ever shows one of us at home when we're not... don't call out their name."
+  },
+  {
+   "i": 2,
+   "start": 15.532,
+   "end": 21.633,
+   "text": "I thought it was a joke. Then came the night my brother's team had an away game, three hours north."
+  },
+  {
+   "i": 3,
+   "start": 22.333,
+   "end": 27.155,
+   "text": "Mom and Dad were at a dinner party across town. I was home alone."
+  },
+  {
+   "i": 4,
+   "start": 27.955,
+   "end": 33.075,
+   "text": "Around ten, I opened the app. Mom and Dad, across town. Me, at home."
+  },
+  {
+   "i": 5,
+   "start": 33.675,
+   "end": 37.813,
+   "text": "And my brother's little face... sitting right on top of mine."
+  },
+  {
+   "i": 6,
+   "start": 39.013,
+   "end": 41.851,
+   "text": "Upstairs, the shower turned on."
+  },
+  {
+   "i": 7,
+   "start": 44.451,
+   "end": 48.099,
+   "text": "His name was already in my mouth. I swallowed it."
+  },
+  {
+   "i": 8,
+   "start": 49.699,
+   "end": 52.835,
+   "text": "Instead, I texted him. Where are you?"
+  },
+  {
+   "i": 9,
+   "start": 54.235,
+   "end": 59.568,
+   "text": "He sent a photo right away. The dark bus. His whole team asleep around him."
+  },
+  {
+   "i": 10,
+   "start": 60.568,
+   "end": 66.157,
+   "text": "The shower shut off. Wet footsteps crossed the hall... and stopped at the top of the stairs."
+  },
+  {
+   "i": 11,
+   "start": 68.357,
+   "end": 71.877,
+   "text": "Then my phone buzzed again. A text from Mom."
+  },
+  {
+   "i": 12,
+   "start": 73.277,
+   "end": 77.757,
+   "text": "Sweetie, why does the map say you're home? You're sitting right here next to me."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "room",
+   "start": 3.5,
+   "end": 15.282
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 1000,
+   "bed": "wind",
+   "start": 15.282,
+   "end": 22.083
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 22.083,
+   "end": 27.705
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 27.705,
+   "end": 38.763
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "rain",
+   "start": 38.763,
+   "end": 49.449
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "rain",
+   "start": 49.449,
+   "end": 60.318
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 60.318,
+   "end": 68.107
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "room",
+   "start": 68.107,
+   "end": 73.027
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 73.027,
+   "end": 78.15700000000001
+  },
+  {
+   "id": "_end",
+   "start": 78.15700000000001,
+   "end": 81.95700000000001
+  }
+ ],
+ "total": 81.95700000000001
+}

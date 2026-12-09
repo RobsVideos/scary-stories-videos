@@ -1,0 +1,44 @@
+{
+ "title": "The Family Map",
+ "slug": "2026-12-09-the-family-map",
+ "hook": "My family shares our locations on an app. Mom's one rule: if the map ever shows one of us at home when we're not... don't call out their name.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "My family shares our locations on an app, and my mom made one rule about it.",
+  "If the map ever shows one of us at home when we're not... don't call out their name.",
+  "I thought it was a joke. Then came the night my brother's team had an away game, three hours north.",
+  "Mom and Dad were at a dinner party across town. I was home alone.",
+  "Around ten, I opened the app. Mom and Dad, across town. Me, at home.",
+  "And my brother's little face... sitting right on top of mine.",
+  "Upstairs, the shower turned on.",
+  "His name was already in my mouth. I swallowed it.",
+  "Instead, I texted him. Where are you?",
+  "He sent a photo right away. The dark bus. His whole team asleep around him.",
+  "The shower shut off. Wet footsteps crossed the hall... and stopped at the top of the stairs.",
+  "Then my phone buzzed again. A text from Mom.",
+  "Sweetie, why does the map say you're home? You're sitting right here next to me."
+ ],
+ "pauses": {"0": 0.6, "1": 1.0, "2": 0.7, "3": 0.8, "4": 0.6, "5": 1.2, "6": 2.6, "7": 1.6, "8": 1.4, "9": 1.0, "10": 2.2, "11": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "room"},
+  {"id": "s2", "from_line": 2, "cx": 1000, "bed": "wind"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "wind"},
+  {"id": "s4", "from_line": 4, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 6, "cx": 960, "bed": "rain"},
+  {"id": "s6", "from_line": 8, "cx": 960, "bed": "rain"},
+  {"id": "s7", "from_line": 10, "cx": 960, "bed": "drone_rise"},
+  {"id": "s8", "from_line": 11, "cx": 960, "bed": "room"},
+  {"id": "s9", "from_line": 12, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "phone", "at": {"line": 4, "edge": "start", "offset": -0.4}, "dur": 0.5, "gain": -4},
+  {"sfx": "heartbeat", "at": {"line": 7, "edge": "start", "offset": 0.0}, "dur": 5.0},
+  {"sfx": "phone", "at": {"line": 9, "edge": "start", "offset": -0.4}, "dur": 0.5, "gain": -4},
+  {"sfx": "footsteps", "at": {"line": 10, "edge": "start", "offset": 1.4}, "dur": 3.2, "every": 0.7},
+  {"sfx": "creak", "at": {"line": 10, "edge": "end", "offset": 0.2}, "dur": 1.4},
+  {"sfx": "phone", "at": {"line": 11, "edge": "start", "offset": 0.6}, "dur": 0.5, "gain": -2}
+ ],
+ "end_card": ["If the map says", "they're home...", "don't say their name."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}
