@@ -1,0 +1,184 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 8.087,
+   "text": "The old caretaker handed me the church keys and gave me one rule."
+  },
+  {
+   "i": 1,
+   "start": 8.687,
+   "end": 14.895,
+   "text": "If you ever hear the organ after you lock up... walk away. And whatever you do, don't sing along."
+  },
+  {
+   "i": 2,
+   "start": 15.795,
+   "end": 20.808,
+   "text": "I laughed. That organ hadn't played in twenty years. Half its pipes were missing."
+  },
+  {
+   "i": 3,
+   "start": 21.608,
+   "end": 27.219,
+   "text": "Then, on the Sunday before Christmas, I locked the front doors... and it started to play."
+  },
+  {
+   "i": 4,
+   "start": 28.419,
+   "end": 32.173,
+   "text": "Low. Slow. A hymn I hadn't heard since I was a kid."
+  },
+  {
+   "i": 5,
+   "start": 32.973,
+   "end": 36.152,
+   "text": "The one they played at my father's funeral."
+  },
+  {
+   "i": 6,
+   "start": 37.452,
+   "end": 42.871,
+   "text": "I stood on the steps in the snow, keys in my fist, telling myself to walk away."
+  },
+  {
+   "i": 7,
+   "start": 43.471,
+   "end": 47.353,
+   "text": "But I knew every word. And my lips were already moving."
+  },
+  {
+   "i": 8,
+   "start": 49.553,
+   "end": 51.111,
+   "text": "The organ stopped."
+  },
+  {
+   "i": 9,
+   "start": 53.111,
+   "end": 57.761,
+   "text": "Inside, the whole church went quiet... like something was listening."
+  },
+  {
+   "i": 10,
+   "start": 58.961,
+   "end": 61.521,
+   "text": "I ran, and I didn't look back."
+  },
+  {
+   "i": 11,
+   "start": 62.721,
+   "end": 66.967,
+   "text": "This morning, the caretaker called me. His voice was shaking."
+  },
+  {
+   "i": 12,
+   "start": 67.867,
+   "end": 71.621,
+   "text": "He said one of the missing pipes was back in its place..."
+  },
+  {
+   "i": 13,
+   "start": 72.621,
+   "end": 75.544,
+   "text": "With my name scratched into the brass."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1080,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 15.545
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 1000,
+   "bed": "room",
+   "start": 15.545,
+   "end": 21.358
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "wind",
+   "start": 21.358,
+   "end": 28.169
+  },
+  {
+   "id": "s4",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "drone",
+   "start": 28.169,
+   "end": 37.202
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "wind",
+   "start": 37.202,
+   "end": 49.303
+  },
+  {
+   "id": "s6",
+   "from_line": 8,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 49.303,
+   "end": 58.711
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 1060,
+   "bed": "wind",
+   "start": 58.711,
+   "end": 62.471
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "room",
+   "start": 62.471,
+   "end": 67.617
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 67.617,
+   "end": 72.371,
+   "fade_out": false
+  },
+  {
+   "id": "s9b",
+   "from_line": 13,
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 72.371,
+   "end": 75.944,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 75.944,
+   "end": 79.744
+  }
+ ],
+ "total": 79.744
+}
