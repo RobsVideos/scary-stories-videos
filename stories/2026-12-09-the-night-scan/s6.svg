@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#06090a"/>
+<!-- perspective corridor -->
+<path d="M360 0 L880 380 L1040 380 L1560 0 Z" fill="#141c1c"/>
+<path d="M360 1080 L880 640 L1040 640 L1560 1080 Z" fill="#1a2222"/>
+<path d="M360 0 L880 380 L880 640 L360 1080 Z" fill="#0f1515"/>
+<path d="M1560 0 L1040 380 L1040 640 L1560 1080 Z" fill="#0d1313"/>
+<!-- ceiling lights -->
+<rect x="830.0" y="60" width="260" height="26" fill="#cfeee2" opacity="0.85"/><rect x="875.0" y="200" width="170" height="16" fill="#cfeee2" opacity="0.75"/><rect x="905.0" y="290" width="110" height="10" fill="#cfeee2" opacity="0.5"/><rect x="925.0" y="345" width="70" height="6" fill="#cfeee2" opacity="0.3"/>
+<circle cx="960" cy="80" r="160" fill="#bff2e6" opacity="0.25" filter="url(#blur30)"/>
+<!-- double doors at the end -->
+<rect x="895" y="450" width="130" height="190" fill="#1f2a2a"/>
+<line x1="960" y1="450" x2="960" y2="640" stroke="#0b1010" stroke-width="4"/>
+<rect x="912" y="480" width="34" height="40" fill="#8fb3a8" opacity="0.5"/><rect x="974" y="480" width="34" height="40" fill="#8fb3a8" opacity="0.5"/>
+<rect x="915" y="410" width="90" height="28" fill="#0c1212"/>
+<text x="960" y="431" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" letter-spacing="2" fill="#bcd6cf">MORGUE</text>
+<!-- covered gurney -->
+<rect x="700" y="820" width="520" height="16" fill="#3a4242"/>
+<line x1="740" y1="836" x2="740" y2="960" stroke="#2a3030" stroke-width="10"/><line x1="1180" y1="836" x2="1180" y2="960" stroke="#2a3030" stroke-width="10"/>
+<circle cx="740" cy="970" r="14" fill="#151a1a"/><circle cx="1180" cy="970" r="14" fill="#151a1a"/>
+<path d="M690 825 Q700 760 760 750 Q800 700 860 735 Q980 760 1100 755 Q1200 750 1230 825 L1240 860 L680 860 Z" fill="#d7e2df"/>
+<path d="M690 825 Q700 760 760 750 Q800 700 860 735 Q980 760 1100 755 Q1200 750 1230 825" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.5"/>
+<path d="M760 760 Q800 790 860 740" stroke="#9aaaa6" stroke-width="4" fill="none"/>
+<!-- toe tag -->
+<line x1="1215" y1="830" x2="1250" y2="880" stroke="#9aaaa6" stroke-width="3"/>
+<rect x="1235" y="875" width="40" height="26" fill="#e6dcc0" transform="rotate(20 1255 888)"/>
+<circle cx="960" cy="800" r="260" fill="#bff2e6" opacity="0.12" filter="url(#blur30)"/>
+<ellipse cx="960" cy="980" rx="1250" ry="110" fill="#8fb3a8" opacity="0.08" filter="url(#blur60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

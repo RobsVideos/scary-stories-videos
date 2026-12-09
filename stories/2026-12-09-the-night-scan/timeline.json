@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.596,
+   "text": "I take X-rays at a small hospital, on the night shift."
+  },
+  {
+   "i": 1,
+   "start": 8.196,
+   "end": 13.956,
+   "text": "The tech who trained me left one rule, taped inside the closet where we keep the lead aprons."
+  },
+  {
+   "i": 2,
+   "start": 14.456,
+   "end": 20.088,
+   "text": "If a film ever shows a hand that isn't the patient's... don't tell them. Just send them home."
+  },
+  {
+   "i": 3,
+   "start": 21.088,
+   "end": 25.952,
+   "text": "For two years, every film was normal. Bones. Shadows. Nothing else."
+  },
+  {
+   "i": 4,
+   "start": 26.652,
+   "end": 31.516,
+   "text": "Then, one icy night in January, a man came in with a hurt shoulder."
+  },
+  {
+   "i": 5,
+   "start": 32.116,
+   "end": 36.596,
+   "text": "I took the picture from behind the glass, and it came up on my screen."
+  },
+  {
+   "i": 6,
+   "start": 37.796,
+   "end": 43.492,
+   "text": "His shoulder. His collarbone. And resting on top of them... five long, thin fingers."
+  },
+  {
+   "i": 7,
+   "start": 45.692,
+   "end": 50.001,
+   "text": "He smiled through the window and asked if everything looked okay."
+  },
+  {
+   "i": 8,
+   "start": 50.801,
+   "end": 53.617,
+   "text": "I said yes. I sent him home."
+  },
+  {
+   "i": 9,
+   "start": 55.017,
+   "end": 59.391,
+   "text": "Three days later, I saw his name again... on the list for the morgue."
+  },
+  {
+   "i": 10,
+   "start": 60.991,
+   "end": 65.279,
+   "text": "Tonight, I slipped on the ice in the parking lot and hurt my wrist."
+  },
+  {
+   "i": 11,
+   "start": 65.879,
+   "end": 71.361,
+   "text": "So I stayed late, laid my hand on the plate, and x-rayed it myself. Alone."
+  },
+  {
+   "i": 12,
+   "start": 72.961,
+   "end": 75.052,
+   "text": "The bones were fine."
+  },
+  {
+   "i": 13,
+   "start": 76.452,
+   "end": 79.929,
+   "text": "But on the screen... someone was holding my hand."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 7.946
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 7.946,
+   "end": 26.402
+  },
+  {
+   "id": "s3",
+   "from_line": 4,
+   "cx": 960,
+   "bed": "room",
+   "start": 26.402,
+   "end": 37.546
+  },
+  {
+   "id": "s4",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 37.546,
+   "end": 45.442
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 45.442,
+   "end": 54.767
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 54.767,
+   "end": 60.741
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "room",
+   "start": 60.741,
+   "end": 72.711
+  },
+  {
+   "id": "s8",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone",
+   "start": 72.711,
+   "end": 77.852,
+   "fade_out": false
+  },
+  {
+   "id": "s8b",
+   "at": {
+    "line": 13,
+    "edge": "start",
+    "offset": 1.4
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 77.852,
+   "end": 80.32900000000001,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 80.32900000000001,
+   "end": 84.129
+  }
+ ],
+ "total": 84.129
+}

@@ -1,0 +1,45 @@
+{
+ "title": "The Night Scan",
+ "slug": "2026-12-09-the-night-scan",
+ "hook": "I take X-rays on the night shift. One rule: if a film ever shows a hand that isn't the patient's... don't tell them.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "I take X-rays at a small hospital, on the night shift.",
+  "The tech who trained me left one rule, taped inside the closet where we keep the lead aprons.",
+  "If a film ever shows a hand that isn't the patient's... don't tell them. Just send them home.",
+  "For two years, every film was normal. Bones. Shadows. Nothing else.",
+  "Then, one icy night in January, a man came in with a hurt shoulder.",
+  "I took the picture from behind the glass, and it came up on my screen.",
+  "His shoulder. His collarbone. And resting on top of them... five long, thin fingers.",
+  "He smiled through the window and asked if everything looked okay.",
+  "I said yes. I sent him home.",
+  "Three days later, I saw his name again... on the list for the morgue.",
+  "Tonight, I slipped on the ice in the parking lot and hurt my wrist.",
+  "So I stayed late, laid my hand on the plate, and x-rayed it myself. Alone.",
+  "The bones were fine.",
+  "But on the screen... someone was holding my hand."
+ ],
+ "pauses": {"0": 0.6, "1": 0.5, "2": 1.0, "3": 0.7, "4": 0.6, "5": 1.2, "6": 2.2, "7": 0.8, "8": 1.4, "9": 1.6, "10": 0.6, "11": 1.6, "12": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 1, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 4, "cx": 960, "bed": "room"},
+  {"id": "s4", "from_line": 6, "cx": 960, "bed": "drone"},
+  {"id": "s5", "from_line": 7, "cx": 960, "bed": "drone_rise"},
+  {"id": "s6", "from_line": 9, "cx": 960, "bed": "drone_deep"},
+  {"id": "s7", "from_line": 10, "cx": 960, "bed": "room"},
+  {"id": "s8", "from_line": 12, "cx": 960, "bed": "drone"},
+  {"id": "s8b", "at": {"line": 13, "edge": "start", "offset": 1.4}, "cx": 960, "bed": "drone_deep", "cut": true}
+ ],
+ "events": [
+  {"sfx": "footsteps", "at": {"line": 4, "edge": "start", "offset": 0.4}, "dur": 4.0, "every": 0.7, "pan": -0.3},
+  {"sfx": "monitor", "at": {"line": 5, "edge": "start", "offset": 0.8}, "dur": 3.0, "pan": 0.35},
+  {"sfx": "hit", "at": {"line": 6, "edge": "end", "offset": 0.1}},
+  {"sfx": "heartbeat", "at": {"line": 7, "edge": "start", "offset": 0.0}, "dur": 6.5, "every": 0.9},
+  {"sfx": "riser", "at": {"line": 11, "edge": "start", "offset": 1.0}, "dur": 6.0},
+  {"sfx": "hit", "at": {"line": 13, "edge": "start", "offset": 1.4}}
+ ],
+ "end_card": ["If the film shows", "an extra hand...", "don't look at your own."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#fyp"]
+}

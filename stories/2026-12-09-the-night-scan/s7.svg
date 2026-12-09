@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><radialGradient id="room7" cx="950" cy="560" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2b3f3f"/><stop offset="1" stop-color="#050708"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="#050708"/>
+<rect x="0" y="0" width="1920" height="1080" fill="url(#room7)"/>
+<!-- tube head -->
+<rect x="930" y="0" width="40" height="260" fill="#1a2224"/>
+<rect x="850" y="250" width="200" height="120" rx="14" fill="#263235"/>
+<rect x="900" y="370" width="100" height="20" fill="#11181a"/>
+<path d="M900 390 L1000 390 L1140 760 L760 760 Z" fill="#cfeee2" opacity="0.09"/>
+<circle cx="950" cy="390" r="50" fill="#cfeee2" opacity="0.6" filter="url(#blur30)"/>
+<!-- table + plate -->
+<path d="M420 760 L1500 760 L1620 1080 L300 1080 Z" fill="#1d2729"/>
+<rect x="760" y="720" width="380" height="80" rx="6" fill="#2f3d40"/>
+<rect x="780" y="730" width="340" height="60" fill="#3d4d50"/>
+<!-- my forearm + hand (silhouette, lit from above) -->
+<path d="M420 1080 L560 860 Q620 780 700 770 L880 750 Q920 742 940 752 L1060 735 Q1090 733 1088 750 Q1086 762 1060 766
+         L960 778 L1080 772 Q1104 772 1102 788 Q1098 800 1074 800 L960 804 L1060 808 Q1082 810 1078 826 Q1072 838 1050 836 L930 826
+         Q880 860 820 860 L700 870 Q640 900 600 1080 Z" fill="#0a0c0d"/>
+<path d="M700 770 L880 750 Q920 742 940 752 L1060 735" stroke="#9fc7bd" stroke-width="4" fill="none" opacity="0.6"/>
+<!-- red exposure light -->
+<circle cx="1050" cy="290" r="10" fill="#ff3b2f"/><circle cx="1050" cy="290" r="28" fill="#ff3b2f" opacity="0.7" filter="url(#blur30)"/>
+<!-- dark doorway, empty -->
+<rect x="1280" y="300" width="160" height="380" fill="#020303"/>
+<ellipse cx="960" cy="1000" rx="1250" ry="110" fill="#8fb3a8" opacity="0.06" filter="url(#blur60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

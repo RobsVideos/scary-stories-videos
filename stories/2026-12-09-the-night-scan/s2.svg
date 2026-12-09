@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><radialGradient id="bulb2" cx="960" cy="220" r="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffcf8a" stop-opacity="0.35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="#0c0b0d"/>
+<rect x="520" y="140" width="880" height="860" fill="#17151a"/>
+<rect x="520" y="140" width="880" height="860" fill="url(#bulb2)"/>
+<rect x="540" y="270" width="840" height="14" fill="#3a3530"/>
+<path d="M662 300 Q680 286 698 300" stroke="#8a8f98" stroke-width="6" fill="none"/><path d="M585 330 Q620 300 650 320 Q680 340 710 320 Q740 300 775 330 L785 800 Q680 830 575 800 Z" fill="#2a3247"/><path d="M585 330 Q620 300 650 320 Q680 340 710 320 Q740 300 775 330" stroke="#000" stroke-opacity="0.4" stroke-width="10" fill="none"/><path d="M650 320 Q680 360 710 320" fill="#06070a"/><rect x="620" y="560" width="120" height="16" rx="4" fill="#000" opacity="0.25"/><path d="M862 300 Q880 286 898 300" stroke="#8a8f98" stroke-width="6" fill="none"/><path d="M785 330 Q820 300 850 320 Q880 340 910 320 Q940 300 975 330 L985 800 Q880 830 775 800 Z" fill="#3a2a33"/><path d="M785 330 Q820 300 850 320 Q880 340 910 320 Q940 300 975 330" stroke="#000" stroke-opacity="0.4" stroke-width="10" fill="none"/><path d="M850 320 Q880 360 910 320" fill="#06070a"/><rect x="820" y="560" width="120" height="16" rx="4" fill="#000" opacity="0.25"/>
+<!-- note taped to inside of door, right -->
+<g transform="rotate(4 1180 520)">
+<rect x="1060" y="380" width="240" height="300" fill="#e6dcc0"/>
+<rect x="1060" y="380" width="240" height="300" fill="#fff3cf" opacity="0.25" filter="url(#blur8)"/>
+<rect x="1130" y="364" width="100" height="34" fill="#cfc9b8" opacity="0.75"/>
+<g stroke="#3a2c22" stroke-width="5" stroke-linecap="round" opacity="0.8">
+<path d="M1090 430 q20 -6 40 0 t40 0 t40 0 t40 0"/>
+<path d="M1090 470 q20 -6 40 0 t40 0 t40 0"/>
+<path d="M1090 510 q20 -6 40 0 t40 0 t40 0 t40 0"/>
+<path d="M1090 550 q20 -6 40 0 t40 0"/>
+</g>
+<path d="M1100 600 q30 -40 60 0 q20 20 50 -6" stroke="#9a1a14" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1090 620 L1270 620" stroke="#9a1a14" stroke-width="5"/>
+</g>
+<!-- bulb -->
+<line x1="960" y1="140" x2="960" y2="190" stroke="#222" stroke-width="4"/>
+<circle cx="960" cy="200" r="14" fill="#ffd38a"/>
+<circle cx="960" cy="200" r="70" fill="#ffc76a" opacity="0.7" filter="url(#blur30)"/>
+<rect x="400" y="140" width="130" height="900" fill="#0a090b"/>
+<rect x="1390" y="140" width="130" height="900" fill="#0a090b"/>
+<rect x="520" y="980" width="880" height="100" fill="#0a090b"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
