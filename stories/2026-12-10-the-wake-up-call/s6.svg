@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#08080d"/>
+<rect x="0" y="0" width="1920" height="700" fill="#0e0f17"/>
+<!-- bathroom door ajar with light strip -->
+<rect x="1220" y="120" width="300" height="600" fill="#151520"/>
+<rect x="1230" y="130" width="30" height="580" fill="#e9eef6"/>
+<circle cx="1245" cy="420" r="120" fill="#dfe8ff" opacity="0.5" filter="url(#blur30)"/>
+<path d="M1230 710 L1120 1080 L1400 1080 L1260 710Z" fill="#dfe8ff" opacity="0.12"/>
+<rect x="1260" y="130" width="250" height="580" fill="#181722"/>
+<!-- tall darkness of the figure, legs emerging below -->
+<rect x="0" y="700" width="1920" height="380" fill="#130c0e"/>
+<path d="M860 0 L1060 0 L1050 430 L870 430Z" fill="#040306"/>
+<ellipse cx="960" cy="420" rx="150" ry="90" fill="#040306" filter="url(#blur30)"/>
+<g fill="#9a978e">
+<path d="M890 420 L905 780 Q900 830 880 845 L850 860 Q842 872 870 872 L930 868 Q945 860 940 830 L935 780 L930 420Z"/>
+<path d="M1010 420 L1020 770 Q1030 820 1050 840 L1090 858 Q1098 872 1070 872 L1010 868 Q995 860 995 830 L985 780 L970 420Z"/>
+</g>
+<g fill="#5e5c56" opacity="0.7"><path d="M905 420 L918 780 L930 420Z"/><path d="M985 420 L998 780 L1010 420Z"/></g>
+<ellipse cx="960" cy="875" rx="170" ry="16" fill="#000" opacity="0.6"/>
+<!-- wet footprints trail toward the bathroom -->
+<ellipse cx="1140" cy="900" rx="22" ry="11" fill="#6f7d96" opacity="0.35"/><ellipse cx="1200" cy="960" rx="22" ry="11" fill="#6f7d96" opacity="0.35"/><ellipse cx="1180" cy="1020" rx="22" ry="11" fill="#6f7d96" opacity="0.35"/><ellipse cx="760" cy="930" rx="22" ry="11" fill="#6f7d96" opacity="0.35"/><ellipse cx="680" cy="1000" rx="22" ry="11" fill="#6f7d96" opacity="0.35"/>
+<!-- bed edge in foreground -->
+<path d="M0 760 L520 740 Q560 900 540 1080 L0 1080Z" fill="#2b2230"/>
+<path d="M0 760 L520 740 L530 790 L0 815Z" fill="#43364f"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

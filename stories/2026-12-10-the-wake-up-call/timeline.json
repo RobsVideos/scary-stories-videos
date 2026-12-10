@@ -1,0 +1,167 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 10.54,
+   "text": "The motel clerk handed me a key, and one rule. If you get a wake-up call you didn't ask for... don't get out of bed."
+  },
+  {
+   "i": 1,
+   "start": 11.14,
+   "end": 14.639,
+   "text": "Not until sunrise. No matter what it says."
+  },
+  {
+   "i": 2,
+   "start": 15.439,
+   "end": 21.241,
+   "text": "It was the last room on the highway, in the middle of a snowstorm. I laughed and took the key."
+  },
+  {
+   "i": 3,
+   "start": 21.841,
+   "end": 25.617,
+   "text": "At three in the morning, the phone on the nightstand rang."
+  },
+  {
+   "i": 4,
+   "start": 28.417,
+   "end": 34.327,
+   "text": "A woman's voice. Slow. Cheerful. Good morning. This is your wake-up call. Please get up now."
+  },
+  {
+   "i": 5,
+   "start": 35.127,
+   "end": 38.177,
+   "text": "I hung up. I stayed under the blanket."
+  },
+  {
+   "i": 6,
+   "start": 39.377,
+   "end": 44.988,
+   "text": "At three thirty, it rang again. Same voice. Please get up now... someone needs your bed."
+  },
+  {
+   "i": 7,
+   "start": 45.988,
+   "end": 49.487,
+   "text": "Then the bathroom faucet turned on... and off."
+  },
+  {
+   "i": 8,
+   "start": 51.087,
+   "end": 54.777,
+   "text": "Bare feet on the carpet. Slowly... circling the bed."
+  },
+  {
+   "i": 9,
+   "start": 56.177,
+   "end": 60.849,
+   "text": "I didn't move. I just watched the window, until it finally turned gray."
+  },
+  {
+   "i": 10,
+   "start": 61.849,
+   "end": 65.86,
+   "text": "At checkout, the clerk printed my bill, and stopped smiling."
+  },
+  {
+   "i": 11,
+   "start": 66.66,
+   "end": 71.503,
+   "text": "One wake-up call. Three a.m. Requested from room fourteen..."
+  },
+  {
+   "i": 12,
+   "start": 72.003,
+   "end": 76.205,
+   "text": "at ten forty-seven. An hour before I ever checked in."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 1010,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 15.189
+  },
+  {
+   "id": "s2",
+   "from_line": 2,
+   "cx": 960,
+   "bed": "wind",
+   "start": 15.189,
+   "end": 21.591
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "room",
+   "start": 21.591,
+   "end": 34.877
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 900,
+   "bed": "room",
+   "start": 34.877,
+   "end": 39.127
+  },
+  {
+   "id": "s5",
+   "from_line": 6,
+   "cx": 960,
+   "bed": "drone",
+   "start": 39.127,
+   "end": 45.738
+  },
+  {
+   "id": "s6",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 45.738,
+   "end": 55.927
+  },
+  {
+   "id": "s7",
+   "from_line": 9,
+   "cx": 960,
+   "bed": "room",
+   "start": 55.927,
+   "end": 61.599
+  },
+  {
+   "id": "s8",
+   "from_line": 10,
+   "cx": 960,
+   "bed": "drone",
+   "start": 61.599,
+   "end": 71.753
+  },
+  {
+   "id": "s9",
+   "from_line": 12,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 71.753,
+   "end": 76.605
+  },
+  {
+   "id": "_end",
+   "start": 76.605,
+   "end": 80.405
+  }
+ ],
+ "total": 80.405
+}

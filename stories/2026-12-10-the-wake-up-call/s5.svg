@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#08080d"/>
+<circle cx="960" cy="560" r="420" fill="#ff2a2a" opacity="0.08" filter="url(#blur30)"/>
+<rect x="300" y="700" width="1320" height="380" fill="#1d1512"/>
+<rect x="300" y="700" width="1320" height="30" fill="#2a1f19"/>
+<!-- phone body -->
+<path d="M640 720 L700 520 L1140 520 L1200 720Z" fill="#bdb6a6"/>
+<path d="M660 715 L712 540 L1128 540 L1180 715Z" fill="#cfc8b8"/>
+<!-- keypad -->
+<rect x="830" y="590" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/><rect x="894" y="590" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/><rect x="958" y="590" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/><rect x="830" y="624" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/><rect x="894" y="624" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/><rect x="958" y="624" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/><rect x="830" y="658" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/><rect x="894" y="658" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/><rect x="958" y="658" width="48" height="24" rx="5" fill="#ece6d8" stroke="#8a8476" stroke-width="2"/>
+<!-- handset -->
+<path d="M600 470 Q920 380 1240 470 L1225 520 Q1140 490 1120 520 L720 520 Q700 490 615 520Z" fill="#ddd6c6"/>
+<ellipse cx="660" cy="495" rx="70" ry="38" fill="#cbc4b4"/>
+<ellipse cx="1180" cy="495" rx="70" ry="38" fill="#cbc4b4"/>
+<!-- message light -->
+<circle cx="740" cy="650" r="16" fill="#ff2a2a"/>
+<circle cx="740" cy="650" r="60" fill="#ff2a2a" opacity="0.7" filter="url(#blur30)"/>
+<!-- ring lines -->
+<path d="M560 440 Q920 330 1280 440" stroke="#f0f2f8" stroke-width="7" fill="none" opacity="0.75"/><path d="M510 400 Q920 260 1330 400" stroke="#f0f2f8" stroke-width="7" fill="none" opacity="0.55"/><path d="M460 360 Q920 190 1380 360" stroke="#f0f2f8" stroke-width="7" fill="none" opacity="0.35"/>
+<!-- clock -->
+<rect x="1175" y="590" width="205" height="105" rx="10" fill="#0b0a0c" stroke="#1e1a1c" stroke-width="4"/>
+<text x="1277" y="664" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="62" fill="#ff2e2e">3:30</text>
+<circle cx="1277" cy="642" r="110" fill="#ff2020" opacity="0.45" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

@@ -1,0 +1,44 @@
+{
+ "title": "The Wake-Up Call",
+ "slug": "2026-12-10-the-wake-up-call",
+ "hook": "The motel clerk gave me one rule: if you get a wake-up call you didn't ask for... don't get out of bed.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "The motel clerk handed me a key, and one rule. If you get a wake-up call you didn't ask for... don't get out of bed.",
+  "Not until sunrise. No matter what it says.",
+  "It was the last room on the highway, in the middle of a snowstorm. I laughed and took the key.",
+  "At three in the morning, the phone on the nightstand rang.",
+  "A woman's voice. Slow. Cheerful. Good morning. This is your wake-up call. Please get up now.",
+  "I hung up. I stayed under the blanket.",
+  "At three thirty, it rang again. Same voice. Please get up now... someone needs your bed.",
+  "Then the bathroom faucet turned on... and off.",
+  "Bare feet on the carpet. Slowly... circling the bed.",
+  "I didn't move. I just watched the window, until it finally turned gray.",
+  "At checkout, the clerk printed my bill, and stopped smiling.",
+  "One wake-up call. Three a.m. Requested from room fourteen...",
+  "at ten forty-seven. An hour before I ever checked in."
+ ],
+ "pauses": {"1": 0.8, "2": 0.6, "3": 2.8, "4": 0.8, "5": 1.2, "6": 1.0, "7": 1.6, "8": 1.4, "9": 1.0, "10": 0.8, "11": 0.5},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 1010, "bed": "wind"},
+  {"id": "s2", "from_line": 2, "cx": 960, "bed": "wind"},
+  {"id": "s3", "from_line": 3, "cx": 960, "bed": "room"},
+  {"id": "s4", "from_line": 5, "cx": 900, "bed": "room"},
+  {"id": "s5", "from_line": 6, "cx": 960, "bed": "drone"},
+  {"id": "s6", "from_line": 7, "cx": 960, "bed": "drone_rise"},
+  {"id": "s7", "from_line": 9, "cx": 960, "bed": "room"},
+  {"id": "s8", "from_line": 10, "cx": 960, "bed": "drone"},
+  {"id": "s9", "from_line": 12, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "phone", "at": {"line": 3, "edge": "end", "offset": 0.2}, "dur": 2.6, "pan": 0.3},
+  {"sfx": "phone", "at": {"line": 6, "edge": "start", "offset": -0.2}, "dur": 2.0, "pan": 0.3},
+  {"sfx": "creak", "at": {"line": 7, "edge": "end", "offset": 0.2}, "dur": 1.2, "pan": 0.5},
+  {"sfx": "footsteps", "at": {"line": 8, "edge": "start", "offset": 0.1}, "dur": 4.5, "every": 0.8, "pan": -0.3},
+  {"sfx": "heartbeat", "at": {"line": 9, "edge": "start", "offset": 0.0}, "dur": 5.0, "every": 0.9},
+  {"sfx": "hit", "at": {"line": 12, "edge": "start", "offset": 0.0}}
+ ],
+ "end_card": ["If it calls", "you to get up...", "stay in bed."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#motel", "#fyp"]
+}
