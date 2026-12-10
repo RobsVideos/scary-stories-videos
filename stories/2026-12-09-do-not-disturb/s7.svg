@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#0b0707"/>
+<rect x="420" y="0" width="1080" height="700" fill="#1a110d"/>
+<rect x="470" y="40" width="980" height="300" fill="none" stroke="#0e0907" stroke-width="10"/>
+<rect x="470" y="400" width="980" height="260" fill="none" stroke="#0e0907" stroke-width="10"/>
+<text x="960" y="110" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="56" fill="#8a7143">214</text>
+<rect x="420" y="696" width="1080" height="12" fill="#030202"/>
+<rect x="0" y="708" width="1920" height="372" fill="#240c10"/>
+<circle cx="900" cy="620" r="300" fill="#e0322b" opacity="0.18" filter="url(#blur30)"/>
+<g transform="translate(800 360) rotate(-8)" opacity="1.0"><rect width="220" height="480" rx="10" fill="#c9b98f"/><rect x="8" y="8" width="204" height="464" rx="7" fill="none" stroke="#8c1c1c" stroke-width="3"/><circle cx="110.0" cy="75.2" r="57.2" fill="#000" opacity="0.85"/><rect x="104.0" y="0" width="12" height="67.2" fill="#000" opacity="0.85"/><g font-family="Inter, DejaVu Sans, sans-serif" font-weight="bold" font-size="37" fill="#2a0c0c" text-anchor="middle"><text x="110.0" y="249.60000000000002">DO NOT</text><text x="110.0" y="296.35">DISTURB</text></g><rect x="55.0" y="374.40000000000003" width="110.0" height="4" fill="#8c1c1c"/></g>
+<rect x="800" y="360" width="220" height="480" fill="#e0322b" opacity="0.08" transform="rotate(-8 800 360)"/>
+<g fill="#0a0709">
+<path d="M1240 1080 C1180 980 1100 900 1010 840 L930 790 q-24 -18 -6 -40 q18 -18 44 -2 L1040 790 L1000 700 q-10 -28 16 -36 q26 -6 36 20 L1110 760 C1160 820 1260 900 1360 1080 Z"/>
+</g>
+
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

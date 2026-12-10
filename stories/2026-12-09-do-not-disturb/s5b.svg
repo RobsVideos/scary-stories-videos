@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#0b0707"/>
+<rect x="200" y="0" width="1520" height="648" fill="#22160f"/>
+<rect x="260" y="40" width="1400" height="560" fill="none" stroke="#150d0a" stroke-width="12"/>
+<rect x="120" y="0" width="80" height="680" fill="#120c0a"/><rect x="1720" y="0" width="80" height="680" fill="#120c0a"/>
+<rect x="0" y="670" width="1920" height="410" fill="#2a0e13"/>
+<g stroke="#3d1820" stroke-width="3" opacity="0.6"><line x1="492" y1="670" x2="-600" y2="1080"/><line x1="534" y1="670" x2="-460" y2="1080"/><line x1="576" y1="670" x2="-320" y2="1080"/><line x1="618" y1="670" x2="-180" y2="1080"/><line x1="660" y1="670" x2="-40" y2="1080"/><line x1="702" y1="670" x2="100" y2="1080"/><line x1="744" y1="670" x2="240" y2="1080"/><line x1="786" y1="670" x2="380" y2="1080"/><line x1="828" y1="670" x2="520" y2="1080"/><line x1="870" y1="670" x2="660" y2="1080"/><line x1="912" y1="670" x2="800" y2="1080"/><line x1="954" y1="670" x2="940" y2="1080"/><line x1="996" y1="670" x2="1080" y2="1080"/><line x1="1038" y1="670" x2="1220" y2="1080"/><line x1="1080" y1="670" x2="1360" y2="1080"/><line x1="1122" y1="670" x2="1500" y2="1080"/><line x1="1164" y1="670" x2="1640" y2="1080"/><line x1="1206" y1="670" x2="1780" y2="1080"/><line x1="1248" y1="670" x2="1920" y2="1080"/><line x1="1290" y1="670" x2="2060" y2="1080"/><line x1="1332" y1="670" x2="2200" y2="1080"/><line x1="1374" y1="670" x2="2340" y2="1080"/><line x1="1416" y1="670" x2="2480" y2="1080"/></g>
+<rect x="200" y="648" width="1520" height="20" fill="#070505"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

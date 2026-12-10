@@ -1,0 +1,175 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 9.964,
+   "text": "I clean rooms at an old highway motel. The head housekeeper gave me one rule on my first day."
+  },
+  {
+   "i": 1,
+   "start": 10.564,
+   "end": 17.284,
+   "text": "If a Do Not Disturb sign ever slides out from under a door... skip that room. Don't knock. Don't say a word."
+  },
+  {
+   "i": 2,
+   "start": 18.184,
+   "end": 23.688,
+   "text": "Signs hang on the handle. That's how they work. I figured she was teasing the new girl."
+  },
+  {
+   "i": 3,
+   "start": 24.288,
+   "end": 27.979,
+   "text": "For eight months, every sign hung right where it should."
+  },
+  {
+   "i": 4,
+   "start": 28.779,
+   "end": 36.629,
+   "text": "Then last week, I pushed my cart past room two-fourteen... and a sign slid out across the carpet, and stopped against my shoe."
+  },
+  {
+   "i": 5,
+   "start": 38.029,
+   "end": 42.915,
+   "text": "Two-fourteen was empty. I'd cleaned it myself that morning, and locked it."
+  },
+  {
+   "i": 6,
+   "start": 43.715,
+   "end": 46.296,
+   "text": "I didn't knock. I didn't breathe."
+  },
+  {
+   "i": 7,
+   "start": 47.696,
+   "end": 54.352,
+   "text": "But in the thin line of light under the door, I saw two shadows. Feet. Standing right against the other side."
+  },
+  {
+   "i": 8,
+   "start": 55.352,
+   "end": 57.208,
+   "text": "Then the light went out."
+  },
+  {
+   "i": 9,
+   "start": 59.608,
+   "end": 65.517,
+   "text": "I skipped the room, like she said. When I told her, she just nodded. Good. The last girl knocked."
+  },
+  {
+   "i": 10,
+   "start": 66.517,
+   "end": 69.696,
+   "text": "I asked her what happened to the last girl."
+  },
+  {
+   "i": 11,
+   "start": 70.896,
+   "end": 76.101,
+   "text": "She looked down at the sign in my hand and said... who do you think keeps sliding them out?"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 690,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 10.314
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 1060,
+   "bed": "room",
+   "start": 10.314,
+   "end": 24.038
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 960,
+   "bed": "room",
+   "start": 24.038,
+   "end": 37.779
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 960,
+   "bed": "drone",
+   "start": 37.779,
+   "end": 47.446
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 47.446,
+   "end": 55.852,
+   "fade_out": false
+  },
+  {
+   "id": "s5b",
+   "at": {
+    "line": 8,
+    "edge": "start",
+    "offset": 0.5
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 55.852,
+   "end": 59.358,
+   "fade_in": false
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 1000,
+   "bed": "room",
+   "start": 59.358,
+   "end": 70.646
+  },
+  {
+   "id": "s7",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone",
+   "start": 70.646,
+   "end": 75.101,
+   "fade_out": false
+  },
+  {
+   "id": "s7b",
+   "at": {
+    "line": 11,
+    "edge": "end",
+    "offset": -1.0
+   },
+   "cx": 960,
+   "bed": "drone_deep",
+   "cut": true,
+   "start": 75.101,
+   "end": 76.501,
+   "fade_in": false
+  },
+  {
+   "id": "_end",
+   "start": 76.501,
+   "end": 80.301
+  }
+ ],
+ "total": 80.301
+}
