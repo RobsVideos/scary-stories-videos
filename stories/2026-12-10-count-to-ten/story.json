@@ -1,0 +1,42 @@
+{
+ "title": "Count to Ten",
+ "slug": "2026-12-10-count-to-ten",
+ "hook": "The twins' parents left me one rule for hide-and-seek: when you count... only count to ten. Never higher.",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "lines": [
+  "The parents had one rule for the night I babysat the twins.",
+  "Hide-and-seek is fine. But when you count... you only count to ten. Never higher.",
+  "It was underlined twice, right between bedtime and allergies.",
+  "By nine o'clock, the twins were begging for one more round. More time. Count to twenty, please.",
+  "So I closed my eyes in the hallway... and I counted to twenty.",
+  "The house went very quiet.",
+  "I found Lily behind the curtains. I found Sam under the stairs. Both of them were pale, and neither one would look at me.",
+  "That's when I heard it. From the dark closet at the end of the hall...",
+  "A small voice I had never heard before. Counting.",
+  "One... two... three...",
+  "Sam squeezed my hand so hard it hurt. You counted to twenty, he whispered. That means it gets a turn.",
+  "From the closet, the little voice said... nine... ten... and kept going.",
+  "Lily pulled me toward the stairs and whispered... Last time, it counted to a hundred. And nobody ever found the babysitter."
+ ],
+ "pauses": {"0": 0.6, "1": 0.8, "2": 0.7, "3": 0.6, "4": 2.6, "5": 1.6, "6": 0.8, "7": 0.7, "8": 0.9, "9": 1.8, "10": 1.0, "11": 1.4},
+ "scenes": [
+  {"id": "s1", "from_line": 0, "cx": 960, "bed": "wind"},
+  {"id": "s2", "from_line": 1, "cx": 960, "bed": "room"},
+  {"id": "s3", "from_line": 3, "cx": 900, "bed": "room"},
+  {"id": "s4", "from_line": 5, "cx": 1000, "bed": "drone"},
+  {"id": "s5", "from_line": 7, "cx": 960, "bed": "drone_rise"},
+  {"id": "s6", "from_line": 9, "cx": 900, "bed": "drone"},
+  {"id": "s7", "from_line": 10, "cx": 880, "bed": "drone_rise"},
+  {"id": "s8", "from_line": 11, "cx": 960, "bed": "drone_deep"}
+ ],
+ "events": [
+  {"sfx": "clock", "at": {"line": 4, "edge": "start", "offset": 0.3}, "dur": 7.0, "pan": 0.5},
+  {"sfx": "footsteps", "at": {"line": 4, "edge": "end", "offset": 0.2}, "dur": 2.2, "every": 0.45, "pan": -0.4, "gain": -6},
+  {"sfx": "heartbeat", "at": {"line": 6, "edge": "end", "offset": 0.0}, "dur": 5.0, "every": 0.9},
+  {"sfx": "whisper", "at": {"line": 9, "edge": "start", "offset": 0.0}, "dur": 3.0, "pan": 0.3},
+  {"sfx": "creak", "at": {"line": 11, "edge": "end", "offset": 0.2}, "dur": 1.6, "pan": 0.2}
+ ],
+ "end_card": ["When you count...", "only count", "to ten."],
+ "hashtags": ["#scarystories", "#horrorstories", "#creepy", "#scary", "#horrortok", "#babysitting", "#fyp"]
+}

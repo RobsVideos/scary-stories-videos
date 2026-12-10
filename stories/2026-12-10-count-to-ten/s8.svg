@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter></defs>
+<rect width="1920" height="1080" fill="#080505"/>
+<rect x="640" y="140" width="640" height="900" fill="#2a1c16"/>
+<rect x="670" y="170" width="580" height="870" fill="#020101"/>
+<circle cx="960" cy="700" r="300" fill="#8a1414" opacity="0.5" filter="url(#blur30)"/>
+<g stroke="#1a1010" stroke-width="7" fill="none">
+<line x1="680" y1="300" x2="1240" y2="300"/>
+<path d="M760 300 l-30 40 h60z"/><path d="M900 300 l-30 40 h60z"/><path d="M1080 300 l-30 40 h60z"/></g>
+<rect x="720" y="340" width="70" height="230" rx="16" fill="#120a0a"/>
+<rect x="1060" y="340" width="90" height="200" rx="16" fill="#120a0a"/>
+<g fill="#000"><circle cx="960" cy="708" r="48"/><path d="M902 789 Q960 735 1018 789 L1028 898 L1001 898 L1001 1000 L967 1000 L960 925 L953 1000 L919 1000 L919 898 L892 898 Z"/><path d="M912 708 Q898 803 931 812 L989 812 Q1022 803 1008 708 Z"/></g>
+<g fill="#ff3b2f"><circle cx="945.0" cy="712" r="6"/><circle cx="975.0" cy="712" r="6"/></g><g fill="#ff3b2f" opacity="0.6" filter="url(#blur8)"><circle cx="945.0" cy="712" r="15.0"/><circle cx="975.0" cy="712" r="15.0"/></g>
+<polygon points="200,140 640,170 640,1040 200,1080" fill="#3a271c"/>
+<polygon points="230,200 600,220 600,560 230,560" fill="none" stroke="#24170f" stroke-width="8"/>
+<polygon points="230,620 600,620 600,980 230,1010" fill="none" stroke="#24170f" stroke-width="8"/>
+<rect x="0" y="0" width="200" height="1080" fill="#110b0a"/>
+<rect x="1280" y="0" width="640" height="1080" fill="#120c0b"/>
+<rect x="0" y="1040" width="1920" height="40" fill="#1d130e"/>
+<polygon points="670,1040 1250,1040 1500,1080 420,1080" fill="#8a1414" opacity="0.25"/>
+<ellipse cx="960" cy="1000" rx="1250" ry="110" fill="#5a2020" opacity="0.15" filter="url(#blur60)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

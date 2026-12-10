@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="door6" x1="0" x2="1"><stop offset="0" stop-color="#2a1b13"/><stop offset="1" stop-color="#4a3122"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#0f0a09"/>
+<rect x="560" y="0" width="840" height="1080" fill="#2a1c16"/>
+<rect x="600" y="0" width="760" height="1080" fill="#030203"/>
+<rect x="600" y="0" width="760" height="1080" fill="#6a0f0f" opacity="0.25"/>
+<rect x="860" y="0" width="500" height="1080" fill="url(#door6)"/>
+<rect x="920" y="60" width="380" height="380" fill="none" stroke="#24170f" stroke-width="10"/>
+<rect x="920" y="520" width="380" height="460" fill="none" stroke="#24170f" stroke-width="10"/>
+<circle cx="1320" cy="560" r="18" fill="#b08c3e"/>
+<rect x="840" y="0" width="22" height="1080" fill="#000" opacity="0.6" filter="url(#blur8)"/>
+<g stroke="#1a1414" stroke-width="6" fill="none">
+<path d="M610 120 L840 120"/><path d="M640 120 Q650 260 630 380"/><path d="M700 120 Q720 300 690 420"/><path d="M770 120 Q780 260 760 360"/></g>
+<rect x="620" y="300" width="60" height="140" rx="20" fill="#120c0d"/>
+<rect x="700" y="340" width="70" height="120" rx="20" fill="#160e0f"/>
+<g fill="#ff3b2f"><circle cx="722.0" cy="700" r="8"/><circle cx="768.0" cy="700" r="8"/></g><g fill="#ff3b2f" opacity="0.6" filter="url(#blur8)"><circle cx="722.0" cy="700" r="20.0"/><circle cx="768.0" cy="700" r="20.0"/></g>
+<ellipse cx="745" cy="780" rx="70" ry="120" fill="#000" opacity="0.5" filter="url(#blur30)"/>
+<rect x="0" y="0" width="560" height="1080" fill="#140e0d"/>
+<rect x="1400" y="0" width="520" height="1080" fill="#140e0d"/>
+<rect x="0" y="1000" width="1920" height="80" fill="#1d130e"/>
+<polygon points="600,1000 840,1000 900,1080 560,1080" fill="#8a1414" opacity="0.18"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>

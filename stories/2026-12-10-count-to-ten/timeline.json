@@ -1,0 +1,159 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "start": 3.5,
+   "end": 7.767,
+   "text": "The parents had one rule for the night I babysat the twins."
+  },
+  {
+   "i": 1,
+   "start": 8.367,
+   "end": 13.636,
+   "text": "Hide-and-seek is fine. But when you count... you only count to ten. Never higher."
+  },
+  {
+   "i": 2,
+   "start": 14.436,
+   "end": 18.98,
+   "text": "It was underlined twice, right between bedtime and allergies."
+  },
+  {
+   "i": 3,
+   "start": 19.68,
+   "end": 25.803,
+   "text": "By nine o'clock, the twins were begging for one more round. More time. Count to twenty, please."
+  },
+  {
+   "i": 4,
+   "start": 26.403,
+   "end": 31.096,
+   "text": "So I closed my eyes in the hallway... and I counted to twenty."
+  },
+  {
+   "i": 5,
+   "start": 33.696,
+   "end": 36.128,
+   "text": "The house went very quiet."
+  },
+  {
+   "i": 6,
+   "start": 37.728,
+   "end": 45.259,
+   "text": "I found Lily behind the curtains. I found Sam under the stairs. Both of them were pale, and neither one would look at me."
+  },
+  {
+   "i": 7,
+   "start": 46.059,
+   "end": 50.368,
+   "text": "That's when I heard it. From the dark closet at the end of the hall..."
+  },
+  {
+   "i": 8,
+   "start": 51.068,
+   "end": 55.036,
+   "text": "A small voice I had never heard before. Counting."
+  },
+  {
+   "i": 9,
+   "start": 55.936,
+   "end": 57.963,
+   "text": "One... two... three..."
+  },
+  {
+   "i": 10,
+   "start": 59.763,
+   "end": 66.419,
+   "text": "Sam squeezed my hand so hard it hurt. You counted to twenty, he whispered. That means it gets a turn."
+  },
+  {
+   "i": 11,
+   "start": 67.419,
+   "end": 72.133,
+   "text": "From the closet, the little voice said... nine... ten... and kept going."
+  },
+  {
+   "i": 12,
+   "start": 73.533,
+   "end": 81.192,
+   "text": "Lily pulled me toward the stairs and whispered... Last time, it counted to a hundred. And nobody ever found the babysitter."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "_title",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": "s1",
+   "from_line": 0,
+   "cx": 960,
+   "bed": "wind",
+   "start": 3.5,
+   "end": 8.117
+  },
+  {
+   "id": "s2",
+   "from_line": 1,
+   "cx": 960,
+   "bed": "room",
+   "start": 8.117,
+   "end": 19.43
+  },
+  {
+   "id": "s3",
+   "from_line": 3,
+   "cx": 900,
+   "bed": "room",
+   "start": 19.43,
+   "end": 33.446
+  },
+  {
+   "id": "s4",
+   "from_line": 5,
+   "cx": 1000,
+   "bed": "drone",
+   "start": 33.446,
+   "end": 45.809
+  },
+  {
+   "id": "s5",
+   "from_line": 7,
+   "cx": 960,
+   "bed": "drone_rise",
+   "start": 45.809,
+   "end": 55.686
+  },
+  {
+   "id": "s6",
+   "from_line": 9,
+   "cx": 900,
+   "bed": "drone",
+   "start": 55.686,
+   "end": 59.513
+  },
+  {
+   "id": "s7",
+   "from_line": 10,
+   "cx": 880,
+   "bed": "drone_rise",
+   "start": 59.513,
+   "end": 67.169
+  },
+  {
+   "id": "s8",
+   "from_line": 11,
+   "cx": 960,
+   "bed": "drone_deep",
+   "start": 67.169,
+   "end": 81.592
+  },
+  {
+   "id": "_end",
+   "start": 81.592,
+   "end": 85.392
+  }
+ ],
+ "total": 85.392
+}

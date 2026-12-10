@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vig" cx="960" cy="540" r="1100" gradientUnits="userSpaceOnUse">
+<stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter><linearGradient id="fridge" x1="0" x2="1"><stop offset="0" stop-color="#5c574e"/><stop offset="0.5" stop-color="#7a7468"/><stop offset="1" stop-color="#4a463f"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#1a1512"/>
+<rect x="560" y="0" width="800" height="1080" rx="20" fill="url(#fridge)"/>
+<rect x="560" y="340" width="800" height="10" fill="#7d776c"/>
+<rect x="1300" y="120" width="22" height="180" rx="10" fill="#8f897c"/>
+<rect x="1300" y="420" width="22" height="300" rx="10" fill="#8f897c"/>
+<g transform="rotate(-3 960 620)">
+<rect x="700" y="390" width="520" height="620" fill="#efe6cf"/>
+<g stroke="#9fb4d8" stroke-width="2" opacity="0.6"><line x1="700" y1="460" x2="1220" y2="460"/><line x1="700" y1="512" x2="1220" y2="512"/><line x1="700" y1="564" x2="1220" y2="564"/><line x1="700" y1="616" x2="1220" y2="616"/><line x1="700" y1="668" x2="1220" y2="668"/><line x1="700" y1="720" x2="1220" y2="720"/><line x1="700" y1="772" x2="1220" y2="772"/><line x1="700" y1="824" x2="1220" y2="824"/><line x1="700" y1="876" x2="1220" y2="876"/><line x1="700" y1="928" x2="1220" y2="928"/><line x1="700" y1="980" x2="1220" y2="980"/></g>
+<g font-family="DejaVu Sans, sans-serif" fill="#3a3550" font-size="34">
+<text x="740" y="450">Bedtime 8:30</text>
+<text x="740" y="502">No peanuts (Sam)</text>
+<text x="740" y="554">Lily needs nightlight</text>
+</g>
+<text x="740" y="650" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="48" fill="#8c1414">ONLY COUNT TO 10</text>
+<path d="M738 668 L1150 664" stroke="#8c1414" stroke-width="6"/>
+<path d="M742 684 L1140 682" stroke="#8c1414" stroke-width="5"/>
+<text x="740" y="760" font-family="DejaVu Sans, sans-serif" font-size="34" fill="#3a3550">Home by 11</text>
+</g>
+<circle cx="960" cy="400" r="34" fill="#b3261e"/><circle cx="950" cy="390" r="10" fill="#e66" opacity="0.6"/>
+<rect x="600" y="80" width="120" height="90" rx="10" fill="#4a6a8a" transform="rotate(5 660 125)"/>
+<circle cx="1220" cy="200" r="40" fill="#c99a2e"/>
+<rect x="1080" y="60" width="160" height="110" fill="#d9d0c0" transform="rotate(-6 1160 115)"/>
+<path d="M1100 150 l20 -40 l20 30 l20 -50 l30 60" stroke="#5a7a4a" stroke-width="6" fill="none" transform="rotate(-6 1160 115)"/>
+<circle cx="960" cy="500" r="420" fill="#ffd8a0" opacity="0.1" filter="url(#blur30)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/></svg>
